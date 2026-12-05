@@ -46,8 +46,10 @@ a module of five or six papers usually has one or two.
 
 ### In the beginning there was computation
 
-Agüera y Arcas (2024) is the frame for the whole lecture. Al-Hashimi (2023) makes the same argument
-from inside structural biology, and is open access.
+Agüera y Arcas's book is the frame for the whole lecture; its opening claim, that everything alive is
+a computer, is where this module's title comes from. Al-Hashimi (2023) makes the same argument from
+inside structural biology, and is open access. The *Computational Life* preprint is the experimental
+work behind the argument — random programs, no fitness landscape, and self-replicators arise anyway.
 
 ```{bibliography}
 :filter: '"beginning-computation" in keywords'
