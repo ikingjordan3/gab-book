@@ -1,8 +1,7 @@
 # The human genome
 
 ```{note}
-This chapter is being planned. Its modules, quizzes and lab notebook will appear here. The reading
-below is settled for the first lecture; the second lecture's is still being gathered.
+This chapter is being planned. Its modules, quizzes and lab notebook will appear here.
 ```
 
 The chapter opens where the course does: with the claim that a genome is a store of information, and
@@ -85,3 +84,29 @@ into synthesized DNA and read them back, which is the tape running in the other 
 ### Computing the human genome
 
 The course textbook, *Computing the Human Genome*, is the reading for this module.
+
+### Building the reference
+
+Assigned: the public draft of 2001 and the first complete sequence of 2022 — the two ends of the
+story — plus the 2017 evaluation of GRCh38, which is the build the labs in this course actually use.
+
+The rest is the sequence of events. Two drafts appeared in the same week of February 2001, one from
+the public consortium and one from Celera; neither was finished. The 2004 paper reports the
+euchromatic sequence as 2.85 billion nucleotides interrupted by 341 gaps, which is the version most
+people mean when they say the genome was "completed". The Genome Reference Consortium then took over
+maintenance and introduced the assembly model still in use, with alternate loci and patches for
+regions that one sequence cannot represent. T2T-CHM13 closed the remaining 8 per cent in 2022 — 3.055
+billion base pairs, gapless for every chromosome but Y, which arrived the following year. The
+pangenome draft is the admission that one sequence was never going to be enough, and the 2026 diploid
+benchmark is what the course's validation strategy rests on.
+
+```{bibliography}
+:filter: '"building-the-reference" in keywords'
+:list: bullet
+```
+
+### The rest of lecture 2
+
+Reading for the remaining modules — the genome by the numbers, scale and organization, the reference
+as a coordinate system, and one variant in four representations — is still being gathered. The
+figures those modules quote come from the papers listed above.
