@@ -74,6 +74,11 @@ little about which gene an enhancer controls.
 An enhancer reaches its promoter by looping, and may skip the gene in between.
 ```
 
+ENCODE mapped these elements across 147 cell types and found biochemical activity over roughly 80% of
+the genome — a figure that provoked an immediate and useful argument about whether biochemical
+activity is the same thing as function. Treat the number as a measurement of activity, not a count of
+functional bases.
+
 This is why a variant's nearest gene is not reliably the gene it affects — a point that returns with
 force in {doc}`../complex-traits-gwas/index`, where most association signals fall outside coding
 sequence.
