@@ -1,0 +1,59 @@
+[
+  {
+    "question": "How many bits are needed to specify one base, assuming the four bases are equally likely? (Give a whole number and press Enter.)",
+    "type": "numeric",
+    "precision": 1,
+    "answers": [
+      {"type": "value", "value": 2, "correct": true,
+       "feedback": "Right. log2(4) = 2 bits: two yes/no choices distinguish four alternatives."},
+      {"type": "value", "value": 4, "correct": false,
+       "feedback": "Four is the number of alternatives, not the number of bits. The bits are log2 of the alternatives."},
+      {"type": "value", "value": 1, "correct": false,
+       "feedback": "One bit distinguishes two alternatives. Four bases need two bits."},
+      {"type": "default",
+       "feedback": "Count how many yes/no questions you need to pin down one base out of four."}
+    ]
+  },
+  {
+    "question": "Why is 2 bits per base an upper bound on the information content of a real genome?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Bases are neither equally frequent nor independent, so the true entropy is lower", "correct": true,
+       "feedback": "Right. Human DNA is about 59% A+T, CpG is depleted, and roughly half the genome is repetitive — all of which reduce uncertainty per base below 2 bits."},
+      {"answer": "Sequencing machines cannot read every base accurately", "correct": false,
+       "feedback": "Measurement error is a property of the experiment, not of the sequence. The entropy question is about the genome itself."},
+      {"answer": "Some bases are methylated and so carry extra information", "correct": false,
+       "feedback": "Methylation adds information outside the sequence, which would push the total up, not down — and it is not part of this calculation at all."},
+      {"answer": "Parts of the genome are not transcribed", "correct": false,
+       "feedback": "Whether a region is transcribed has no bearing on how many bits are needed to write it down."}
+    ]
+  },
+  {
+    "question": "A whole-genome FASTQ file is roughly 150 GB, but the genome itself holds under 1 GB. What accounts for most of the difference?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "The file stores redundant evidence — every position is read about thirty times, with a quality score per base", "correct": true,
+       "feedback": "Right. A sequencing experiment stores the evidence from which the genome is inferred, not the genome. Coverage and quality scores dominate."},
+      {"answer": "FASTQ stores both strands of the DNA", "correct": false,
+       "feedback": "Reads come from both strands, but that is part of the coverage, not a doubling of the stored genome. A FASTQ is a pile of reads, not two copies of a sequence."},
+      {"answer": "The file is uncompressed text, which triples the size", "correct": false,
+       "feedback": "FASTQ is usually stored gzipped, and even uncompressed the text overhead is small next to thirtyfold coverage."},
+      {"answer": "It includes the reference genome for comparison", "correct": false,
+       "feedback": "A FASTQ contains no reference at all — it is produced before any alignment happens."}
+    ]
+  },
+  {
+    "question": "Why is a VCF for one person only a few hundred megabytes when a BAM for the same person is tens of gigabytes?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "A VCF records only the positions where the sample differs from the reference", "correct": true,
+       "feedback": "Right — a few million differences out of three billion positions. This compression is what makes population-scale genomics affordable, and it is why the next chapter is about reference genomes."},
+      {"answer": "A VCF is more heavily compressed", "correct": false,
+       "feedback": "Both are compressed. The difference is what they contain, not how it is packed."},
+      {"answer": "A VCF discards the quality information", "correct": false,
+       "feedback": "A VCF keeps quality and genotype-likelihood fields. The saving comes from recording differences rather than evidence at every position."},
+      {"answer": "A VCF covers only the exome", "correct": false,
+       "feedback": "A whole-genome VCF covers the whole genome — but only its variant positions."}
+    ]
+  }
+]

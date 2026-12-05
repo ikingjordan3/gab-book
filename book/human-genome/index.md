@@ -1,33 +1,33 @@
 # The human genome
 
-```{note}
-This chapter is being planned. Its modules, quizzes and lab notebook will appear here.
+The two lectures in this chapter establish what a genome is and how it is represented. The first,
+*Computing the human genome*, argues that a genome is a store of information and that reading it is
+therefore a computational problem — an idea assembled between 1936 and 1953 by a mathematician, a
+physicist and another mathematician, none of them working on genes. The second, *Human reference
+genome*, turns that idea into numbers and addresses: how large the genome is, how it is organized, and
+how a reference sequence gives every nucleotide a coordinate that the rest of the book depends on.
+
+Work through the modules in order. Each one ends with a short self-check quiz.
+
+| Lecture | Module | After this module you should be able to… |
+|---|---|---|
+| Computing the human genome | {doc}`In the beginning there was computation <beginning-computation>` | State the claim that living things compute, and say what distinguishes it from a metaphor. |
+| Computing the human genome | {doc}`The logic of the tape <logic-of-the-tape>` | Map Turing's tape, Schrödinger's aperiodic crystal and von Neumann's self-description onto DNA, and say where each mapping fails. |
+| Computing the human genome | {doc}`DNA delivers <dna-delivers>` | Explain how base pairing makes DNA a copyable digital store, and why a genome reduces to a text file. |
+| Computing the human genome | {doc}`How much information? <how-much-information>` | Compute the information content of a genome in bits and bytes, and explain why the files are so much larger. |
+| Computing the human genome | {doc}`Computing the human genome <computing-the-human-genome>` | Describe the path from sequence to interpretation that the rest of the book follows. |
+| Human reference genome | {doc}`Human genome by the numbers <genome-by-the-numbers>` | State the size and organization of the nuclear and mitochondrial genomes, and say where each number comes from. |
+| Human reference genome | {doc}`Scale and organization <scale-and-organization>` | Relate gene structure and regulatory elements to the scale of the genome, and explain why most functional sequence is not coding. |
+| Human reference genome | {doc}`The reference as a coordinate system <coordinate-system>` | Say what a reference genome is and is not, explain why variant calling needs one, and give every base an address. |
+| Human reference genome | {doc}`Building the reference <building-the-reference>` | Trace the reference from 2001 to the pangenome, and say which build to work on and why. |
+| Human reference genome | {doc}`One variant, four representations <one-variant>` | Write one variant's position across two builds and two coordinate conventions, and convert between them. |
+
+```{admonition} Friday lab
+:class: note
+The lab for this chapter, *Human genome*, is still being written. It will work with chromosome 20 of
+GRCh38: measuring what is actually in a FASTA file, converting between coordinate conventions, and
+lifting a variant between builds.
 ```
-
-The chapter opens where the course does: with the claim that a genome is a store of information, and
-that reading it is therefore a computational problem. It then turns the claim into numbers — how large
-the human genome is, how it is organized, and how a reference sequence gives every nucleotide an
-address that the rest of the course depends on.
-
-## Modules
-
-**Lecture 1 — Computing the human genome**
-
-1. In the beginning there was computation
-2. The logic of the tape
-3. DNA delivers
-4. How much information?
-5. Computing the human genome
-
-**Lecture 2 — Human reference genome**
-
-6. Human genome by the numbers
-7. Scale and organization
-8. The reference as a coordinate system
-9. Building the reference
-10. One variant, four representations
-
-**Friday lab —** Human genome
 
 ## Reading
 

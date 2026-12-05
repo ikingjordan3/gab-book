@@ -1,0 +1,59 @@
+[
+  {
+    "question": "A feature occupies 1-based positions 1000 to 1005 inclusive. How is it written in BED?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "999 1005", "correct": true,
+       "feedback": "Right. Subtract one from the start; leave the end alone. The length then subtracts cleanly: 1005 - 999 = 6 bases."},
+      {"answer": "1000 1005", "correct": false,
+       "feedback": "That leaves the start in 1-based form. BED starts count the gaps before each base, so the start must be decremented."},
+      {"answer": "999 1004", "correct": false,
+       "feedback": "You decremented both. The end is unchanged because BED is half-open: the end already points past the last base."},
+      {"answer": "1000 1006", "correct": false,
+       "feedback": "The end should not be incremented. Half-open means the given end is already one past the last included base."}
+    ]
+  },
+  {
+    "question": "How long is the interval given in BED as 'chr1 2000 2010'? (Whole number, then press Enter.)",
+    "type": "numeric",
+    "precision": 2,
+    "answers": [
+      {"type": "value", "value": 10, "correct": true,
+       "feedback": "Right. In 0-based half-open coordinates the length is simply end - start. This clean subtraction is the main reason the convention exists."},
+      {"type": "value", "value": 11, "correct": false,
+       "feedback": "That is the 1-based formula, end - start + 1. In BED the end is already one past the last base, so no plus one is needed."},
+      {"type": "value", "value": 9, "correct": false,
+       "feedback": "Check the direction: 2010 - 2000 = 10."},
+      {"type": "default",
+       "feedback": "In a half-open interval the length is end minus start."}
+    ]
+  },
+  {
+    "question": "Why is a wrong-build coordinate more dangerous than a malformed one?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It is still a valid coordinate, so nothing errors — it just points at the wrong base", "correct": true,
+       "feedback": "Right. The GRCh37 position for rs7903146 exists in GRCh38 too, 1.76 Mb from the right place. The pipeline runs, the output looks plausible, and it is silently wrong."},
+      {"answer": "It causes tools to crash in ways that are hard to debug", "correct": false,
+       "feedback": "A crash would be a mercy. The problem is precisely that nothing goes wrong visibly."},
+      {"answer": "It can only be detected by re-sequencing the sample", "correct": false,
+       "feedback": "It is detectable by checking the reference allele at the position, or by recording the build in the first place."},
+      {"answer": "Build differences are always larger than a chromosome", "correct": false,
+       "feedback": "They are usually small to moderate shifts — for rs7903146 it is 1.76 Mb, well within the chromosome."}
+    ]
+  },
+  {
+    "question": "Why do rsIDs survive a change of genome build when coordinates do not?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "An rsID names the variant itself rather than a position", "correct": true,
+       "feedback": "Right, which makes rsIDs the right currency for discussing variants across papers and the wrong one for computing with them — you still need coordinates, and therefore a build, to do anything."},
+      {"answer": "dbSNP recomputes rsIDs for each build", "correct": false,
+       "feedback": "The mapping of an rsID to a position is recomputed, but the identifier itself is stable because it refers to the variant, not the address."},
+      {"answer": "rsIDs encode the position in a build-independent way", "correct": false,
+       "feedback": "They encode nothing about position — the number is an accession, assigned in order of submission."},
+      {"answer": "rsIDs are only assigned in regions that do not move between builds", "correct": false,
+       "feedback": "They are assigned throughout the genome, including regions whose coordinates change substantially."}
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+[
+  {
+    "question": "Roughly how many metres of DNA are in one nucleated human cell? (One decimal place, then press Enter.)",
+    "type": "numeric",
+    "precision": 2,
+    "answers": [
+      {"type": "value", "value": 2.0, "correct": true,
+       "feedback": "Right. 6.4 billion bp in a diploid cell at 0.34 nm per bp gives 2.2 m. The figure you often see quoted as 'about 2 metres' is the diploid one."},
+      {"type": "value", "value": 1.1, "correct": false,
+       "feedback": "That is one copy of the genome. A nucleated cell carries two, so double it."},
+      {"type": "value", "value": 0.3, "correct": false,
+       "feedback": "Check your powers of ten: 0.34 nm is 0.34 x 10^-9 m, and there are 6.4 x 10^9 base pairs."},
+      {"type": "default",
+       "feedback": "Multiply the number of base pairs in a diploid cell by 0.34 nm, and convert to metres."}
+    ]
+  },
+  {
+    "question": "A karyotype shows both XY and XX. Why?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "The figure shows both possibilities; any one cell carries just one pair", "correct": true,
+       "feedback": "Right. 22 pairs of autosomes plus one pair of sex chromosomes makes 23 pairs. Drawing all three chromosomes would imply a cell that has X, X and Y at once."},
+      {"answer": "Cells carry an inactive copy of the chromosome they lack", "correct": false,
+       "feedback": "No. X inactivation silences one X in XX cells, but no cell carries a chromosome it did not inherit."},
+      {"answer": "The Y chromosome is too small to count as a pair", "correct": false,
+       "feedback": "The Y is small, but X and Y together are the pair. Size has nothing to do with it."},
+      {"answer": "Karyotypes always average several cells", "correct": false,
+       "feedback": "A karyotype is prepared from a single cell's chromosomes."}
+    ]
+  },
+  {
+    "question": "A student challenges the claim that about 50% of the human genome is repetitive. What is the best response?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "50% is a floor from older annotation; gapless T2T assemblies put it closer to two-thirds", "correct": true,
+       "feedback": "Right. Earlier assemblies could not represent the satellite arrays at all, so they could not be counted. The student has read something recent and is correct to push."},
+      {"answer": "50% is exact and has not changed since 2001", "correct": false,
+       "feedback": "Very little about genome composition has stayed fixed since 2001, and repeats least of all."},
+      {"answer": "The figure depends on which chromosome you look at, so no overall number exists", "correct": false,
+       "feedback": "It does vary by chromosome, but a genome-wide figure is perfectly well defined — it just depends on the assembly and the annotation method."},
+      {"answer": "Repeats are not really part of the genome", "correct": false,
+       "feedback": "They are, and the fact that they were missing from earlier assemblies is precisely why the estimate moved."}
+    ]
+  },
+  {
+    "question": "Which property of the mitochondrial genome has no nuclear equivalent?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Heteroplasmy — a mutation can be present in some copies in a cell and absent from others", "correct": true,
+       "feedback": "Right. With hundreds to thousands of copies per cell, variant 'genotype' becomes a fraction rather than one of three states. Nothing in the nuclear genome works this way."},
+      {"answer": "It can carry point mutations", "correct": false,
+       "feedback": "Both genomes carry point mutations."},
+      {"answer": "It encodes proteins", "correct": false,
+       "feedback": "Both do — the mitochondrial genome encodes 13."},
+      {"answer": "It is inherited from a parent", "correct": false,
+       "feedback": "Maternal-only inheritance is distinctive, but the nuclear genome is also inherited; heteroplasmy is the property with no nuclear counterpart at all."}
+    ]
+  }
+]

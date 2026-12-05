@@ -1,0 +1,58 @@
+[
+  {
+    "question": "The 2004 paper reported the human genome as essentially finished. What was the qualifier?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Euchromatic — about 99% of euchromatin, in 2.85 Gb with 341 gaps, leaving heterochromatin unfinished", "correct": true,
+       "feedback": "Right, and the word euchromatic carries all the weight. The remaining regions were not merely unfinished; they were beyond the technology of the time."},
+      {"answer": "Haploid — only one copy of each chromosome was sequenced", "correct": false,
+       "feedback": "The reference is haploid, but that was not the limitation the 2004 paper was flagging."},
+      {"answer": "Draft — the sequence was not yet accurate", "correct": false,
+       "feedback": "Accuracy was about one error per 100,000 bases, which is why it was called finished rather than draft."},
+      {"answer": "Coding — only genes were sequenced", "correct": false,
+       "feedback": "Far more than genes was sequenced; coding exons are about 1% of the genome."}
+    ]
+  },
+  {
+    "question": "What kind of sequence did T2T-CHM13 mainly add?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Repetitive regions — satellite arrays, segmental duplications, acrocentric short arms and rDNA", "correct": true,
+       "feedback": "Right. These had been represented in GRCh38 as multi-megabase stretches of N. The addition was nearly 200 Mb, concentrated in regions earlier assemblies could not represent at all."},
+      {"answer": "Newly discovered protein-coding genes across the whole genome", "correct": false,
+       "feedback": "It added 1,956 gene predictions of which only 99 were protein-coding, and they are concentrated in the newly resolved regions rather than spread genome-wide."},
+      {"answer": "The second haplotype of each chromosome", "correct": false,
+       "feedback": "CHM13 is effectively homozygous, which is what made it tractable. A diploid assembly came later."},
+      {"answer": "Mitochondrial sequence", "correct": false,
+       "feedback": "The mitochondrial genome has been complete since 1981."}
+    ]
+  },
+  {
+    "question": "Why does a linear reference bias variant calling, and how does a pangenome address it?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Reads carrying alleles absent from the reference map poorly; a graph represents those alleles as alternative paths", "correct": true,
+       "feedback": "Right, and the bias falls hardest on people least like the reference donors. A graph removes the asymmetry in principle, though the tooling is still young."},
+      {"answer": "A linear reference is too short, so a graph adds more sequence", "correct": false,
+       "feedback": "Total sequence is not the issue. The issue is that one sequence can represent only one allele at each variable site."},
+      {"answer": "Linear references cannot represent indels, but graphs can", "correct": false,
+       "feedback": "Indels are routinely called against a linear reference. The difficulty is with alleles divergent enough that reads fail to align."},
+      {"answer": "Graphs allow variants to be called without any reference at all", "correct": false,
+       "feedback": "A pangenome is still a reference — a richer one."}
+    ]
+  },
+  {
+    "question": "Why does a complete diploid benchmark matter for this course specifically?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It gives a known answer, so variant calls can be scored for precision and recall", "correct": true,
+       "feedback": "Right. Without a truth set, a variant caller produces a list of claims with no way to tell how many are correct. Every lab in this book scores against one."},
+      {"answer": "It is the build the labs align against", "correct": false,
+       "feedback": "The labs align against GRCh38. The benchmark is what the results are compared with afterwards."},
+      {"answer": "It replaces the need for a reference genome", "correct": false,
+       "feedback": "It is itself a reference-quality assembly, and it does not remove the need for the coordinate system used during alignment."},
+      {"answer": "It contains every variant found in human populations", "correct": false,
+       "feedback": "It is one individual's two haplotypes, finished and validated — not a catalogue of population variation."}
+    ]
+  }
+]

@@ -8,6 +8,17 @@ parts:
     numbered: 2          # chapter.section (e.g. 1.10); headings inside a section stay unnumbered
     chapters:
       - file: human-genome/index
+        sections:
+          - file: human-genome/beginning-computation
+          - file: human-genome/logic-of-the-tape
+          - file: human-genome/dna-delivers
+          - file: human-genome/how-much-information
+          - file: human-genome/computing-the-human-genome
+          - file: human-genome/genome-by-the-numbers
+          - file: human-genome/scale-and-organization
+          - file: human-genome/coordinate-system
+          - file: human-genome/building-the-reference
+          - file: human-genome/one-variant
       - file: genomic-data-qc/index
       - file: read-mapping-variant-calling/index
       - file: genetic-inheritance/index
