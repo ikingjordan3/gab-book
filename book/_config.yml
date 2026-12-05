@@ -29,6 +29,8 @@ launch_buttons:
   # jupyterhub_url: https://<pace-ice-hub>
 
 sphinx:
+  local_extensions:
+    gab_bib_style: _ext
   extra_extensions:
     - sphinxcontrib.bibtex
   config:
@@ -37,6 +39,6 @@ sphinx:
     # ```{bibliography}` filtered on the module slug in an entry's keywords.
     bibtex_bibfiles:
       - references.bib
-    bibtex_default_style: plain
+    bibtex_default_style: gabstars
     # %%R and %%bash cells in the labs are highlighted as Python; silence the lexer warning
     suppress_warnings: ["misc.highlighting_failure"]
