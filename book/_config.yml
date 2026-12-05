@@ -29,7 +29,14 @@ launch_buttons:
   # jupyterhub_url: https://<pace-ice-hub>
 
 sphinx:
+  extra_extensions:
+    - sphinxcontrib.bibtex
   config:
     html_show_copyright: true
+    # Bibliography. Entries live in references.bib; each module page renders its own slice with
+    # ```{bibliography}` filtered on the module slug in an entry's keywords.
+    bibtex_bibfiles:
+      - references.bib
+    bibtex_default_style: plain
     # %%R and %%bash cells in the labs are highlighted as Python; silence the lexer warning
     suppress_warnings: ["misc.highlighting_failure"]
