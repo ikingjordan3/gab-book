@@ -138,5 +138,19 @@ against a truth set built this way.
 
 ### One variant, four representations
 
-Reading still to gather. This module needs the format specifications rather than papers — VCF, BED and
-GFF3 — together with a source on lifting coordinates between builds.
+Assigned: the VCF paper, which is two pages and defines the format every variant in this course is
+delivered in, and the Sequence Ontology paper, which explains why GFF3's type column is a controlled
+vocabulary rather than free text.
+
+Each format has a paper and a specification, and they are not the same document. The papers below
+introduce the formats and explain the reasoning; the specifications are living documents that the
+labs actually follow, and where the two disagree the specification wins. BED is the instructive case:
+it was used for two decades with no formal specification at all, only the UCSC browser's description,
+until Niu and colleagues wrote one and then tested whether existing tools agreed with it. That is the
+whole problem of this module in miniature — a format everyone believes they understand, with the
+disagreements only visible once someone writes the rules down.
+
+```{bibliography}
+:filter: '"one-variant" in keywords'
+:list: bullet
+```

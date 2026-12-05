@@ -314,3 +314,85 @@
   note    = {PMID 42561913; PMC13456413. Last author Phillippy AM},
   keywords = {human-genome, building-the-reference}
 }
+
+% --- Module: one variant, four representations ---
+% Papers describe the formats; the specifications are the living documents the labs follow.
+
+@article{danecek2011variant,
+  author  = {Danecek, Petr and Auton, Adam and Abecasis, Gon{\c c}alo and Albers, Cornelis A.
+             and Banks, Eric and DePristo, Mark A. and others},
+  title   = {The Variant Call Format and {VCFtools}},
+  journal = {Bioinformatics},
+  year    = {2011},
+  volume  = {27},
+  number  = {15},
+  pages   = {2156--2158},
+  doi     = {10.1093/bioinformatics/btr330},
+  note    = {PMID 21653522; PMC3137218. For the 1000 Genomes Project Analysis Group},
+  keywords = {human-genome, one-variant, assigned}
+}
+
+@misc{vcfspec,
+  author       = {{The Global Alliance for Genomics and Health}},
+  title        = {The Variant Call Format Specification},
+  howpublished = {hts-specs},
+  url          = {https://samtools.github.io/hts-specs/},
+  note         = {The living specification; the version in force supersedes the 2011 paper},
+  keywords     = {human-genome, one-variant}
+}
+
+@article{niu2022assessing,
+  author  = {Niu, Yi Nian and Roberts, Eric G. and Denisko, Danielle and Hoffman, Michael M.},
+  title   = {Assessing and Assuring Interoperability of a Genomics File Format},
+  journal = {Bioinformatics},
+  year    = {2022},
+  volume  = {38},
+  number  = {13},
+  pages   = {3327--3336},
+  doi     = {10.1093/bioinformatics/btac327},
+  note    = {PMID 35575355; PMC9237710. Formalizes BED and tests tools against the result},
+  keywords = {human-genome, one-variant}
+}
+
+@misc{bedspec,
+  author       = {Niu, Jeffrey and Denisko, Danielle and Hoffman, Michael M.},
+  title        = {The {BED} Format},
+  howpublished = {GA4GH approved standard, hts-specs},
+  url          = {https://samtools.github.io/hts-specs/BEDv1.pdf},
+  note         = {The first formal BED specification; BED had none for two decades},
+  keywords     = {human-genome, one-variant}
+}
+
+@article{eilbeck2005sequence,
+  author  = {Eilbeck, Karen and Lewis, Suzanna E. and Mungall, Christopher J. and Yandell, Mark
+             and Stein, Lincoln and Durbin, Richard and Ashburner, Michael},
+  title   = {The {Sequence Ontology}: A Tool for the Unification of Genome Annotations},
+  journal = {Genome Biology},
+  year    = {2005},
+  volume  = {6},
+  number  = {5},
+  pages   = {R44},
+  doi     = {10.1186/gb-2005-6-5-r44},
+  note    = {PMID 15892872; PMC1175956. Why the GFF3 type column is ontology-typed},
+  keywords = {human-genome, one-variant, assigned}
+}
+
+@misc{gff3spec,
+  author       = {{The Sequence Ontology Project}},
+  title        = {Generic Feature Format Version 3 ({GFF3}) Specification},
+  howpublished = {The Sequence Ontology},
+  url          = {https://github.com/The-Sequence-Ontology/Specifications/blob/master/gff3.md},
+  keywords     = {human-genome, one-variant}
+}
+
+@misc{saha2022recommendations,
+  author       = {Saha, Surya and Cain, Scott and Cannon, Ethalinda K. S. and Dunn, Nathan
+                  and Farmer, Andrew and Hu, Zhi-Liang and others},
+  title        = {Recommendations for Extending the {GFF3} Specification for Improved
+                  Interoperability of Genomic Data},
+  howpublished = {arXiv:2202.07782 [q-bio]},
+  year         = {2022},
+  doi          = {10.48550/arXiv.2202.07782},
+  note         = {Preprint, AgBioData GFF3 working group; no journal version as of this writing},
+  keywords     = {human-genome, one-variant}
+}
