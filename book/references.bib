@@ -1,0 +1,191 @@
+% Computing the Human Genome — bibliography
+%
+% One entry per work. The `keywords` field carries the module slug (and the chapter slug), which is
+% what per-module bibliographies filter on, e.g.
+%
+%     ```{bibliography}
+%     :filter: '"logic-of-the-tape" in keywords'   <- note the outer single quotes: MyST parses
+%                                                     options as YAML, so a value that starts with a
+%                                                     double quote must be wrapped
+%     :list: bullet
+%     ```
+%
+% Add the module slug to an entry's keywords to make it appear in that module's reading list.
+% Keep the slugs disjoint: a key rendered by two bibliography directives on the SAME page is a
+% duplicate target. List a work under the module that assigns it and mention it in prose elsewhere.
+%
+% TODO: {cite}/{cite:t} roles currently fail with "could not find bibtex key" in this build even
+% though the bibliography directives resolve the same keys. Module pages name works in prose until
+% that is sorted out; the bibliography directives below are unaffected.
+
+% ---------------------------------------------------------------------------
+% Chapter 1 · The human genome
+% ---------------------------------------------------------------------------
+
+% --- Module: in the beginning there was computation ---
+
+@misc{aguerayarcas2024beginning,
+  author       = {Ag{\"u}era y Arcas, Blaise},
+  title        = {In the Beginning There Was Computation},
+  howpublished = {Nautilus},
+  year         = {2024},
+  month        = aug,
+  day          = {19},
+  url          = {https://nautil.us/in-the-beginning-there-was-computation-787023},
+  keywords     = {human-genome, beginning-computation, assigned}
+}
+
+@article{alhashimi2023turing,
+  author  = {Al-Hashimi, Hashim M.},
+  title   = {Turing, von {N}eumann, and the computational architecture of biological machines},
+  journal = {Proceedings of the National Academy of Sciences},
+  year    = {2023},
+  volume  = {120},
+  number  = {25},
+  pages   = {e2220022120},
+  doi     = {10.1073/pnas.2220022120},
+  note    = {PMID 37307461; PMC10288622},
+  keywords = {human-genome, beginning-computation, assigned}
+}
+
+% --- Module: the logic of the tape ---
+
+@article{turing1937computable,
+  author  = {Turing, Alan M.},
+  title   = {On Computable Numbers, with an Application to the {E}ntscheidungsproblem},
+  journal = {Proceedings of the London Mathematical Society},
+  year    = {1937},
+  volume  = {s2-42},
+  number  = {1},
+  pages   = {230--265},
+  doi     = {10.1112/plms/s2-42.1.230},
+  note    = {Read to the Society in November 1936 and usually dated 1936; printed in the 1937 volume},
+  keywords = {human-genome, logic-of-the-tape}
+}
+
+@book{schrodinger1944what,
+  author    = {Schr{\"o}dinger, Erwin},
+  title     = {What Is Life? The Physical Aspect of the Living Cell},
+  publisher = {Cambridge University Press},
+  address   = {Cambridge},
+  year      = {1944},
+  note      = {Ch.~2 introduces the hereditary ``code-script''; Ch.~5--6 the ``aperiodic crystal''},
+  keywords  = {human-genome, logic-of-the-tape, assigned}
+}
+
+@incollection{vonneumann1951automata,
+  author    = {von Neumann, John},
+  title     = {The General and Logical Theory of Automata},
+  booktitle = {Cerebral Mechanisms in Behavior: The Hixon Symposium},
+  editor    = {Jeffress, Lloyd A.},
+  publisher = {Wiley},
+  address   = {New York},
+  year      = {1951},
+  pages     = {1--41},
+  note      = {Delivered September 1948},
+  keywords  = {human-genome, logic-of-the-tape}
+}
+
+@book{vonneumann1966selfreproducing,
+  author    = {von Neumann, John},
+  title     = {Theory of Self-Reproducing Automata},
+  editor    = {Burks, Arthur W.},
+  publisher = {University of Illinois Press},
+  address   = {Urbana},
+  year      = {1966},
+  note      = {The Illinois lectures of December 1949, edited posthumously},
+  keywords  = {human-genome, logic-of-the-tape}
+}
+
+% --- Module: DNA delivers ---
+
+@article{watson1953structure,
+  author  = {Watson, James D. and Crick, Francis H. C.},
+  title   = {Molecular Structure of Nucleic Acids: A Structure for Deoxyribose Nucleic Acid},
+  journal = {Nature},
+  year    = {1953},
+  volume  = {171},
+  number  = {4356},
+  pages   = {737--738},
+  doi     = {10.1038/171737a0},
+  note    = {PMID 13054692},
+  keywords = {human-genome, dna-delivers, assigned}
+}
+
+@article{watson1953genetical,
+  author  = {Watson, James D. and Crick, Francis H. C.},
+  title   = {Genetical Implications of the Structure of Deoxyribonucleic Acid},
+  journal = {Nature},
+  year    = {1953},
+  volume  = {171},
+  number  = {4361},
+  pages   = {964--967},
+  doi     = {10.1038/171964b0},
+  keywords = {human-genome, dna-delivers}
+}
+
+@article{franklin1953configuration,
+  author  = {Franklin, Rosalind E. and Gosling, Raymond G.},
+  title   = {Molecular Configuration in Sodium Thymonucleate},
+  journal = {Nature},
+  year    = {1953},
+  volume  = {171},
+  number  = {4356},
+  pages   = {740--741},
+  doi     = {10.1038/171740a0},
+  keywords = {human-genome, dna-delivers}
+}
+
+@article{wilkins1953molecular,
+  author  = {Wilkins, Maurice H. F. and Stokes, Alexander R. and Wilson, Herbert R.},
+  title   = {Molecular Structure of Deoxypentose Nucleic Acids},
+  journal = {Nature},
+  year    = {1953},
+  volume  = {171},
+  number  = {4356},
+  pages   = {738--740},
+  doi     = {10.1038/171738a0},
+  keywords = {human-genome, dna-delivers}
+}
+
+@article{hood2003digital,
+  author  = {Hood, Leroy and Galas, David},
+  title   = {The Digital Code of {DNA}},
+  journal = {Nature},
+  year    = {2003},
+  volume  = {421},
+  number  = {6921},
+  pages   = {444--448},
+  doi     = {10.1038/nature01410},
+  note    = {PMID 12540920},
+  keywords = {human-genome, dna-delivers, assigned}
+}
+
+% --- Module: how much information? ---
+
+@article{shannon1948mathematical,
+  author  = {Shannon, Claude E.},
+  title   = {A Mathematical Theory of Communication},
+  journal = {Bell System Technical Journal},
+  year    = {1948},
+  volume  = {27},
+  number  = {3},
+  pages   = {379--423},
+  doi     = {10.1002/j.1538-7305.1948.tb01338.x},
+  note    = {Continued in 27(4):623--656},
+  keywords = {human-genome, how-much-information}
+}
+
+@article{goldman2013towards,
+  author  = {Goldman, Nick and Bertone, Paul and Chen, Siyuan and Dessimoz, Christophe
+             and LeProust, Emily M. and Sipos, Botond and Birney, Ewan},
+  title   = {Towards Practical, High-Capacity, Low-Maintenance Information Storage in Synthesized {DNA}},
+  journal = {Nature},
+  year    = {2013},
+  volume  = {494},
+  number  = {7435},
+  pages   = {77--80},
+  doi     = {10.1038/nature11875},
+  note    = {PMID 23354052; PMC3672958},
+  keywords = {human-genome, how-much-information}
+}

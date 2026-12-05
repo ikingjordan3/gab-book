@@ -4,3 +4,4 @@ jupyterquiz
 numpy
 scipy
 matplotlib
+sphinxcontrib-bibtex
