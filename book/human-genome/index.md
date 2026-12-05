@@ -110,8 +110,22 @@ not yet complete. The current count, 3.055 billion base pairs, comes from T2T-CH
 
 ### Scale and organization
 
-Reading still to gather. The gene and regulatory-element counts this module uses come from GENCODE
-and ENCODE rather than from any of the reference-assembly papers.
+The gene and regulatory-element counts in this module come from GENCODE and ENCODE rather than from
+any of the assembly papers. GENCODE's release papers appear here in three versions on purpose: the
+2012 paper written for ENCODE, the 2019 update, and the current one. Comparing the gene counts across
+them is the quickest demonstration that an annotation is a moving object, and that quoting a gene
+count without a release is quoting nothing.
+
+ENCODE mapped transcription, transcription factor binding, chromatin structure and methylation across
+147 cell types, and reported biochemical activity for about 80 per cent of the genome. Whether
+biochemical activity amounts to *function* was disputed immediately and vigorously, and that argument
+is worth following: it is the clearest available lesson in how much work the word "functional" is
+doing whenever you see it.
+
+```{bibliography}
+:filter: '"scale-and-organization" in keywords'
+:list: bullet
+```
 
 ### The reference as a coordinate system
 
