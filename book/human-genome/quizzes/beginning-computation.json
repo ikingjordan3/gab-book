@@ -1,0 +1,44 @@
+[
+  {
+    "question": "In the sense used in this book, what makes a process computational?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It manipulates discrete symbols according to rules", "correct": true,
+       "feedback": "Right. The definition is about logical organization, not about the material. That is exactly why it can apply to a cell as well as to a chip."},
+      {"answer": "It performs arithmetic", "correct": false,
+       "feedback": "Arithmetic is one thing computation can do, not what computation is. Sorting letters or copying a string involves no arithmetic and is still computation."},
+      {"answer": "It runs on electronic hardware", "correct": false,
+       "feedback": "That would make the claim about cells a metaphor. The point of the definition is that computation is substrate-independent: the same process can run on paper, transistors, or molecules."},
+      {"answer": "It is fast enough to be useful", "correct": false,
+       "feedback": "Speed is a property of an implementation, not part of the definition."}
+    ]
+  },
+  {
+    "question": "Why must the hereditary specification be discrete rather than analogue?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Analogue values drift when copied repeatedly, so errors accumulate", "correct": true,
+       "feedback": "Right. A copy of a copy of an analogue quantity degrades every time. Discrete symbols can be copied exactly, which is what billions of cell divisions require."},
+      {"answer": "Analogue molecules are chemically unstable", "correct": false,
+       "feedback": "Stability is a separate requirement. The problem with analogue encoding is copying fidelity, not chemistry: even a perfectly stable analogue value drifts when it is re-measured and re-written."},
+      {"answer": "Cells cannot measure continuous quantities", "correct": false,
+       "feedback": "Cells measure continuous quantities constantly — concentrations, gradients, voltages. The constraint is on what can be inherited without degrading, not on what can be sensed."},
+      {"answer": "Discrete codes hold more information per unit mass", "correct": false,
+       "feedback": "Information density is not the issue here. The argument is about copying fidelity across generations."}
+    ]
+  },
+  {
+    "question": "Which of these is a consequence of the genome being digital, rather than an assumption behind it?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "A chromosome can be stored losslessly as a text file", "correct": true,
+       "feedback": "Right. Because the symbols are discrete, transcription into a file loses nothing — which is what makes the rest of this book possible."},
+      {"answer": "The specification must survive being copied many times", "correct": false,
+       "feedback": "That is one of the requirements that forces the code to be digital in the first place, so it is an assumption behind the claim rather than a consequence of it."},
+      {"answer": "Something in the cell must be able to read the specification", "correct": false,
+       "feedback": "Also a requirement rather than a consequence. Readability is one of the three properties any hereditary specification must have."},
+      {"answer": "Atoms in the body are continuously replaced", "correct": false,
+       "feedback": "This is an observation about bodies that motivates the question, not something that follows from the genome being digital."}
+    ]
+  }
+]

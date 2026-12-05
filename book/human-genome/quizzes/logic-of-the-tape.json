@@ -1,0 +1,58 @@
+[
+  {
+    "question": "What makes Turing's machine *universal*?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It can read a description of any other machine from its tape and then behave like it", "correct": true,
+       "feedback": "Right. Universality is what makes the analogy with the cell more than decorative: the machine is defined by what it computes, not by what it is built from."},
+      {"answer": "Its tape is infinite", "correct": false,
+       "feedback": "The infinite tape is a convenience for the proof, not the source of universality. A cell's tape is finite and the comparison still works."},
+      {"answer": "It can compute faster than any other machine", "correct": false,
+       "feedback": "Universality says nothing about speed. A universal machine may be extremely slow and still compute anything computable."},
+      {"answer": "It works with any alphabet of symbols", "correct": false,
+       "feedback": "Alphabet size is interchangeable — a two-symbol machine can simulate a four-symbol one. Universality is about running other machines' programs."}
+    ]
+  },
+  {
+    "question": "Why did Schrödinger argue that heredity could not be carried by an ordinary, periodic crystal?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "A repeating structure carries almost no information", "correct": true,
+       "feedback": "Right. Once you have seen one repeating unit you have seen them all, so there is nothing left for a specification to say. What is needed is stability without repetition — an aperiodic crystal."},
+      {"answer": "Crystals are too fragile to survive in a cell", "correct": false,
+       "feedback": "The opposite: crystals are stable, and that was the property Schrödinger wanted. The problem was repetition, not fragility."},
+      {"answer": "Crystals cannot be copied", "correct": false,
+       "feedback": "Crystals grow by templating, which is a form of copying. The objection was about information content."},
+      {"answer": "Crystals are inorganic", "correct": false,
+       "feedback": "The argument was about structure rather than composition. Schrödinger was reasoning physically about what any hereditary molecule would need."}
+    ]
+  },
+  {
+    "question": "In von Neumann's scheme, the description of the machine is used in two ways. What are they?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It is interpreted as instructions to build, and copied verbatim to be inherited", "correct": true,
+       "feedback": "Right, and the regress disappears precisely because the copying step never looks inside the description. In the cell these are transcription and replication: two machineries acting on the same molecule."},
+      {"answer": "It is read forwards to build and backwards to check", "correct": false,
+       "feedback": "Direction is not the distinction. The two uses differ in whether the description's content is interpreted at all."},
+      {"answer": "It is stored in the machine and also in the environment", "correct": false,
+       "feedback": "Both uses are internal to the machine. The split is between interpreting the description and copying it."},
+      {"answer": "It is compressed for storage and expanded for use", "correct": false,
+       "feedback": "No compression is involved. The copied description is identical to the original — that is what makes inheritance exact."}
+    ]
+  },
+  {
+    "question": "Which of these is a genuine failure of the Turing-machine analogy for a chromosome?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "The rules governing what is read are themselves encoded on the tape", "correct": true,
+       "feedback": "Right. A Turing machine keeps its transition table separate from its tape; a cell encodes its regulatory logic in promoters and enhancers on the same molecule. Program and data are not separable."},
+      {"answer": "The tape holds four symbols rather than two", "correct": false,
+       "feedback": "Alphabet size is not a problem — machines with different alphabets simulate each other freely."},
+      {"answer": "The tape is made of a polymer rather than paper", "correct": false,
+       "feedback": "Substrate is exactly what the analogy is designed to be indifferent to. A universal machine is defined by what it computes."},
+      {"answer": "Bases can be read in either direction", "correct": false,
+       "feedback": "A Turing machine's head also moves both ways. Strandedness raises other issues, but not this one."}
+    ]
+  }
+]

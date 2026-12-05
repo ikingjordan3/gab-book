@@ -1,0 +1,58 @@
+[
+  {
+    "question": "Whose genome is GRCh38?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Nobody's — it is a mosaic consensus assembled from more than 60 donors", "correct": true,
+       "feedback": "Right. The reference is a model rather than a person, and the question itself usually signals a misunderstanding of what the object is for."},
+      {"answer": "A single anonymous donor from the Human Genome Project", "correct": false,
+       "feedback": "Different regions came from different donors. One donor contributed a large share of the early assembly, but the reference as a whole is a mosaic."},
+      {"answer": "The average of thousands of sequenced genomes", "correct": false,
+       "feedback": "It is not an average. Where donors differed, one sequence was chosen for that region."},
+      {"answer": "A composite of the most common allele at every position", "correct": false,
+       "feedback": "A common misconception. At many positions the reference carries the minor allele, simply because of which donor's sequence won that region."}
+    ]
+  },
+  {
+    "question": "A variant is called in your sample at a position where the reference carries the rarer of two alleles worldwide. What follows?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Most people would be called as variant here, because 'variant' means different from the reference", "correct": true,
+       "feedback": "Right. Variant status is relative to the reference, not to the population. Nothing about being called variant implies rare or abnormal."},
+      {"answer": "The variant call is an error and should be filtered", "correct": false,
+       "feedback": "There is nothing wrong with the call. The reference simply carries the minor allele there."},
+      {"answer": "The reference build must be wrong and needs patching", "correct": false,
+       "feedback": "Carrying a minor allele is not an assembly error — the reference is a consensus of particular donors, not of the population."},
+      {"answer": "The position should be excluded from analysis", "correct": false,
+       "feedback": "Such positions are analysed like any other. You may want to recode alleles relative to the population, but the site is perfectly valid."}
+    ]
+  },
+  {
+    "question": "Why can a read not be placed without a reference?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "A 100–300 bp read carries no information about its origin until it is matched against a sequence that already has coordinates", "correct": true,
+       "feedback": "Right. The genome is six orders of magnitude longer than a read, and reads arrive in no order and from both strands. Matching to a coordinate system is the only way to locate them."},
+      {"answer": "Reads are too error-prone to interpret on their own", "correct": false,
+       "feedback": "Even perfectly accurate reads could not be placed. The problem is the absence of positional information, not accuracy."},
+      {"answer": "Reads come from both strands, which makes their orientation ambiguous", "correct": false,
+       "feedback": "Strand is easily handled by reverse-complementing. The deeper problem is position."},
+      {"answer": "Sequencing machines do not record which chromosome a fragment came from", "correct": false,
+       "feedback": "True, and this is the point — but the reason is that no instrument can know. The reference is what supplies the missing coordinate."}
+    ]
+  },
+  {
+    "question": "What is the purpose of alternate loci (alt contigs) in a reference assembly?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "To represent regions too variable between people for a single haplotype to serve", "correct": true,
+       "feedback": "Right — the MHC is the classic case. This is also why aligners need explicit instructions about alt contigs, and why a read can map equally well to two places that are both 'the reference'."},
+      {"answer": "To hold sequence that has not yet been assigned to a chromosome", "correct": false,
+       "feedback": "Unplaced and unlocalized scaffolds do that. Alt loci are alternative representations of regions whose chromosomal location is known."},
+      {"answer": "To store the sequence of the second copy of each chromosome", "correct": false,
+       "feedback": "The reference remains haploid. Alt loci are not a diploid representation."},
+      {"answer": "To correct errors between major releases", "correct": false,
+       "feedback": "That is what patches do. Alt loci address variability rather than error."}
+    ]
+  }
+]

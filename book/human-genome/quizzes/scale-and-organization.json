@@ -1,0 +1,44 @@
+[
+  {
+    "question": "Most diagrams draw exons wide and introns narrow. What is wrong with that?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It is backwards: exons average about 150 bp and introns average thousands", "correct": true,
+       "feedback": "Right. DMD spans 2.2 Mb of genomic sequence to encode a 14 kb mRNA. Drawing it the usual way hides why coding sequence is only about 1% of the genome."},
+      {"answer": "Nothing — exons really are longer than introns", "correct": false,
+       "feedback": "Only in a few compact genes. Across the human genome introns dominate the genomic footprint by a wide margin."},
+      {"answer": "Exons and introns are about the same length on average", "correct": false,
+       "feedback": "They differ by one to two orders of magnitude."},
+      {"answer": "Introns are not part of the gene", "correct": false,
+       "feedback": "They are transcribed as part of the pre-mRNA and removed by splicing, so they are very much part of the gene."}
+    ]
+  },
+  {
+    "question": "An exome experiment sequences roughly 1–2% of the genome. What does that buy and cost?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It is far cheaper per sample, but misses regulatory sequence entirely", "correct": true,
+       "feedback": "Right. Capturing only coding exons is why exomes are affordable, and why they cannot see the enhancer and promoter variation that dominates complex-trait association signals."},
+      {"answer": "It captures all functional sequence at lower cost", "correct": false,
+       "feedback": "Coding exons are only one kind of functional sequence. Promoters, enhancers and splice regulatory elements lie outside the capture."},
+      {"answer": "It reads the same bases as a genome but with higher accuracy", "correct": false,
+       "feedback": "Depth is usually higher over the targets, but the defining feature is which regions are read, not how accurately."},
+      {"answer": "It avoids repetitive regions, which cannot be sequenced", "correct": false,
+       "feedback": "Repeats can be sequenced, especially with long reads. Exome capture targets coding exons, which happen to be mostly non-repetitive, but that is not its purpose."}
+    ]
+  },
+  {
+    "question": "Why is the gene nearest a variant not reliably the gene that variant affects?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Enhancers can act over long distances and across intervening genes, by looping", "correct": true,
+       "feedback": "Right. Linear distance on the chromosome says little about regulatory targeting, which is why nearest-gene assignment is a weak default for the association signals you will meet later."},
+      {"answer": "Variant positions are only approximate", "correct": false,
+       "feedback": "Positions are exact to the base. The uncertainty is about which gene the position acts on."},
+      {"answer": "Genes overlap one another so often that nearest is undefined", "correct": false,
+       "feedback": "Overlapping genes exist but are not the main problem. Long-range enhancer action is."},
+      {"answer": "Most variants fall inside genes anyway", "correct": false,
+       "feedback": "The opposite: most variants, and most association signals, fall outside coding sequence."}
+    ]
+  }
+]

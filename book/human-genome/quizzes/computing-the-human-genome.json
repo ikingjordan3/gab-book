@@ -1,0 +1,44 @@
+[
+  {
+    "question": "Going from reads to aligned reads to variants to interpretation, what happens to the amount of data at each step?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "It shrinks, and that is the intended effect", "correct": true,
+       "feedback": "Right. Each stage discards detail and adds meaning. A hundred gigabytes of reads is not knowledge about anyone; one variant with a known consequence is actionable."},
+      {"answer": "It grows, because each stage adds annotation", "correct": false,
+       "feedback": "Annotation does add fields, but it is attached to a far smaller set of records. The overall trajectory is strongly downward: 150 GB of reads becomes a few hundred megabytes of variants."},
+      {"answer": "It stays about the same, since no information is lost", "correct": false,
+       "feedback": "A great deal is lost deliberately — coverage, quality scores, reads matching the reference. Losing it is what makes the result interpretable."},
+      {"answer": "It depends entirely on sequencing depth", "correct": false,
+       "feedback": "Depth sets the size of the starting files, but the pattern of shrinking at each stage holds at any depth."}
+    ]
+  },
+  {
+    "question": "What does this book mean by saying that every analysis should be checked against something external?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Results are compared with an independent source of truth, such as a benchmark genome or a reference panel", "correct": true,
+       "feedback": "Right, and genomics is unusual in how often this is possible. A pipeline that gives an answer with no way of checking it is one to distrust — including your own."},
+      {"answer": "Code should be reviewed by another person before use", "correct": false,
+       "feedback": "Good practice, but a different kind of checking. The point here is validating the output against known answers."},
+      {"answer": "Software should be run with default parameters", "correct": false,
+       "feedback": "Defaults are a starting point, not a form of validation."},
+      {"answer": "Analyses should be repeated on a second computer", "correct": false,
+       "feedback": "That tests reproducibility of the computation, not whether the answer is correct."}
+    ]
+  },
+  {
+    "question": "Why do the chapters of this book follow dependency order rather than historical order?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Later topics need concepts from earlier ones, so the order is set by what each chapter requires", "correct": true,
+       "feedback": "Right. Population structure has to come before the methods that correct for it, and variant calling before anything that interprets variants."},
+      {"answer": "Historical order would put the oldest techniques first, and those are no longer used", "correct": false,
+       "feedback": "Several older ideas are still central — the 1953 structure and Mendelian inheritance among them. The reason is dependency, not obsolescence."},
+      {"answer": "Dependency order matches the chronology of a sequencing experiment", "correct": false,
+       "feedback": "The early chapters do follow a pipeline, but the later ordering is driven by conceptual prerequisites rather than by laboratory workflow."},
+      {"answer": "It keeps the computational chapters together", "correct": false,
+       "feedback": "Computation runs through every chapter; it is not confined to a block."}
+    ]
+  }
+]
