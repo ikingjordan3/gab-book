@@ -41,8 +41,8 @@ A few are marked, following the convention of the *Current Opinion* journals:
 - **•** *Of special interest* — an important contribution, a useful method, or the clearest statement
   of an idea the chapter depends on.
 
-A marked reference carries a sentence or two saying why. The marks are deliberately scarce: a chapter
-usually has one of each.
+A marked reference carries a sentence or two saying why. Roughly one reference in five is marked, so
+a module of five or six papers usually has one or two.
 
 ### In the beginning there was computation
 
