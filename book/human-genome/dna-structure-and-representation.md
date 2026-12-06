@@ -30,11 +30,11 @@ structure they proposed is a double helix made up of two sugar-phosphate backbon
 directions, with pairs of hydrogen-bonded nitrogenous bases on the inside. Adenine (A) pairs with
 thymine (T) and guanine (G) pairs with cytosine (C).
 
-```{figure} images/dna_schematic.png
-:alt: Schematic double helix with two antiparallel backbones and base pairs A-T and G-C spanning the middle.
-:width: 420px
+```{figure} images/dna_helix.png
+:alt: Illustration of the DNA double helix: two antiparallel ribbons labelled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
+:width: 300px
 
-The structure. Two antiparallel backbones; bases paired A–T and G–C across the middle.
+The structure. Two antiparallel backbones, with bases paired A–T and G–C across the middle.
 ```
 
 In a sense, the DNA structure they propose is modest in its simplicity, and the paper's tone is
@@ -87,6 +87,14 @@ from one (plus) strand and half from the other (minus) strand. Practically, this
 variant reporting a change from a C to T nucleotide (C>T) on a gene's coding strand could appear as
 G>A in a variant annotation, if that gene is transcribed from the minus strand. The module on
 {doc}`coordinate-system` covers this issue and how to deal with it.
+
+```{figure} images/strand_variant.png
+:alt: Three stacked panels. The first shows a FASTA record holding a single strand. The second shows the same sequence as double-stranded DNA, with the plus strand marked as the one in the file and the minus strand as implied, and an arrow showing a gene transcribed right to left from the minus strand. The third shows the same variant written as C to T on the gene's coding strand and as G to A against the reference.
+:width: 820px
+
+One variant, two ways of writing it. The file holds the plus strand only, so a change reported on a
+minus-strand gene's own coding strand appears complemented when it is written against the reference.
+```
 
 It follows that generating the reverse-complement of a DNA sequence is a routine computational
 operation, and a short one. The python code below returns the original strand and reverse complement
