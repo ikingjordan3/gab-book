@@ -14,13 +14,16 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`life-as-computation`
 
-**After this module you should be able to:** map Turing's tape, Schrödinger's aperiodic crystal and
-von Neumann's self-description onto DNA, and say where each mapping holds and where it fails.
+**After this module you should be able to:** relate Turing's tape, Schrödinger's aperiodic crystal,
+and von Neumann's self-description to the structure and function of DNA, and appreciate where each
+comparison holds and where it breaks down.
 ```
 
-Between 1936 and 1949, three people described the essential features of the genetic material. None of
-them was working on genes. Their arguments were about computation, about physics, and about machines
-that build machines, and the convergence is the reason this book opens where it does.
+Between 1936 and 1949, three of the 20th century's greatest thinkers converged on the essential
+features of a genetic code. None of these scientists was working explicitly on genetics. They were
+focused instead on mathematics and physics, and the inferences that they drew were about computation,
+automata, and self-replicating machines. The convergence of their thinking on the digital code that
+underlies all of life is the reason why the book opens with their discoveries.
 
 ## Turing, 1936: the universal machine
 
