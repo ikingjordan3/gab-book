@@ -14,7 +14,7 @@ short self-check quiz.
 |---|---|---|
 | Computing the human genome | {doc}`Life as computation <life-as-computation>` | Defend the claim that life can be defined as computation and clarify what distinguishes that claim from a mere metaphor. |
 | Computing the human genome | {doc}`The logic of the tape <logic-of-the-tape>` | Relate Turing's tape, Schrödinger's aperiodic crystal, and von Neumann's self-description to the structure and function of DNA, and appreciate where each comparison holds and where it breaks down. |
-| Computing the human genome | {doc}`DNA delivers <dna-delivers>` | Explain how base pairing makes DNA a copyable digital store, and why a genome reduces to a text file. |
+| Computing the human genome | {doc}`DNA delivers <dna-delivers>` | Explain how base pairing rules make DNA a copyable store of information, and why a genome can therefore be faithfully represented as a text file. |
 | Computing the human genome | {doc}`How much information? <how-much-information>` | Compute the information content of a genome in bits and bytes, and explain why the files are so much larger. |
 | Computing the human genome | {doc}`Computing the human genome <computing-the-human-genome>` | Describe the path from sequence to interpretation that the rest of the book follows. |
 | Human reference genome | {doc}`Human genome by the numbers <genome-by-the-numbers>` | State the size and organization of the nuclear and mitochondrial genomes, and say where each number comes from. |

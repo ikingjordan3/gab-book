@@ -14,18 +14,21 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`logic-of-the-tape`
 
-**After this module you should be able to:** explain how base pairing makes DNA a copyable digital
-store, and why a genome therefore reduces to a text file.
+**After this module you should be able to:** explain how base pairing rules make DNA a copyable store
+of information, and why a genome can therefore be faithfully represented as a text file.
 ```
 
-Three predictions were on the table by 1949: a tape of discrete symbols, an aperiodic crystal carrying
-a code-script, and a description that is both interpreted and copied. In 1953 a structure turned up
-that satisfies all three at once.
+By 1949, three predictions had been made about the nature of life as an information carrying and
+processing machine: a tape made up of discrete symbols, an aperiodic crystal carrying a code-script,
+and a machine description that can be independently interpreted and copied. The structure of DNA
+reported in 1953 satisfied all three of these predictions at once.
 
 ## Watson and Crick, 1953
 
-The paper is one page. It proposes a double helix: two sugar-phosphate backbones running in opposite
-directions, with bases paired across the middle — adenine with thymine, guanine with cytosine.
+Watson and Crick's seminal *Nature* paper reporting the structure of DNA runs a single page. The
+structure they proposed is a double helix made up of two sugar-phosphate backbones running in opposite
+directions, with pairs of hydrogen-bonded nitrogenous bases on the inside. Adenine (A) pairs with
+thymine (T) and guanine (G) pairs with cytosine (C).
 
 ```{figure} images/dna_schematic.png
 :alt: Schematic double helix with two antiparallel backbones and base pairs A-T and G-C spanning the middle.
@@ -34,30 +37,37 @@ directions, with bases paired across the middle — adenine with thymine, guanin
 The structure. Two antiparallel backbones; bases paired A–T and G–C across the middle.
 ```
 
-The structural claim is modest. The consequence is not, and it is stated in a single sentence near the
-end of the paper — worth finding for yourself rather than having quoted at you. Specific pairing
-implies a **copying mechanism**: if the two strands come apart, each one specifies what must be laid
-down opposite it. Nothing else needs to be invented. The structure explains heredity.
+In a sense, the DNA structure they propose is modest in its simplicity, and the paper's tone is
+decidedly low-key. The implications of the structure, on the other hand, are profound. The famous line
+at the end of their paper drives this home: the specific pairing they have postulated, they note,
+"immediately suggests a possible copying mechanism for the genetic material." The structure points
+directly to a copying mechanism, with each strand serving as a template that specifies the sequence of
+its complement. In short, their DNA structural model explained heredity.
 
-This is von Neumann's dual role, made of atoms. The same molecule is interpreted — read out to make
-RNA and then protein — and copied, strand by strand, into the next cell.
+Their structural model also embodies the duality of von Neumann's dual self-replicating machines. The
+same DNA molecule can alternatively be interpreted — transcribed to make RNA, which is then translated
+to make protein — or copied into the next cell and across generations.
 
-## Why the alphabet matters
+## Why the DNA alphabet matters
 
-A four-letter alphabet, discrete and exact, is what makes the whole thing work:
+DNA's four-letter alphabet, both discrete and exact, is the physical essence of heredity:
 
-- **Discrete.** A base is A, T, G or C. There is no intermediate value to drift.
-- **Exact.** Pairing rules admit no near-misses. A has one partner.
-- **Unconstrained in order.** The backbone is regular; the sequence is free. This is Schrödinger's
-  aperiodic crystal exactly.
+- **Discrete.** The bases are A, T, G or C. There are no intermediate values that can drift into
+  noise.
+- **Exact.** The base-pairing rules are exact. Each base has one and only one partner.
+- **Unconstrained in order.** While the backbone is regular, the sequence of bases is free to vary.
+  This is exactly like Schrödinger's aperiodic crystal.
 
-Compare this with any analogue carrier. A concentration copied a thousand times is noise. A sequence
-of discrete symbols copied a thousand times, with error correction, is the same sequence.
+It is useful to compare this discrete code with an analog carrier of information. For instance, a
+concentration or gradient that is copied thousands of times will quickly become noise. A sequence of
+discrete symbols copied thousands of times, with error correction, remains the same.
 
 ## One strand is enough
 
-Base pairing is redundancy. Given one strand you can write the other, so storing both would double the
-space for no information gained.
+Base pairing provides the DNA structure with informational redundancy. Given the DNA sequence of one
+strand, oriented in the 5′ to 3′ direction by convention, you know the sequence of the other. For this
+reason, you can store a single DNA strand as text, thereby reducing the amount of data needed by half,
+without any loss of information.
 
 ```{figure} images/one_strand.png
 :alt: A short double-stranded sequence with the top strand coloured and the bottom strand greyed out, labelled as implied rather than stored.
@@ -66,13 +76,21 @@ space for no information gained.
 A reference genome stores one strand, written 5′ → 3′. The other is implied.
 ```
 
-This is why a FASTA record for a chromosome is a single strand, and it is also the source of a great
-deal of confusion later on: the strand that gets stored is an arbitrary choice of the assembly, not a
-property of the chromosome. About half of all genes are transcribed from the other one. A variant
-reported in a paper as C>T on a gene's coding strand may appear as G>A in a VCF file for exactly this
-reason. {doc}`coordinate-system` returns to this.
+The FASTA format is the simplest and most widely used plain-text file format used to store nucleotide
+(DNA or RNA) and amino acid (protein) sequences using single letter codes.
 
-Reverse-complementing is therefore a routine operation, and a short one:
+The redundancy of DNA sequence means that FASTA records only contain the sequence of a single strand
+in 5′ to 3′ orientation. The choice of which strand is stored in any FASTA record, referred to as the
+plus strand, is an arbitrary one based on the orientation of the larger sequence assembly in which its
+sequence is located. Thus, for any given chromosome, approximately half of all genes are transcribed
+from one (plus) strand and half from the other (minus) strand. Practically, this means that a genetic
+variant reporting a change from a C to T nucleotide (C>T) on a gene's coding strand could appear as
+G>A in a variant annotation, if that gene is transcribed from the minus strand. The module on
+{doc}`coordinate-system` covers this issue and how to deal with it.
+
+It follows that generating the reverse-complement of a DNA sequence is a routine computational
+operation, and a short one. The python code below returns the original strand and reverse complement
+of a short DNA sequence:
 
 ```{code-cell} ipython3
 COMPLEMENT = str.maketrans("ACGTacgt", "TGCAtgca")
@@ -80,31 +98,35 @@ COMPLEMENT = str.maketrans("ACGTacgt", "TGCAtgca")
 def reverse_complement(seq):
     return seq.translate(COMPLEMENT)[::-1]
 
-top = "GATCACAGGTCTATCA"
-print("stored strand :", top)
-print("implied strand:", reverse_complement(top))
+plus = "GATCACAGGTCTATCA"
+print("plus strand :", plus)
+print("minus strand:", reverse_complement(plus))
 ```
 
-Reading a sequence and its reverse complement gives the same molecule described from the other side —
-which is why a read that maps to the minus strand carries no less information than one that maps to
-the plus strand.
+Note that reading the original stored sequence (plus strand) and its reverse complement (minus
+strand), both in 5′ to 3′ orientation, gives equivalent DNA sequences. In other words, a sub-sequence
+that corresponds to the minus strand carries no less, or more, information than one that corresponds
+to the plus strand.
 
 ## From molecule to file
 
-Put the three properties together — discrete symbols, exact pairing, one strand sufficient — and a
-chromosome becomes a string over a four-letter alphabet. Writing it down loses nothing. That is a
-strong statement, and it is the licence for everything that follows in this book: alignment, variant
-calling, annotation and interpretation are all string operations.
+Considering all three of these DNA properties together — discrete symbols, exact base pairing, with
+one strand sufficient — genome sequences are represented as strings from a four-letter alphabet.
+Storing DNA sequences as strings in this way entails no loss of information; in computer science
+parlance it is 'lossless'. This basic fact facilitates all the bioinformatics analyses that follow in
+this book: sequence alignment, variant calling, and the myriad variant interpretation tools that we
+will deploy are all string operations.
 
-It is also, as it happens, reversible. In 2013 Goldman and colleagues encoded Shakespeare's sonnets
-and the Watson and Crick paper itself into synthesized DNA and read them back out. The tape runs in
-both directions.
+As a slightly less prosaic aside, the process I just described happens to be reversible. In 2013
+Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
+synthesized DNA and read them back out. The tape of life runs in both directions.
 
 ```{admonition} What the file does not contain
 :class: warning
-The sequence is not the whole of heredity. Methylation, chromatin state and three-dimensional
-organization all affect what is read and when, and none of them appears in a FASTA file. The genome is
-digital; the cell is not only digital.
+It is important to recall that DNA does not cover the whole of heredity. Epigenetic changes like
+methylation and chromatin modifications, along with the three-dimensional organization of the genome
+within the nucleus, all affect how genetic information is read and executed. While the genome is
+indeed digital, the nucleus and cell are far more.
 ```
 
 ## Self-check
