@@ -22,8 +22,8 @@ comparison holds and where it breaks down.
 Between 1936 and 1949, three of the 20th century's greatest thinkers converged on the essential
 features of a genetic code. None of these scientists was working explicitly on genetics. They were
 focused instead on mathematics and physics, and the inferences that they drew were about computation,
-automata, and self-replicating machines. The convergence of their thinking on the digital code that
-underlies all of life is the reason why the book opens with their discoveries.
+automata, and self-replicating machines. Nevertheless, the convergence of their thinking on the
+digital code that underlies all of life is the reason why the book opens with their discoveries.
 
 ## Turing, 1936: the universal machine
 
