@@ -12,7 +12,7 @@ short self-check quiz.
 
 | Lecture | Module | After this module you should be able to… |
 |---|---|---|
-| Computing the human genome | {doc}`Life as computation <life-as-computation>` | Defend the claim that life can be defined as computation, and clarify what distinguishes that claim from a mere metaphor. |
+| Computing the human genome | {doc}`Life as computation <life-as-computation>` | Defend the claim that life can be defined as computation and clarify what distinguishes that claim from a mere metaphor. |
 | Computing the human genome | {doc}`The logic of the tape <logic-of-the-tape>` | Map Turing's tape, Schrödinger's aperiodic crystal and von Neumann's self-description onto DNA, and say where each mapping fails. |
 | Computing the human genome | {doc}`DNA delivers <dna-delivers>` | Explain how base pairing makes DNA a copyable digital store, and why a genome reduces to a text file. |
 | Computing the human genome | {doc}`How much information? <how-much-information>` | Compute the information content of a genome in bits and bytes, and explain why the files are so much larger. |
