@@ -24,14 +24,12 @@ that build machines, and the convergence is the reason this book opens where it 
 
 ## Turing, 1936: the universal machine
 
-Alan Turing asked what it means for something to be computable, and answered with an imaginary device:
-an infinite **tape** divided into cells, each holding a symbol, and a head that can read a symbol,
-write a symbol, and move one cell left or right. What the machine does next depends only on the symbol
-under the head and the machine's current state. That is the entire apparatus.
-
-Two results matter here. First, this stripped-down device can compute anything that any mechanical
-procedure can compute. Second — the **universal** machine — one such machine can read a description of
-*any other* machine from its own tape and then behave like it.
+Alan Turing was an English mathematician and logician who pondered what it meant for something to be
+computable. His answer to this question was an imaginary device that consisted of an infinite **tape**
+made up of individual cells, each of which contained a symbol, paired with a head that could read or
+write a symbol, moving one cell at a time to the left or right. The machine's proximate action depends
+solely on the symbol under the head and the machine's corresponding state. This extraordinarily simple
+device is the universal Turing machine (UTM).
 
 ```{figure} images/turing_tape.png
 :alt: A Turing machine tape of discrete cells beside a strand of DNA, with symbols on the tape aligned to bases on the strand.
@@ -40,42 +38,54 @@ procedure can compute. Second — the **universal** machine — one such machine
 The tape is a linear sequence of discrete symbols that a head reads and acts on. So is a chromosome.
 ```
 
-The universal machine is why the analogy is not loose. A universal machine is **defined by what it
-computes**, not by what it is made of. The same computation can run on paper, on transistors, or on
-polymers.
+Turing's design of the UTM has two major implications. First, the machine can, in principle, compute
+anything that any mechanical procedure could compute. Second, the machine is universal in the sense
+that it can read a functional description of any other machine from its own tape and then perform the
+same operations as that machine.
+
+The universal nature of the UTM is what fits the analogy so well to DNA and the metaphor of life as
+information. This is because a universal machine is defined by what it is able to compute rather than
+the substance that it is made of. Any given computation executed by a UTM could be run on paper, on
+transistors, or on macromolecular polymers.
 
 ```{admonition} A caution about dates
 :class: note
-The paper was read to the London Mathematical Society in November 1936 and printed in the 1937 volume.
-It is cited both ways.
+Turing's UTM paper was presented to the London Mathematical Society in November 1936 and printed in
+the 1937 volume of their proceedings. It is often cited using either year.
 ```
 
 ## Schrödinger, 1944: the aperiodic crystal
 
-Erwin Schrödinger, a physicist, asked what physical object could carry heredity. His reasoning was one
-of elimination. A liquid is too disordered to hold a specification. A regular crystal — salt, say — is
-stable, but its structure repeats, and a repeating pattern carries almost no information: once you have
-seen one unit you have seen them all.
+Erwin Schrödinger was an Austrian theoretical physicist who sought to understand the properties
+required for a physical object to carry hereditary information. Schrödinger reasoned his way to an
+understanding via the process of elimination. He deduced that liquid would be too disordered to carry
+a specification, whereas a regular crystal, like salt, would be more stable, but its repeating
+structural pattern would carry little to no information (all units bearing the same configuration).
 
-What is needed is something with a crystal's stability and no repetition: an **aperiodic crystal**, a
-regular backbone carrying an irregular sequence. Schrödinger went further and called what it carried a
-**code-script**.
+Following this logic, he concluded that what was needed was stability of a crystal without its
+repetition. The hereditary object he landed on was an **aperiodic crystal**, consisting of a regular
+backbone supporting an irregular sequence of units. He even went as far as referring to the
+information carried by such an object as a **code-script**.
 
-This is a prediction, made nine years before the structure of DNA was known, and it is remarkably
-specific: a stable, ordered, non-repeating molecule holding a coded message. The double helix is a
-sugar-phosphate backbone — the regular part — carrying bases in any order at all.
+It is worth reiterating that Schrödinger made his prediction nine years before the structure of DNA
+was elucidated. Nevertheless, the properties of the aperiodic crystal he hypothesized — a stable,
+ordered, non-repeating molecule carrying a coded message — are remarkably similar to those of DNA.
+Indeed, the DNA double helix is characterized by a regular sugar-phosphate backbone that carries
+nitrogenous bases that assume any order at all.
 
 ## Von Neumann, 1948–49: the self-reproducing automaton
 
-John von Neumann asked a different question: what would a machine need in order to build a copy of
-itself? The problem is a logical one. If the machine contains a complete description of itself, that
-description must also describe the description, and the regress has no end.
+John von Neumann was a Hungarian American polymath, who made seminal contributions in math, physics,
+computer science, and engineering. Von Neumann asked a different question. He wanted to know what a
+machine would need to be able to make a copy of itself. The challenge was a logical one — it seemingly
+required an infinite regress loop. A self-replicating machine must contain a complete description of
+itself and that description must also describe the description, without end.
 
-His solution splits the description's role in two. The machine carries a description, and the
-description is used **twice**:
+His solution to this paradox was to divide the machine's description into two roles:
 
-- it is **interpreted** — read as instructions, and followed, to build the new machine; and
-- it is **copied** — treated as uninterpreted data, and transferred unchanged into the offspring.
+- it is **interpreted** as a set of instructions followed to build the new machine; and
+- it is **copied** as uninterpreted data and faithfully transferred to the next generation of
+  machines.
 
 ```{figure} images/dual_role.png
 :alt: A description used in two ways: interpreted as instructions to build a machine, and copied verbatim into the offspring.
@@ -84,40 +94,46 @@ description is used **twice**:
 The dual role of the description. Interpreted, it builds. Copied, it is inherited.
 ```
 
-The regress disappears because the copying step never looks inside the description. This is the
-sharpest of the three predictions, and it is a statement about DNA: a gene is **transcribed** when it
-is interpreted and **replicated** when it is copied, and these are different machineries acting on the
-same molecule.
+In this way, the regress is eliminated because the copying step does not treat the description as a
+set of instructions to execute. This distinction between instructions to be executed and information
+to be copied mirrors the role of DNA in the cell. Genes are transcribed with one set of molecular
+machinery when they are to be interpreted as a set of instructions, and they are replicated by a
+completely different machinery when they are to be copied as information.
 
-## The mapping, and where it fails
+## Where the connections fail
 
 | Turing machine | Cell |
 |---|---|
 | Tape | Chromosome |
-| Symbols on the tape | Bases |
-| Transition rules | Gene regulation: what is read, when |
+| Symbols on the tape | Nucleotide bases |
+| Transition rules | Genetic regulation and coding: what is read, when |
 | Head reading the tape | Polymerases and the rest of the machinery |
-| Description of another machine | A gene's coding sequence |
+| Description of another machine | Genetic code contained within DNA |
 
-The mapping holds in the ways that matter for this book: the information is discrete, linear,
-addressable by position, and separable from the machinery that reads it.
+The nexus between the predictions of Turing, Schrödinger, and von Neumann and the concept of DNA as a
+digital genetic code holds up well in ways that are directly relevant to this book: the information
+encoded by DNA is discrete, linear, position-specific, and separated from the machinery that reads it.
 
-It fails in ways worth saying out loud, because students will notice them and a sharp one will ask.
+However, these connections break down in important ways that bear mention.
 
-- **The tape is not read in one pass.** A Turing machine has a single head moving along the tape. A
-  nucleus has thousands of polymerases working simultaneously on the same chromosome, and most of the
-  genome is not being read at all at any moment.
-- **The rules are not external to the tape.** In a Turing machine the transition table is separate from
-  the tape. In a cell, the rules governing what gets read are themselves encoded on the chromosome, in
-  promoters and enhancers. The machine's program and its data are the same molecule.
-- **The tape is chemically modified.** Methylation and chromatin state change what is readable without
-  changing the sequence. Nothing in the Turing picture corresponds to a symbol that is present but
-  currently unreadable.
-- **Nothing is infinite.** The tape has 3.1 billion cells and that is all.
+- **The DNA tape is not read in a single pass.** A Turing machine contains a single head that moves
+  bidirectionally along the tape. A nucleus contains thousands of polymerases working simultaneously
+  on the same chromosome, even though most of the genome is not being read at any given moment.
+- **The encoding rules are not external to the tape.** A Turing machine contains a transition table
+  telling it what to do that is separate from the tape. In a cell, the rules governing what gets read
+  are themselves encoded on the chromosome by promoters and enhancers. In other words, the cellular
+  machinery's program and data are encoded in the same molecule.
+- **The tape is chemically modified.** All symbols present in the Turing machine are readable at any
+  given moment. Epigenetic modifications of the genome, methylation and chromatin states, can change
+  what is readable without altering the underlying DNA sequence.
+- **Nothing is infinite.** The Turing machine tape is infinite, whereas the human genome tape has a
+  large but finite number of units.
 
-None of these breaks the claim that the genome is a discrete, readable, copyable store. They tell you
-that the cell is a stranger machine than the one Turing imagined — and, usefully, each failure points
-at a real area of genomics: regulation, epigenetics, and the question of what is being read when.
+Having said that, none of these caveats negate the fact that the human genome is a discrete, readable,
+and copyable store of information. Still, the cell is an even stranger machine, and DNA a more
+marvelous code object, than the ones imagined by Turing, Schrödinger, and von Neumann. The dissonance
+between their imaginary machines and the reality of the cell underscores important areas of genome
+research on epigenetics and gene regulation.
 
 ## Self-check
 
