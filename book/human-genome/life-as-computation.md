@@ -9,7 +9,7 @@ kernelspec:
   name: python3
 ---
 
-# In the beginning there was computation
+# Life as computation
 
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** none
@@ -103,5 +103,5 @@ Pick an answer to see whether it is right and why. You can change your answer as
 :tags: [remove-input]
 import sys; sys.path.insert(0, "..")
 from gab_quiz import quiz
-quiz("quizzes/beginning-computation.json")
+quiz("quizzes/life-as-computation.json")
 ```

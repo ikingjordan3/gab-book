@@ -9,7 +9,7 @@ parts:
     chapters:
       - file: human-genome/index
         sections:
-          - file: human-genome/beginning-computation
+          - file: human-genome/life-as-computation
           - file: human-genome/logic-of-the-tape
           - file: human-genome/dna-delivers
           - file: human-genome/how-much-information
@@ -19,6 +19,7 @@ parts:
           - file: human-genome/coordinate-system
           - file: human-genome/building-the-reference
           - file: human-genome/one-variant
+          - file: human-genome/references
       - file: genomic-data-qc/index
       - file: read-mapping-variant-calling/index
       - file: genetic-inheritance/index
