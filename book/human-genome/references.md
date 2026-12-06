@@ -55,6 +55,10 @@ The Watson and Crick structure paper is one page, and the sentence about the cop
 worth finding for yourself. Their second paper of 1953 is the one that actually spells out
 replication, and Franklin and Gosling's paper appeared in the same issue of *Nature* as the first.
 
+Pearson and Lipman is here for the FASTA format rather than for the alignment program it describes.
+The format has no specification of its own; it is the program's input convention, adopted by everyone
+and written down by nobody — the same story as BED, two decades earlier.
+
 ```{bibliography}
 :filter: '"dna-delivers" in keywords'
 :list: bullet
