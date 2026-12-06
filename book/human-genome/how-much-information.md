@@ -12,7 +12,7 @@ kernelspec:
 # How much information?
 
 ```{admonition} Module at a glance
-**Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`dna-delivers`
+**Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`dna-structure-and-representation`
 
 **After this module you should be able to:** compute the information content of a human genome in bits
 and bytes, and explain why the files you actually work with are very much larger.

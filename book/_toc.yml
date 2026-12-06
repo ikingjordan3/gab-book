@@ -11,7 +11,7 @@ parts:
         sections:
           - file: human-genome/life-as-computation
           - file: human-genome/logic-of-the-tape
-          - file: human-genome/dna-delivers
+          - file: human-genome/dna-structure-and-representation
           - file: human-genome/how-much-information
           - file: human-genome/computing-the-human-genome
           - file: human-genome/genome-by-the-numbers

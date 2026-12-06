@@ -49,7 +49,7 @@ in full in the Illinois lectures of 1949.
 :list: bullet
 ```
 
-## DNA delivers
+## DNA structure and representation
 
 The Watson and Crick structure paper is one page, and the sentence about the copying mechanism is
 worth finding for yourself. Their second paper of 1953 is the one that actually spells out
@@ -60,7 +60,7 @@ The format has no specification of its own; it is the program's input convention
 and written down by nobody — the same story as BED, two decades earlier.
 
 ```{bibliography}
-:filter: '"dna-delivers" in keywords'
+:filter: '"dna-structure-and-representation" in keywords'
 :list: bullet
 ```
 
