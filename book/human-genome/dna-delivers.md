@@ -44,7 +44,7 @@ at the end of their paper drives this home: the specific pairing they have postu
 directly to a copying mechanism, with each strand serving as a template that specifies the sequence of
 its complement. In short, their DNA structural model explained heredity.
 
-Their structural model also embodies the duality of von Neumann's dual self-replicating machines. The
+Their structural model also embodies the duality of von Neumann's self-replicating machines. The
 same DNA molecule can alternatively be interpreted — transcribed to make RNA, which is then translated
 to make protein — or copied into the next cell and across generations.
 
@@ -70,10 +70,10 @@ reason, you can store a single DNA strand as text, thereby reducing the amount o
 without any loss of information.
 
 ```{figure} images/one_strand.png
-:alt: A short double-stranded sequence with the top strand coloured and the bottom strand greyed out, labelled as implied rather than stored.
+:alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
 :width: 660px
 
-A reference genome stores one strand, written 5′ → 3′. The other is implied.
+The plus strand is stored, written 5′ → 3′. The minus strand is implied by it.
 ```
 
 The FASTA format is the simplest and most widely used plain-text file format used to store nucleotide
