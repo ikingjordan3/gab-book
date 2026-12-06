@@ -3,56 +3,104 @@
     "question": "Why does specific base pairing explain heredity?",
     "type": "multiple_choice",
     "answers": [
-      {"answer": "If the strands separate, each one specifies the sequence that must be laid down opposite it", "correct": true,
-       "feedback": "Right. The copying mechanism falls out of the structure; nothing further has to be invented. That is the single sentence near the end of the 1953 paper."},
-      {"answer": "It makes the molecule stable enough to last a lifetime", "correct": false,
-       "feedback": "Pairing does stabilize the helix, but stability alone would not explain how a sequence is transmitted. The explanatory work is done by each strand specifying its partner."},
-      {"answer": "It allows the molecule to fold into shapes that act as enzymes", "correct": false,
-       "feedback": "That is closer to how RNA behaves. The 1953 argument is about templating, not catalysis."},
-      {"answer": "It guarantees that mutations never occur", "correct": false,
-       "feedback": "Copying is extremely accurate but not perfect — and if it were perfect there would be no variation, which is the subject of most of this book."}
+      {
+        "answer": "If the strands separate, each one specifies the sequence that must be laid down opposite it",
+        "correct": true,
+        "feedback": "Right. The copying mechanism falls out of the structure; nothing further has to be invented. That is the single sentence near the end of the 1953 paper."
+      },
+      {
+        "answer": "It makes the molecule stable enough to last a lifetime",
+        "correct": false,
+        "feedback": "Pairing does stabilize the helix, but stability alone would not explain how a sequence is transmitted. The explanatory work is done by each strand specifying its partner."
+      },
+      {
+        "answer": "It allows the molecule to fold into shapes that act as enzymes",
+        "correct": false,
+        "feedback": "That is closer to how RNA behaves. The 1953 argument is about templating, not catalysis."
+      },
+      {
+        "answer": "It guarantees that mutations never occur",
+        "correct": false,
+        "feedback": "Copying is extremely accurate but not perfect — and if it were perfect there would be no variation, which is the subject of most of this book."
+      }
     ]
   },
   {
     "question": "A reference genome stores only one strand. Why is the other one not stored?",
     "type": "multiple_choice",
     "answers": [
-      {"answer": "It is fully determined by the stored strand, so storing it adds no information", "correct": true,
-       "feedback": "Right. Base pairing is redundancy: given one strand you can write the other, so storing both would double the file for nothing."},
-      {"answer": "The other strand is not transcribed", "correct": false,
-       "feedback": "Both strands are transcribed — roughly half of all genes are read from the strand that the assembly does not store. This is exactly why strand confusion is a recurring problem."},
-      {"answer": "The other strand is chemically identical", "correct": false,
-       "feedback": "It is complementary, not identical. Being derivable is what makes it redundant."},
-      {"answer": "Sequencing machines only read one strand", "correct": false,
-       "feedback": "Reads come from both strands. The choice to store one is a property of the file format, not of the instrument."}
+      {
+        "answer": "It is fully determined by the stored strand, so storing it adds no information",
+        "correct": true,
+        "feedback": "Right. Base pairing is redundancy: given one strand you can write the other, so storing both would double the file for nothing."
+      },
+      {
+        "answer": "The other strand is not transcribed",
+        "correct": false,
+        "feedback": "Both strands are transcribed — roughly half of all genes are read from the strand that the assembly does not store. This is exactly why strand confusion is a recurring problem."
+      },
+      {
+        "answer": "The other strand is chemically identical",
+        "correct": false,
+        "feedback": "It is complementary, not identical. Being derivable is what makes it redundant."
+      },
+      {
+        "answer": "Sequencing machines only read one strand",
+        "correct": false,
+        "feedback": "Reads come from both strands. The choice to store one is a property of the file format, not of the instrument."
+      }
     ]
   },
   {
-    "question": "A variant is reported in a paper as C>T on a gene's coding strand, but appears in a VCF as G>A. What is the most likely explanation?",
+    "question": "A variant is reported in a paper as C>T on a gene's coding strand, but appears in a variant annotation as G>A. What is the most likely explanation?",
     "type": "multiple_choice",
     "answers": [
-      {"answer": "The gene is transcribed from the strand the assembly does not store, so the VCF reports the complement", "correct": true,
-       "feedback": "Right. The stored strand is an arbitrary choice of the assembly. Roughly half of genes are on the other one, and a C>T on the coding strand is then written G>A against the reference."},
-      {"answer": "The variant was called against a different genome build", "correct": false,
-       "feedback": "A build difference changes the coordinate, not the alleles. Here the position is the same and only the letters are complemented."},
-      {"answer": "The sequencing was done on the opposite strand", "correct": false,
-       "feedback": "Reads come from both strands routinely and are reverse-complemented during mapping; that does not change how the variant is written."},
-      {"answer": "It is a different variant at a nearby position", "correct": false,
-       "feedback": "Possible in principle, but C>T and G>A are exact complements, which points squarely at strand."}
+      {
+        "answer": "The gene is transcribed from the strand the assembly does not store, so the annotation reports the complement",
+        "correct": true,
+        "feedback": "Right. The stored strand is an arbitrary choice of the assembly. Roughly half of genes are on the other one, and a C>T on the coding strand is then written G>A against the reference."
+      },
+      {
+        "answer": "The variant was called against a different genome build",
+        "correct": false,
+        "feedback": "A build difference changes the coordinate, not the alleles. Here the position is the same and only the letters are complemented."
+      },
+      {
+        "answer": "The sequencing was done on the opposite strand",
+        "correct": false,
+        "feedback": "Reads come from both strands routinely and are reverse-complemented during mapping; that does not change how the variant is written."
+      },
+      {
+        "answer": "It is a different variant at a nearby position",
+        "correct": false,
+        "feedback": "Possible in principle, but C>T and G>A are exact complements, which points squarely at strand."
+      }
     ]
   },
   {
     "question": "Which of these is NOT captured by a FASTA file of a genome?",
     "type": "multiple_choice",
     "answers": [
-      {"answer": "Which regions are methylated", "correct": true,
-       "feedback": "Right. Methylation changes what is readable without changing the sequence, so it leaves no trace in the sequence file. The genome is digital; the cell is not only digital."},
-      {"answer": "The order of bases along a chromosome", "correct": false,
-       "feedback": "This is precisely what a FASTA file stores."},
-      {"answer": "The sequence of the strand that is not written down", "correct": false,
-       "feedback": "It is not written, but it is fully determined by the stored strand — so the file does capture it, implicitly."},
-      {"answer": "The length of each chromosome", "correct": false,
-       "feedback": "The length is just the number of characters in the record."}
+      {
+        "answer": "Which regions are methylated",
+        "correct": true,
+        "feedback": "Right. Methylation changes what is readable without changing the sequence, so it leaves no trace in the sequence file. The genome is digital; the cell is not only digital."
+      },
+      {
+        "answer": "The order of bases along a chromosome",
+        "correct": false,
+        "feedback": "This is precisely what a FASTA file stores."
+      },
+      {
+        "answer": "The sequence of the strand that is not written down",
+        "correct": false,
+        "feedback": "It is not written, but it is fully determined by the stored strand — so the file does capture it, implicitly."
+      },
+      {
+        "answer": "The length of each chromosome",
+        "correct": false,
+        "feedback": "The length is just the number of characters in the record."
+      }
     ]
   }
 ]

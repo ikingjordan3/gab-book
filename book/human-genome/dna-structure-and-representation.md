@@ -32,7 +32,7 @@ thymine (T) and guanine (G) pairs with cytosine (C).
 
 ```{figure} images/dna_helix.png
 :alt: Illustration of the DNA double helix: two antiparallel ribbons labelled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
-:width: 300px
+:width: 220px
 
 The structure. Two antiparallel backbones, with bases paired A–T and G–C across the middle.
 ```
