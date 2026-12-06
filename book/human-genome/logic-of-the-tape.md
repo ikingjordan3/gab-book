@@ -12,7 +12,7 @@ kernelspec:
 # The logic of the tape
 
 ```{admonition} Module at a glance
-**Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`beginning-computation`
+**Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`life-as-computation`
 
 **After this module you should be able to:** map Turing's tape, Schrödinger's aperiodic crystal and
 von Neumann's self-description onto DNA, and say where each mapping holds and where it fails.
