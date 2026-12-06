@@ -1,13 +1,14 @@
 # The human genome
 
-The two lectures in this chapter establish what a genome is and how it is represented. The first,
-*Computing the human genome*, argues that a genome is a store of information and that reading it is
-therefore a computational problem — an idea assembled between 1936 and 1953 by a mathematician, a
-physicist and another mathematician, none of them working on genes. The second, *Human reference
-genome*, turns that idea into numbers and addresses: how large the genome is, how it is organized, and
-how a reference sequence gives every nucleotide a coordinate that the rest of the book depends on.
+The two sections in this chapter provide an overview of the human genome and describe how sequence
+data are represented in bioinformatics data and analysis. The first section, *Computing the human
+genome*, uses computation as a metaphor to describe the structure and function of the human genome in
+terms of the storage, copying, and execution of information. The second section, *Human reference
+genome*, provides an overview of the scale and organization of the genome, detailing the development
+of the reference sequence over the last 25 years and how it is used to ground human genome analyses.
 
-Work through the modules in order. Each one ends with a short self-check quiz.
+As with every chapter, students should work through the modules in order, each of which ends with a
+short self-check quiz.
 
 | Lecture | Module | After this module you should be able to… |
 |---|---|---|
