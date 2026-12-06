@@ -46,7 +46,7 @@ positions where the reference is the unusual one.
 
 ## One strand, one allele
 
-{doc}`dna-delivers` established that base pairing makes one strand sufficient. Put that together with
+{doc}`dna-structure-and-representation` established that base pairing makes one strand sufficient. Put that together with
 haploidy and the definition is complete: a reference genome is **one strand, one allele per position,
 written as text**.
 

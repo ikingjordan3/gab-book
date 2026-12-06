@@ -9,7 +9,7 @@ kernelspec:
   name: python3
 ---
 
-# DNA delivers
+# DNA structure and representation
 
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`logic-of-the-tape`
@@ -62,7 +62,7 @@ It is useful to compare this discrete code with an analog carrier of information
 concentration or gradient that is copied thousands of times will quickly become noise. A sequence of
 discrete symbols copied thousands of times, with error correction, remains the same.
 
-## One strand is enough
+## One DNA strand is enough
 
 Base pairing provides the DNA structure with informational redundancy. Given the DNA sequence of one
 strand, oriented in the 5′ to 3′ direction by convention, you know the sequence of the other. For this
@@ -108,7 +108,7 @@ strand), both in 5′ to 3′ orientation, gives equivalent DNA sequences. In ot
 that corresponds to the minus strand carries no less, or more, information than one that corresponds
 to the plus strand.
 
-## From molecule to file
+## From molecule to file format
 
 Considering all three of these DNA properties together — discrete symbols, exact base pairing, with
 one strand sufficient — genome sequences are represented as strings from a four-letter alphabet.
@@ -137,5 +137,5 @@ Pick an answer to see whether it is right and why. You can change your answer as
 :tags: [remove-input]
 import sys; sys.path.insert(0, "..")
 from gab_quiz import quiz
-quiz("quizzes/dna-delivers.json")
+quiz("quizzes/dna-structure-and-representation.json")
 ```
