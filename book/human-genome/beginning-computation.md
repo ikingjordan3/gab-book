@@ -14,77 +14,86 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** none
 
-**After this module you should be able to:** state the claim that living things compute, and say what
-distinguishes that claim from a metaphor.
+**After this module you should be able to:** defend the claim that life can be defined as
+computation, and clarify what distinguishes that claim from a mere metaphor.
 ```
 
-A genome is usually introduced as a molecule. This book starts somewhere else: a genome is a store of
-information, and reading it is a computational problem. That is not a figure of speech dressed up as
-biology. It is a claim about what kind of object DNA is, and the rest of the book depends on it being
-true.
+Genomes are typically introduced in terms of their molecular structure and function. This book begins
+with a different premise — for the bioinformaticist, a genome is an information storage system, and
+reading the genome is a matter of computation. This formulation is intended as more than a metaphor;
+it is a central claim about how DNA makes us who we are, and how we can use computation to comprehend
+ourselves. The rest of this book, and the aim of the class that it supports, is to understand how the
+genome stores information and how computation can be used to convert that information into actionable
+knowledge.
 
 ## Life runs on information
 
-Consider what has to be true for you to exist. A single cell has to build a body, and then that body
-has to build more cells like it, for as long as the lineage lasts. The atoms doing the building are
-replaced continuously — almost nothing in you is the matter you started with. What persists is not
-material. It is a **specification**: a description of how to build and run the organism, copied from
-cell to cell and from generation to generation.
+Information is what converts matter into life. For life to exist, cells collaborate to build tissue
+and bodies, and those bodies in turn generate more of the same cells, ad infinitum, for as long as the
+lineage lasts. The material with which our bodies are built — the atoms and molecules that make up our
+cells — is continuously replaced throughout our life and across the generations. Information is what
+persists, not material. That information contains a specification — a description of how to build the
+organism and how to execute its functions. Crucially, that specification provides for its own copying,
+from cell to cell and from generation to generation.
 
-That specification has to have three properties, and it is worth noticing how demanding they are
-together:
+To do so, the specification must have three properties:
 
-- It must be **stable** enough to survive being copied billions of times.
-- It must be **readable** — something in the cell has to act on it.
-- It must be **copyable** without degrading, because an approximate copy of an approximate copy is
-  noise within a few generations.
+- It must be **readable**, so that the cell can faithfully execute its instructions.
+- It must be **copyable** without degradation to avoid the accumulation of noise within a few
+  generations.
+- It must be **stable** enough to survive being copied millions of times.
 
-Those are the requirements of a digital code, not of a chemical blob. Analogue quantities — a
-concentration, a temperature, a shade of colour — cannot be copied repeatedly without drift. Discrete
-symbols can.
+Those requirements necessitate a digital code. Discrete symbols can be copied repeatedly without
+drift, analog properties cannot.
 
-## What "computation" means here
+## What "computation" means for life
 
-Computation, in the sense used throughout this book, is not arithmetic and not something that happens
-inside a silicon chip. It is the manipulation of **discrete symbols according to rules**. A process is
-computational if you can describe it as reading symbols, applying a rule, and writing symbols —
-regardless of what the symbols are made of.
+Computation at the cellular level, and in the way that it is used throughout this book, does not refer
+to mathematical calculations or operations on a silicon chip. Here, computation means the manipulation
+of discrete symbols according to a set of rules. Any process can be described in terms of computation
+if it entails: reading symbols, applying rules, and writing symbols. This is true irrespective of what
+those symbols are made of.
 
-This is the property that makes the claim interesting rather than decorative. If computation were tied
-to a particular material, saying that cells compute would be a loose analogy. Because it is not —
-because the same computation can run on paper, on transistors, or on molecules — the claim that a cell
-computes is a claim about its logical organization, and it can be right or wrong.
+The key point is that computation is generalizable; it is not tied to any particular material. The
+computation performed by cells happens to be carried out on DNA symbols, but the same computation
+could, in principle, be run on paper or transistors. This general property is what allows us to
+compute the human genome using the tools and techniques of bioinformatics. It is what allows the
+sequence of the human genome, and all of its variations, to be converted into a digital form that can
+be manipulated by computers.
 
 ```{admonition} The claim to keep in view
 :class: tip
-*Everything alive is a computer.* Not *like* a computer. The argument is that replication, inheritance
-and development are symbol-manipulating processes, and that the molecule holding the symbols happens
-to be DNA.
+Life **is** computation. Not *like* computation. The core argument is that life — cellular function,
+replication, and inheritance — is a rule-bound, symbol-manipulating process, with DNA as the digital
+code that holds the symbols.
 ```
 
-## Why this is the first thing in a bioinformatics course
+## How this idea informs bioinformatics
 
-Three practical consequences follow immediately, and every later chapter uses them.
+The concept of life as computation has direct practical consequences for the bioinformatics work that
+we will do to comprehend the human genome.
 
-**A genome can be written down.** If the specification is discrete, it can be transcribed into a file
-without loss. A chromosome becomes a string. This is why the rest of the book can treat a genome as
-text — and why {doc}`one-variant` cares so much about exactly which text conventions are in use.
+**The genome can be written as text.** Given that DNA is discrete, it can be transcribed as text
+without any loss of information. Each chromosome in the human genome becomes a string of letters, and
+bioinformatics applications treat the genome as text. {doc}`one-variant` stresses the importance of
+which text conventions are in use.
 
-**Differences between genomes are differences between strings.** Finding what makes one person's
-genome unlike another's becomes a comparison problem, not a chemistry problem. That is the whole of
-{doc}`../read-mapping-variant-calling/index`.
+**Genetic variants can be characterized as differences between text strings.** Characterizing what
+makes one person's genome different from another's is a problem of comparing strings of text. The
+chapter on {doc}`../read-mapping-variant-calling/index` details how this principle is put into
+practice.
 
-**The rules are mechanical, so they can be automated.** Every tool in this course — aligners, variant
-callers, annotation pipelines — exists because the underlying operations are symbol manipulations that
-a machine can carry out.
+**The rules are mechanical, so they can be automated.** All of the bioinformatics applications used in
+this course — read mappers, variant callers, and variant analysis tools — work based on symbol
+manipulations that can be automatically executed by machines.
 
-## Where this came from
+## The origins of this idea
 
-The idea did not arrive with genomics. It was assembled between 1936 and 1953 by people who were not,
-for the most part, biologists: a mathematician asking what a machine could compute, a physicist asking
-what life is, and a mathematician asking how a machine could build a copy of itself. All three
-described something very like DNA before anyone had seen it. That is the subject of
-{doc}`logic-of-the-tape`.
+The idea that life can be defined as computation does not come from genomics (or even genetics). It
+emerged in the mid-20th century from scientists who were not, for the most part, biologists: a
+physicist asking what life is and a pair of mathematicians pondering how machines could compute and
+build copies of themselves. All three of these great thinkers described a digital code very much like
+DNA before anyone knew of its structure. This is the subject of {doc}`logic-of-the-tape`.
 
 ## Self-check
 
