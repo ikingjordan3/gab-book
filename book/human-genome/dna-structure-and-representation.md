@@ -96,8 +96,9 @@ it.
 :alt: Three stacked panels. The first shows a FASTA record holding a single strand. The second shows the same sequence as double-stranded DNA, with the plus strand marked as the one in the file and the minus strand as implied, and an arrow showing a gene transcribed right to left from the minus strand. The third shows the same variant written as C to T on the gene's coding strand and as G to A against the reference.
 :width: 820px
 
-One variant, two ways of writing it. The file holds the plus strand only, so a change reported on a
-minus-strand gene's own coding strand appears complemented when it is written against the reference.
+One variant, two ways of representing it. The FASTA file holds the plus strand only, so a change
+reported on a minus-strand gene's own coding strand appears complemented when it is written against
+the reference.
 ```
 
 For bioinformatics, generating the reverse-complement of a DNA sequence is a routine computational
@@ -129,8 +130,8 @@ to additional letters that represent incompletely specified nucleotide positions
 (A or G), Y for pYrimidine (C or T), and N for aNY base, among others. Storing DNA sequences as
 strings in this way entails no loss of information; in computer science parlance, it is 'lossless'.
 This basic fact facilitates all of the bioinformatics analyses that follow in this book: sequence
-alignment, variant calling, and the myriad variant interpretation tools that we will deploy all boil
-down to string operations.
+alignment, variant calling, and the myriad variant interpretation tools that we will deploy all rely
+on string operations.
 
 As a slightly less prosaic aside, the process I just described happens to be reversible. In 2013
 Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
