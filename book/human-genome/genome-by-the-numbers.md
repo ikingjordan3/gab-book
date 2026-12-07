@@ -73,7 +73,7 @@ sequence cut that number by more than half to an estimated 30,000–40,000 genes
 {cite}`ihgsc2001initial`, and the current best
 estimate is just under 20,000 protein-coding genes. Each of these revisions in the number of human
 protein-coding genes has been a result of better evidence, and the direction of change has been
-consistently downward. There are also an estimated ~43,500 non-protein-coding genes, including small
+consistently downward {cite}`harrow2012gencode,frankish2019gencode,mudge2025gencode`. There are also an estimated ~43,500 non-protein-coding genes, including small
 non-coding RNA genes such as miRNAs, snRNAs, rRNAs, and tRNAs, along with numerous long non-coding
 RNAs {cite}`mudge2025gencode`. The number of non-protein-coding genes, which are even more difficult
 to unambiguously characterize, is likely to be far more uncertain than the number of protein-coding

@@ -30,7 +30,7 @@ From a binding site to a genome, on a logarithmic axis. Roughly eight and a half
 This axis in the figure above is logarithmic, which makes it a bit difficult to appreciate the size
 differences and ranges for the genomic features shown. A typical transcription factor binding site is
 ~10 bp; nucleosomes are wrapped twice by ~147 bp of DNA {cite}`luger1997crystal`; a typical exon is ~150 bp, whereas introns
-average ~3–6 kb. Protein-coding genes normally range in size from ~10–30 kb, but the shortest
+average ~3–6 kb. Protein-coding genes normally range in size from ~10–50 kb, but the shortest
 protein-coding gene (*MLDHR*) is 96 bp {cite}`mudge2025gencode`, and the longest (*RBFOX1*) is
 ~2.5 Mb {cite}`piovesan2019human`. Chromosomes range from
 47–250 Mb, and the haploid genome is 3.1 Gb. There is an 8.5 order of magnitude difference between
@@ -84,7 +84,7 @@ regulate. In addition to being upstream of the genes they regulate, as shown in 
 enhancers can be found in introns of the genes they regulate or introns of different genes, or on the
 other side of one or more neighboring genes. This is because DNA loops to bring enhancers and their
 target promoters into contact, underscoring the importance of the three-dimensional structure of the
-genome. In fact, the linear distance between enhancers and their target promoters says little about
+genome {cite}`liebermanaiden2009comprehensive,rao2014threedimensional`. In fact, the linear distance between enhancers and their target promoters says little about
 which genes are regulated by which enhancers.
 
 ```{figure} images/enhancer_promoter.png
