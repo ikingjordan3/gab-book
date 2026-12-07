@@ -29,9 +29,10 @@ From a binding site to a genome, on a logarithmic axis. Roughly eight and a half
 
 This axis in the figure above is logarithmic, which makes it a bit difficult to appreciate the size
 differences and ranges for the genomic features shown. A typical transcription factor binding site is
-~10 bp; nucleosomes are wrapped twice by ~147 bp of DNA; a typical exon is ~150 bp, whereas introns
+~10 bp; nucleosomes are wrapped twice by ~147 bp of DNA {cite}`luger1997crystal`; a typical exon is ~150 bp, whereas introns
 average ~3–6 kb. Protein-coding genes normally range in size from ~10–30 kb, but the shortest
-protein-coding gene (*MLDHR*) is 96 bp, and the longest (*RBFOX1*) is ~2.5 Mb. Chromosomes range from
+protein-coding gene (*MLDHR*) is 96 bp {cite}`mudge2025gencode`, and the longest (*RBFOX1*) is
+~2.5 Mb {cite}`piovesan2019human`. Chromosomes range from
 47–250 Mb, and the haploid genome is 3.1 Gb. There is an 8.5 order of magnitude difference between
 the extremes of this size range.
 
@@ -57,7 +58,8 @@ exon sequence.
 There are several practical consequences of the exon–intron size difference:
 
 - **Protein-coding sequences are a small fraction of total gene sequence.** Protein-coding exons are
-  ~1% of the genome sequence, compared to ~40% for complete gene sequences (exons and introns).
+  ~1% of the genome sequence, compared to ~40% for complete gene sequences (exons and introns)
+  {cite}`piovesan2019human`.
 - **Exome sequencing** covers ~1–2% of the genome, which is why it is relatively inexpensive, but it
   does not capture much of the regulatory sequence, which is why it is limited.
 - **Splice site variants are functionally important.** A variant at an intron–exon boundary can
