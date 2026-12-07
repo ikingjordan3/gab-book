@@ -69,7 +69,8 @@ this course actually samples.
 
 The number of protein-coding genes is the estimate that has changed the most over time. Estimates of
 the human gene number before the genome was sequenced were as high as 100,000. The 2001 draft
-sequence cut that number by more than half to an estimated 30,000–40,000 genes, and the current best
+sequence cut that number by more than half to an estimated 30,000–40,000 genes
+{cite}`ihgsc2001initial`, and the current best
 estimate is just under 20,000 protein-coding genes. Each of these revisions in the number of human
 protein-coding genes has been a result of better evidence, and the direction of change has been
 consistently downward. There are also an estimated ~43,500 non-protein-coding genes, including small
