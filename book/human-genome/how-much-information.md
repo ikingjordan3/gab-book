@@ -44,12 +44,6 @@ Roughly **775 MB** for one copy of the genome, or about 1.5 GB for the diploid p
 carry. The number is worth holding on to because it is so unimpressive: the complete specification for
 building a human being fits comfortably on a single compact disc, with room to spare.
 
-```{admonition} For the students who have never seen one
-:class: tip
-A CD holds about 700 MB. It is worth asking the room whether anyone can say what one is — the
-comparison is now thirty years old, and the blank looks are themselves informative.
-```
-
 ## Why 2 bits per base is an upper bound
 
 The calculation above assumes every base is an independent, equally likely choice. Real genomes are
