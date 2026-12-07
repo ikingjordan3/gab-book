@@ -14,8 +14,8 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Human reference genome &nbsp;·&nbsp; **Prerequisite:** {doc}`genome-by-the-numbers`
 
-**After this module you should be able to:** relate gene structure and regulatory elements to the
-scale of the genome, and explain why most functional sequence is not coding.
+**After this module you should be able to:** (1) relate gene structure and regulatory elements to the
+size of the genome, and (2) explain why most functional sequence is non-coding.
 ```
 
 ## Everything on one axis
@@ -27,14 +27,18 @@ scale of the genome, and explain why most functional sequence is not coding.
 From a binding site to a genome, on a logarithmic axis. Roughly eight and a half orders of magnitude.
 ```
 
-The axis is logarithmic, which the eye does not read as logarithmic. A transcription factor binding
-site is about 10 bp; a nucleosome wraps 147 bp; a typical exon is around 150 bp; a gene runs from
-10 kb to several hundred kb; a chromosome is 47–250 Mb; the haploid genome is 3.1 Gb. That is
-8.5 orders of magnitude between the ends.
+This axis in the figure above is logarithmic, which makes it a bit difficult to appreciate the size
+differences and ranges for the genomic features shown. A typical transcription factor binding site is
+~10 bp; nucleosomes are wrapped twice by ~147 bp of DNA; a typical exon is ~150 bp, whereas introns
+average ~3–6 kb. Protein-coding genes normally range in size from ~10–30 kb, but the shortest
+protein-coding gene (*MLDHR*) is 96 bp, and the longest (*DMD*) is ~2.5 Mb. Chromosomes range from
+47–250 Mb, and the haploid genome is 3.1 Gb. There is an 8.5 order of magnitude difference between
+the extremes of this size range.
 
-Two readings are worth drawing out. The mitochondrial genome sits between a gene and a chromosome — it
-is a genome by function, not by size. And a binding site is about the length of a sequencing read's
-seed, which is the structural reason regulatory variants are easy to sequence and hard to interpret.
+A couple of other observations on the sizes of genomic features bear mentioning. The entire
+mitochondrial genome is much closer in size to a gene than a nuclear chromosome, underscoring its
+unique origin and distinct function. The small size of transcription factor binding sites makes them
+simultaneously easy to sequence and difficult to characterize.
 
 ## Gene structure
 
@@ -45,27 +49,31 @@ seed, which is the structural reason regulatory variants are easy to sequence an
 Exons are short; introns are long. The figure is drawn closer to scale than most.
 ```
 
-Most textbook diagrams draw fat exons separated by thin gaps, which gets the proportions backwards. A
-human exon averages about 150 bp. A human intron averages several thousand, and the largest run past a
-megabase. The *DMD* gene is 2.2 Mb of genomic sequence encoding an mRNA of about 14 kb.
+Many textbook figures render wide exons separated by narrow introns, which gets gene proportions
+exactly backwards. Introns are typically an order of magnitude larger than exons, with the largest
+introns measuring more than 1 Mb. The aforementioned *DMD* gene covers 2.5 Mb of sequence, including
+only 14 kb of exon sequence.
 
-The consequences are practical:
+There are several practical consequences of the exon–intron size difference:
 
-- A gene's **coding sequence** is a small fraction of its genomic footprint. Across the genome,
-  protein-coding exons are about 1% of the sequence.
-- **Splice sites** are therefore high-value targets. A variant at an intron–exon boundary can remove
-  an entire exon from the transcript, and such variants are a recurring cause of rare,
+- **Protein-coding sequences are a small fraction of total gene sequence.** Protein-coding exons are
+  ~1% of the genome sequence, compared to ~40% for complete gene sequences (exons and introns).
+- **Exome sequencing** covers ~1–2% of the genome, which is why it is relatively inexpensive, but it
+  does not capture much of the regulatory sequence, which is why it is limited.
+- **Splice site variants are functionally important.** A variant at an intron–exon boundary can
+  remove an entire exon from the transcript, and such variants are a recurring cause of rare,
   monogenic disease.
-- An **exome** capture experiment sequences roughly 1–2% of the genome, which is why it is cheap, and
-  misses everything regulatory, which is why it is limited.
 
 ## Transcribed does not mean coding
 
-A gene's promoter sits immediately upstream of its transcription start site. **Enhancers** need not:
-they can be tens or hundreds of kilobases away, in an intron of the same gene, in an intron of a
-different gene, or on the other side of a neighbouring gene entirely. The DNA loops so that an
-enhancer and its target promoter come into contact, and the linear distance on the chromosome says
-little about which gene an enhancer controls.
+Genes' core promoter sequences are immediately upstream of their transcription start sites.
+Enhancers, on the other hand, can be tens or hundreds of kilobases away from the genes that they
+regulate. In addition to being upstream of the genes they regulate, as shown in the figure below,
+enhancers can be found in introns of the genes they regulate or introns of different genes, or on the
+other side of one or more neighboring genes. This is because DNA loops to bring enhancers and their
+target promoters into contact, underscoring the importance of the three-dimensional structure of the
+genome. In fact, the linear distance between enhancers and their target promoters says little about
+which genes are regulated by which enhancers.
 
 ```{figure} images/enhancer_promoter.png
 :alt: An enhancer far from its target gene contacts the promoter through a loop in the DNA, skipping over an intervening gene.
@@ -74,14 +82,19 @@ little about which gene an enhancer controls.
 An enhancer reaches its promoter by looping, and may skip the gene in between.
 ```
 
-ENCODE mapped these elements across 147 cell types and found biochemical activity over roughly 80% of
-the genome — a figure that provoked an immediate and useful argument about whether biochemical
-activity is the same thing as function. Treat the number as a measurement of activity, not a count of
-functional bases.
+The ENCODE consortium mapped regulatory elements and chromatin modifications across 147 cell types
+and concluded that 80% of the genome showed evidence of biochemical activity, consistent with a
+functional role for the majority of the human genome {cite}`encode2012integrated`. If this were true,
+it would be a major paradigm shift. This claim led to a major pushback from evolutionary biologists
+who emphasized the far smaller portion of the genome (2–15%) that was under purifying selection,
+which would be expected for functionally relevant sequences
+{cite}`graur2013immortality,doolittle2013junk`. The 80% figure is best considered as a measure of
+activity rather than biological function per se.
 
-This is why a variant's nearest gene is not reliably the gene it affects — a point that returns with
-force in the chapter on complex traits and GWAS, where most association signals fall outside coding
-sequence.
+Bearing these facts about regulatory sequences in mind, it should be stressed that a genetic
+variant's nearest gene is not always the one that it affects. This point will become particularly
+relevant in the chapters on complex traits and GWAS, where most genetic associations map to
+non-protein-coding sequences.
 
 ```{code-cell} ipython3
 genome = 3.1e9
@@ -92,10 +105,14 @@ print(f"an exome experiment therefore reads roughly {coding/1e6:.0f}–{2*coding
 
 ## Why this matters for the reference
 
-Scale explains why a reference genome is indispensable. Reads are 100–300 bp for short-read
-sequencing. A gene is three to four orders of magnitude longer; a chromosome, six. Nothing about a
-single read tells you where it came from. The only way to place it is to compare it with a sequence
-that already has coordinates — which is the subject of {doc}`coordinate-system`.
+The sizes of the genomic features described here highlight the importance of the human reference
+genome. Short-read sequencing reads are typically 100–300 bp in length. Genes are 3–4 orders of
+magnitude longer, and chromosomes are 6 orders of magnitude longer. For the most part, reads from the
+newer long-read sequencing technology don't come close to the lengths of genes or chromosomes either.
+Individual sequence reads mean nothing without their broader genomic context. They must be mapped to
+the coordinate system and sequence context provided by the human genome reference sequence and its
+annotations. The {doc}`reference as a coordinate system <coordinate-system>` module explains how the
+reference sequence facilitates the interpretation of sequence read data.
 
 ## Self-check
 
