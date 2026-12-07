@@ -25,10 +25,12 @@ reported in 1953 satisfied all three of these predictions at once.
 
 ## Watson and Crick, 1953
 
-Watson and Crick's seminal *Nature* paper reporting the structure of DNA runs a single page. The
-structure they proposed is a double helix made up of two sugar-phosphate backbones running in opposite
-directions, with pairs of hydrogen-bonded nitrogenous bases on the inside. Adenine (A) pairs with
-thymine (T) and guanine (G) pairs with cytosine (C).
+Watson and Crick's seminal *Nature* paper reporting the structure of DNA (deoxyribonucleic acid) runs
+a single page. The structure that they proposed is a double helix made up of two sugar-phosphate
+backbones running in opposite directions, with pairs of hydrogen-bonded nitrogenous bases on the
+inside. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
+and 3′ ("three prime") describe the two ends of each single DNA strand, corresponding to which carbon
+atom on the deoxyribose sugar molecule is exposed.
 
 ```{figure} images/dna_helix.png
 :alt: Illustration of the DNA double helix: two antiparallel ribbons labelled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
@@ -37,12 +39,13 @@ thymine (T) and guanine (G) pairs with cytosine (C).
 The structure. Two antiparallel backbones, with bases paired A–T and G–C across the middle.
 ```
 
-In a sense, the DNA structure they propose is modest in its simplicity, and the paper's tone is
+In a sense, the DNA structure that they proposed is modest in its simplicity, and the paper's tone is
 decidedly low-key. The implications of the structure, on the other hand, are profound. The famous line
 at the end of their paper drives this home: the specific pairing they have postulated, they note,
-"immediately suggests a possible copying mechanism for the genetic material." The structure points
-directly to a copying mechanism, with each strand serving as a template that specifies the sequence of
-its complement. In short, their DNA structural model explained heredity.
+"immediately suggests a possible copying mechanism for the genetic material." Indeed, the structure
+points directly to a copying mechanism, with each strand serving as a template that specifies the
+sequence of its complement. In short, their DNA structural model explained the molecular mechanism of
+heredity.
 
 Their structural model also embodies the duality of von Neumann's self-replicating machines. The
 same DNA molecule can alternatively be interpreted — transcribed to make RNA, which is then translated
@@ -58,9 +61,10 @@ DNA's four-letter alphabet, both discrete and exact, is the physical essence of 
 - **Unconstrained in order.** While the backbone is regular, the sequence of bases is free to vary.
   This is exactly like Schrödinger's aperiodic crystal.
 
-It is useful to compare this discrete code with an analog carrier of information. For instance, a
-concentration or gradient that is copied thousands of times will quickly become noise. A sequence of
-discrete symbols copied thousands of times, with error correction, remains the same.
+It is useful to compare this discrete code with an analog carrier of information. For instance, an
+analog concentration or gradient that is copied thousands of times will quickly become noise. A
+sequence of discrete symbols copied thousands of times, with error correction, remains the same in
+perpetuity.
 
 ## One DNA strand is enough
 
@@ -77,16 +81,16 @@ The plus strand is stored, written 5′ → 3′. The minus strand is implied by
 ```
 
 The FASTA format is the simplest and most widely used plain-text file format used to store nucleotide
-(DNA or RNA) and amino acid (protein) sequences using single letter codes.
-
-The redundancy of DNA sequence means that FASTA records only contain the sequence of a single strand
-in 5′ to 3′ orientation. The choice of which strand is stored in any FASTA record, referred to as the
-plus strand, is an arbitrary one based on the orientation of the larger sequence assembly in which its
-sequence is located. Thus, for any given chromosome, approximately half of all genes are transcribed
-from one (plus) strand and half from the other (minus) strand. Practically, this means that a genetic
-variant reporting a change from a C to T nucleotide (C>T) on a gene's coding strand could appear as
-G>A in a variant annotation, if that gene is transcribed from the minus strand. The module on
-{doc}`coordinate-system` covers this issue and how to deal with it.
+(DNA or RNA) and amino acid (protein) sequences using single letter codes. The redundancy of DNA
+sequence means that FASTA records only contain the sequence of a single strand in 5′ to 3′
+orientation. The choice of which strand is stored in any FASTA record, referred to as the plus strand,
+is an arbitrary one typically based on the orientation of the larger sequence assembly or chromosome
+in which its sub-sequence is located. Thus, for any given chromosome, approximately half of all genes
+are transcribed from one (plus) strand and half from the other (minus) strand. Practically, this means
+that a genetic variant reporting a change from a C to T nucleotide (C>T) on a gene's coding strand
+could appear as G>A in a variant annotation, if that gene is transcribed from the minus strand. The
+{doc}`coordinate-system` module covers this issue in detail and provides insight on how to deal with
+it.
 
 ```{figure} images/strand_variant.png
 :alt: Three stacked panels. The first shows a FASTA record holding a single strand. The second shows the same sequence as double-stranded DNA, with the plus strand marked as the one in the file and the minus strand as implied, and an arrow showing a gene transcribed right to left from the minus strand. The third shows the same variant written as C to T on the gene's coding strand and as G to A against the reference.
@@ -96,9 +100,9 @@ One variant, two ways of writing it. The file holds the plus strand only, so a c
 minus-strand gene's own coding strand appears complemented when it is written against the reference.
 ```
 
-It follows that generating the reverse-complement of a DNA sequence is a routine computational
+For bioinformatics, generating the reverse-complement of a DNA sequence is a routine computational
 operation, and a short one. The python code below returns the original strand and reverse complement
-of a short DNA sequence:
+of a short DNA sequence, try it yourself:
 
 ```{code-cell} ipython3
 COMPLEMENT = str.maketrans("ACGTacgt", "TGCAtgca")
@@ -119,11 +123,14 @@ to the plus strand.
 ## From molecule to file format
 
 Considering all three of these DNA properties together — discrete symbols, exact base pairing, with
-one strand sufficient — genome sequences are represented as strings from a four-letter alphabet.
-Storing DNA sequences as strings in this way entails no loss of information; in computer science
-parlance it is 'lossless'. This basic fact facilitates all the bioinformatics analyses that follow in
-this book: sequence alignment, variant calling, and the myriad variant interpretation tools that we
-will deploy are all string operations.
+one strand sufficient — genome sequences can be represented as strings from a four-letter alphabet. In
+practice, the string alphabet used to represent DNA sequences can be slightly more complicated owing
+to additional letters that represent incompletely specified nucleotide positions: e.g., R for puRine
+(A or G), Y for pYrimidine (C or T), and N for aNY base, among others. Storing DNA sequences as
+strings in this way entails no loss of information; in computer science parlance, it is 'lossless'.
+This basic fact facilitates all of the bioinformatics analyses that follow in this book: sequence
+alignment, variant calling, and the myriad variant interpretation tools that we will deploy all boil
+down to string operations.
 
 As a slightly less prosaic aside, the process I just described happens to be reversible. In 2013
 Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
