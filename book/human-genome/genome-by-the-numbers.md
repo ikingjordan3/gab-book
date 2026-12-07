@@ -110,16 +110,17 @@ The mitochondrial genome: 16,569 bp, circular, densely packed.
 | tRNA genes | 22 |
 | Copies per cell | hundreds to thousands |
 
-Three features make it behave unlike the nuclear genome, and all three matter later in the course. It
-is **maternally inherited**, so it does not recombine and traces a single maternal lineage over time.
-It is present in **many copies per cell**, so a mutation can be present in some copies and not
-others; this is known as *heteroplasmy*, and it has no nuclear equivalent. Finally, the mitochondrial
-genome is **densely packed**; almost every base is gene coding, with essentially no introns.
+There are three features that distinguish the mitochondrial genome from the nuclear genome, all of
+which will become relevant for the analyses described later in this book. It is **maternally
+inherited**, so it does not recombine and traces a single maternal lineage over time. It is present
+in **many copies per cell**, so a mutation can be present in some copies and not others; this is
+known as *heteroplasmy*, and it has no nuclear equivalent. Finally, the mitochondrial genome is
+**densely packed**; almost every base is gene coding, with essentially no introns.
 
 Its small size is also worth noting. At 16.6 kb it is about the size of a single average human gene.
-The distinct size and structure of the mitochondrial genome led Lynn Margulis to propose her
-endosymbiotic theory of how eukaryotic cells evolved from a symbiotic union in which an ancestral
-host cell engulfed free-living bacteria that eventually became mitochondria.
+The presence of a small circular genome in the mitochondria was a major piece of evidence that led
+Lynn Margulis to propose her endosymbiotic theory for the origin of eukaryotes
+{cite}`sagan1967origin`.
 
 ## Self-check
 
