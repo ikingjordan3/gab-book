@@ -12,7 +12,7 @@ kernelspec:
 # Computing the human genome
 
 ```{admonition} Module at a glance
-**Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`how-much-information`
+**Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`amount-of-information`
 
 **After this module you should be able to:** describe the path from sequence to interpretation that
 the rest of this book follows, and say what each stage adds.

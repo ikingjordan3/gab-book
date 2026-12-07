@@ -64,14 +64,14 @@ and written down by nobody — the same story as BED, two decades earlier.
 :list: bullet
 ```
 
-## How much information?
+## Amount of information in the genome
 
 Shannon is the source of what "information" means once this chapter puts a number on the genome.
 Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
 synthesized DNA and read them back, which is the tape running in the other direction.
 
 ```{bibliography}
-:filter: '"how-much-information" in keywords'
+:filter: '"amount-of-information" in keywords'
 :list: bullet
 ```
 
