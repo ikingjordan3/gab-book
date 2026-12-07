@@ -64,6 +64,9 @@ There are several practical consequences of the exon–intron size difference:
   remove an entire exon from the transcript, and such variants are a recurring cause of rare,
   monogenic disease.
 
+This python code calculates the amount of genome sequence covered by an exome sequencing
+experiment.
+
 ```{code-cell} ipython3
 genome = 3.1e9
 coding = 0.01 * genome
