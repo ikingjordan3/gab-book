@@ -46,9 +46,16 @@ positions where the reference is the unusual one.
 
 ## One strand, one allele
 
-{doc}`dna-structure-and-representation` established that base pairing makes one strand sufficient. Put that together with
-haploidy and the definition is complete: a reference genome is **one strand, one allele per position,
-written as text**.
+{doc}`dna-structure-and-representation` established that base pairing makes one strand sufficient. Put
+that together with haploidy and the definition is complete: a reference genome is **one strand, one
+allele per position, written as text**.
+
+```{figure} images/one_strand.png
+:alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
+:width: 660px
+
+The plus strand is stored, written 5′ → 3′. The minus strand is implied by it.
+```
 
 ## Why variant calling needs one
 

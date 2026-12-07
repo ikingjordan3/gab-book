@@ -34,7 +34,7 @@ atom on the deoxyribose sugar molecule is exposed.
 
 ```{figure} images/dna_helix.png
 :alt: Illustration of the DNA double helix: two antiparallel ribbons labelled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
-:width: 220px
+:width: 165px
 
 The structure. Two antiparallel backbones, with bases paired A–T and G–C across the middle.
 ```
@@ -71,13 +71,6 @@ Base pairing provides the DNA structure with informational redundancy. Given the
 strand, oriented in the 5′ to 3′ direction by convention, you know the sequence of the other. For this
 reason, you can store a single DNA strand as text, thereby reducing the amount of data needed by half,
 without any loss of information.
-
-```{figure} images/one_strand.png
-:alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
-:width: 660px
-
-The plus strand is stored, written 5′ → 3′. The minus strand is implied by it.
-```
 
 The FASTA format is the simplest and most widely used plain-text file format used to store nucleotide
 (DNA or RNA) and amino acid (protein) sequences using single letter codes. The redundancy of DNA
