@@ -54,8 +54,8 @@ The consequences are practical:
 - A gene's **coding sequence** is a small fraction of its genomic footprint. Across the genome,
   protein-coding exons are about 1% of the sequence.
 - **Splice sites** are therefore high-value targets. A variant at an intron–exon boundary can remove
-  an entire exon from the transcript, and such variants are a recurring cause of disease in
-  {doc}`../monogenic-disease/index`.
+  an entire exon from the transcript, and such variants are a recurring cause of rare,
+  monogenic disease.
 - An **exome** capture experiment sequences roughly 1–2% of the genome, which is why it is cheap, and
   misses everything regulatory, which is why it is limited.
 
@@ -80,7 +80,7 @@ activity is the same thing as function. Treat the number as a measurement of act
 functional bases.
 
 This is why a variant's nearest gene is not reliably the gene it affects — a point that returns with
-force in {doc}`../complex-traits-gwas/index`, where most association signals fall outside coding
+force in the chapter on complex traits and GWAS, where most association signals fall outside coding
 sequence.
 
 ```{code-cell} ipython3
