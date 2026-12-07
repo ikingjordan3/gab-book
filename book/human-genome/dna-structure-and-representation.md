@@ -28,7 +28,7 @@ reported in 1953 satisfied all three of these predictions at once.
 Watson and Crick's seminal *Nature* paper reporting the structure of DNA (deoxyribonucleic acid) runs
 a single page {cite}`watson1953structure`. The structure that they proposed is a double helix made up of two sugar-phosphate
 backbones running in opposite directions, with pairs of hydrogen-bonded nitrogenous bases on the
-inside. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
+inside {cite}`wilkins1953molecular,franklin1953configuration`. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
 and 3′ ("three prime") describe the two ends of each single DNA strand, corresponding to which carbon
 atom on the deoxyribose sugar molecule is exposed.
 
@@ -49,11 +49,6 @@ heredity {cite}`watson1953genetical`.
 Their structural model also embodies the duality of von Neumann's self-replicating machines. The
 same DNA molecule can alternatively be interpreted — transcribed to make RNA, which is then translated
 to make protein — or copied into the next cell and across generations.
-
-Watson and Crick's model rested on X-ray diffraction evidence, and the two experimental papers
-reporting that evidence appeared immediately after theirs in the same issue of *Nature*: one from
-Wilkins, Stokes and Wilson, and one from Franklin and Gosling
-{cite}`wilkins1953molecular,franklin1953configuration`.
 
 ## Why the DNA alphabet matters
 
