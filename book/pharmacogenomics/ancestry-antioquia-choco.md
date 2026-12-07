@@ -19,7 +19,7 @@ kernelspec:
 
 Colombian populations are **admixed**: three-way mixtures of African, European and Native American
 ancestry, in proportions that differ sharply from place to place. The formal methods for estimating
-ancestry come later, in {doc}`../genetic-diversity-pca/index` and
+ancestry come later, in {doc}`../genetic-variation-popgen/index` and
 {doc}`../genetic-ancestry-admixture/index`. Here we only need to read the output.
 
 ## Ancestry proportions across populations

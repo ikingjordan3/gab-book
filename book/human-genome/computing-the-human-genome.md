@@ -41,8 +41,8 @@ interpretation of human genetic variation:
 Each step in this process results in a loss of information but a gain in knowledge. 100 GB of
 sequence reads does not tell us anything about an individual, whereas 4 million variants gets us a lot
 closer to biological insight. Indeed, a single genetic variant with a known clinical consequence can
-be directly actionable. A pathogenic G>T variant at position 682 of the *LDLR* gene coding sequence,
-resulting in a premature stop codon, causes familial hypercholesterolemia. This variant not only
+be directly actionable. A pathogenic G>T variant at position 682 of the *LDLR* gene coding sequence —
+c.682G>T (p.Glu228Ter) — resulting in a premature stop codon, causes familial hypercholesterolemia. This variant not only
 causes disease, but it is actionable. Early, aggressive lipid-lowering therapy can greatly reduce the
 risk of disease for variant carriers, and family cascade screening can identify affected relatives at
 high risk of disease.
@@ -70,23 +70,26 @@ implementation and execution of bioinformatics pipelines are increasingly outsou
 
 ## What the rest of the book does
 
-The chapters follow dependency order rather than historical order. Each one needs the one before it:
+The chapters follow dependency order rather than historical order: every concept is taught before the
+chapter that needs it. Chapters 1 to 7 are the genome and its variation, building a variant call set
+and then describing variation across populations. Chapters 8 to 14 are disease and the clinic.
 
-1. **The human genome** — this chapter. What a genome is, and the reference that gives every base an
-   address.
-2. **Genomic data and quality control** — where sequence data comes from and how to tell whether it is
-   any good.
-3. **Read mapping and variant calling** — turning reads into differences, and checking them against a
-   truth set.
-4. **Genetic inheritance** and **rare, monogenic disease** — how variants travel through families, and
-   what happens when one of them breaks a gene outright.
-5. **Clinical genetic testing** — how a laboratory decides whether a variant means anything.
-6. **Complex traits, GWAS and polygenic scores** — what to do when thousands of variants each
-   contribute a little.
-7. **Cancer genomics** and **pharmacogenomics** — somatic variation, and variation that predicts drug
-   response.
-8. **Genetic diversity, PCA, ancestry and admixture** — the population structure that all of the above
-   depends on.
+| Ch | Chapter | What it adds |
+|---|---|---|
+| 1 | The human genome | What a genome is, and the reference that gives every base an address |
+| 2 | Genomic data & quality control | Where sequence data comes from, and how to tell whether it is any good |
+| 3 | Read to genome mapping | Placing short reads on the reference |
+| 4 | Variant calling | Turning alignments into differences, scored against a truth set |
+| 5 | Genetic variation & population genetics | Allele and genotype frequencies, Hardy-Weinberg, heterozygosity, *F*~ST~ |
+| 6 | Genetic ancestry & admixture | Genotype-based ancestry inference: principal components and admixture |
+| 7 | Local & fine-scale ancestry | Haplotype-based inference, chromosome by chromosome |
+| 8 | Rare, monogenic disease | What happens when one variant breaks a gene outright |
+| 9 | Clinical genetic testing | How a laboratory decides whether a variant means anything |
+| 10 | Complex traits & GWAS | What to do when thousands of variants each contribute a little |
+| 11 | Post-GWAS analysis | Fine mapping, colocalization, and getting from a locus to a gene |
+| 12 | Polygenic risk scores | Turning association statistics into prediction for an individual |
+| 13 | Cancer genomics | Somatic variation, and the tumour profile that guides treatment |
+| 14 | Pharmacogenomics | Variation that predicts how a person responds to a drug |
 
 Interpretation is the destination. The early chapters exist to get you there with results you can
 defend.

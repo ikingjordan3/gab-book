@@ -38,7 +38,7 @@ The intuition is all we need here:
 Human populations are mostly in the first regime: typical genome-wide $F_{ST}$ between continental groups
 is on the order of 0.1. That is what makes the next result notable. The estimator itself, its variance
 components, and its relationship to principal components analysis come in
-{doc}`../genetic-diversity-pca/index`.
+{doc}`../genetic-variation-popgen/index`.
 
 ## PharmaSNPs are unusually variable and unusually differentiated
 

@@ -1,4 +1,4 @@
-# Complex traits and GWAS
+# Complex traits & GWAS
 
 The two lectures in this chapter move from **why** common diseases run in families without following Mendel's
 rules to **how** genome-wide association studies (GWAS) find the variants involved.

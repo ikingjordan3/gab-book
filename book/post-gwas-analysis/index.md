@@ -1,4 +1,4 @@
-# Genetic inheritance
+# Post-GWAS analysis
 
 ```{note}
 This chapter is being planned. Its modules, quizzes and lab notebook will appear here.
