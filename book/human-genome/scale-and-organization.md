@@ -64,6 +64,13 @@ There are several practical consequences of the exon–intron size difference:
   remove an entire exon from the transcript, and such variants are a recurring cause of rare,
   monogenic disease.
 
+```{code-cell} ipython3
+genome = 3.1e9
+coding = 0.01 * genome
+print(f"protein-coding exons: {coding/1e6:.0f} Mb, about {100*coding/genome:.0f}% of the genome")
+print(f"an exome experiment therefore reads roughly {coding/1e6:.0f}–{2*coding/1e6:.0f} Mb")
+```
+
 ## Transcribed does not mean coding
 
 Genes' core promoter sequences are immediately upstream of their transcription start sites.
@@ -95,13 +102,6 @@ Bearing these facts about regulatory sequences in mind, it should be stressed th
 variant's nearest gene is not always the one that it affects. This point will become particularly
 relevant in the chapters on complex traits and GWAS, where most genetic associations map to
 non-protein-coding sequences.
-
-```{code-cell} ipython3
-genome = 3.1e9
-coding = 0.01 * genome
-print(f"protein-coding exons: {coding/1e6:.0f} Mb, about {100*coding/genome:.0f}% of the genome")
-print(f"an exome experiment therefore reads roughly {coding/1e6:.0f}–{2*coding/1e6:.0f} Mb")
-```
 
 ## Why this matters for the reference
 
