@@ -110,7 +110,7 @@ completely different machinery when they are to be copied as information.
 |---|---|
 | Tape | Chromosome |
 | Symbols on the tape | Nucleotide bases |
-| Transition rules | Genetic regulation and coding: what is read, when |
+| Transition rules | Genetic regulation and coding |
 | Head reading the tape | Polymerases and the rest of the machinery |
 | Description of another machine | Genetic code contained within DNA |
 
