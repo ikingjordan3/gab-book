@@ -94,7 +94,7 @@ down.
 ## One variant: rs7903146
 
 `rs7903146`, in an intron of *TCF7L2*, is the strongest common genetic risk factor for type 2 diabetes
-known. It will reappear in {doc}`../complex-traits-gwas/index`. Here it serves as a worked example.
+known. It will reappear when we come to complex traits and GWAS. Here it serves as a worked example.
 
 ```{figure} images/liftover_tcf7l2.png
 :alt: The same variant shown on two genome builds, with the GRCh37 and GRCh38 coordinates and the 1.76 megabase difference between them marked.
