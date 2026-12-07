@@ -53,7 +53,7 @@ reliable results. The last two steps are where the open problems remain. Most of
 focused on these last two areas in light of the challenges that they entail and the opportunities that
 they provide.
 
-## What makes results trustworthy
+## What makes results reliable
 
 For the results of any genome analysis to be reliable, they must be checked against an external source
 of ground-truth.
@@ -68,7 +68,7 @@ produces a result that cannot be externally validated is one that should be trea
 caution. This is especially relevant in the age of artificial intelligence (AI), where the
 implementation and execution of bioinformatics pipelines are increasingly outsourced to AI agents.
 
-## What the rest of the book does
+## The structure of this book
 
 The chapters follow dependency order rather than historical order. Each one needs the one before it:
 
