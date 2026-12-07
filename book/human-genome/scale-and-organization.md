@@ -31,7 +31,7 @@ This axis in the figure above is logarithmic, which makes it a bit difficult to 
 differences and ranges for the genomic features shown. A typical transcription factor binding site is
 ~10 bp; nucleosomes are wrapped twice by ~147 bp of DNA; a typical exon is ~150 bp, whereas introns
 average ~3–6 kb. Protein-coding genes normally range in size from ~10–30 kb, but the shortest
-protein-coding gene (*MLDHR*) is 96 bp, and the longest (*DMD*) is ~2.5 Mb. Chromosomes range from
+protein-coding gene (*MLDHR*) is 96 bp, and the longest (*RBFOX1*) is ~2.5 Mb. Chromosomes range from
 47–250 Mb, and the haploid genome is 3.1 Gb. There is an 8.5 order of magnitude difference between
 the extremes of this size range.
 
@@ -51,8 +51,8 @@ Exons are short; introns are long. The figure is drawn closer to scale than most
 
 Many textbook figures render wide exons separated by narrow introns, which gets gene proportions
 exactly backwards. Introns are typically an order of magnitude larger than exons, with the largest
-introns measuring more than 1 Mb. The aforementioned *DMD* gene covers 2.5 Mb of sequence, including
-only 14 kb of exon sequence.
+introns measuring more than 1 Mb. The *DMD* gene covers 2.2 Mb of sequence, but encodes only 14 kb of
+exon sequence.
 
 There are several practical consequences of the exon–intron size difference:
 
