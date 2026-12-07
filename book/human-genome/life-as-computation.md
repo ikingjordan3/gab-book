@@ -14,8 +14,8 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** none
 
-**After this module you should be able to:** defend the claim that life can be defined as computation
-and clarify what distinguishes that claim from a mere metaphor.
+**After this module you should be able to:** (1) defend the claim that life can be defined as computation,
+and (2) clarify what distinguishes that claim from a mere metaphor.
 ```
 
 Genomes are typically introduced in terms of their molecular structure and function. This book begins
