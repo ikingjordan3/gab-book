@@ -14,8 +14,8 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`life-as-computation`
 
-**After this module you should be able to:** relate Turing's tape, Schrödinger's aperiodic crystal,
-and von Neumann's self-description to the structure and function of DNA, and appreciate where each
+**After this module you should be able to:** (1) relate Turing's tape, Schrödinger's aperiodic crystal,
+and von Neumann's self-description to the structure and function of DNA, and (2) appreciate where each
 comparison holds and where it breaks down.
 ```
 
