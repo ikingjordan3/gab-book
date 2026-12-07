@@ -42,7 +42,8 @@ Each step in this process results in a loss of information but a gain in knowled
 sequence reads does not tell us anything about an individual, whereas 4 million variants gets us a lot
 closer to biological insight. Indeed, a single genetic variant with a known clinical consequence can
 be directly actionable. A pathogenic G>T variant at position 682 of the *LDLR* gene coding sequence —
-c.682G>T (p.Glu228Ter) — resulting in a premature stop codon, causes familial hypercholesterolemia. This variant not only
+c.682G>T (p.Glu228Ter) — resulting in a premature stop codon, causes familial hypercholesterolemia
+{cite}`hobbs1992molecular`. This variant not only
 causes disease, but it is actionable. Early, aggressive lipid-lowering therapy can greatly reduce the
 risk of disease for variant carriers, and family cascade screening can identify affected relatives at
 high risk of disease.
