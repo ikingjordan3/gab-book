@@ -41,8 +41,7 @@ The structure. Two antiparallel backbones, with bases paired A–T and G–C acr
 
 In a sense, the DNA structure that they proposed is modest in its simplicity, and the paper's tone is
 decidedly low-key. The implications of the structure, on the other hand, are profound. The famous line
-at the end of their paper drives this home: the specific pairing they have postulated, they note,
-"immediately suggests a possible copying mechanism for the genetic material." Indeed, the structure
+at the end of their paper drives this home: "*It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material.*" Indeed, the structure
 points directly to a copying mechanism, with each strand serving as a template that specifies the
 sequence of its complement. In short, their DNA structural model explained the molecular mechanism of
 heredity.
