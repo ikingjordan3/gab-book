@@ -14,8 +14,8 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`logic-of-the-tape`
 
-**After this module you should be able to:** explain how base pairing rules make DNA a copyable store
-of information, and why a genome can therefore be faithfully represented as a text file.
+**After this module you should be able to:** (1) explain how base pairing rules make DNA a copyable store
+of information and (2) explain why a genome can therefore be faithfully represented as a text file.
 ```
 
 By 1949, three predictions had been made about the nature of life as an information carrying and
