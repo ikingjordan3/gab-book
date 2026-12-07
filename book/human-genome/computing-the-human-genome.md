@@ -68,38 +68,41 @@ produces a result that cannot be externally validated is one that should be trea
 caution. This is especially relevant in the age of artificial intelligence (AI), where the
 implementation and execution of bioinformatics pipelines are increasingly outsourced to AI agents.
 
-## The structure of this book
+## Structure and content of the book
 
-The chapters follow dependency order rather than historical order: every concept is taught before the
-chapter that needs it. Chapters 1 to 7 are the genome and its variation, building a variant call set
-and then describing variation across populations. Chapters 8 to 14 are disease and the clinic.
+The chapters of this book follow the dependency order of the bioinformatics analyses that are
+presented; every concept is presented before the next chapter where it is needed. Chapters 1-4 cover
+the concepts and tools needed to generate a reliable set of human genetic variants. The remaining
+chapters are about the biological interpretation of these genetic variants -- what genetic variation
+means for who we are. Chapters 5-7 cover genome variation and ancestry, and chapters 8-14 cover
+various aspects of clinical genetics.
 
 | Ch | Chapter | What it adds |
 |---|---|---|
-| 1 | The human genome | What a genome is, and the reference that gives every base an address |
-| 2 | Genomic data & quality control | Where sequence data comes from, and how to tell whether it is any good |
-| 3 | Read to genome mapping | Placing short reads on the reference |
-| 4 | Variant calling | Turning alignments into differences, scored against a truth set |
-| 5 | Genetic variation & population genetics | Allele and genotype frequencies, Hardy-Weinberg, heterozygosity, *F*~ST~ |
+| 1 | The human genome | The nature of the human genome and its reference sequence |
+| 2 | Genomic data & quality control | Accessing human genome sequence data and assessing its quality |
+| 3 | Read to genome mapping | Mapping sequence reads to the human genome reference |
+| 4 | Variant calling | Analyzing mapped sequence reads to call genetic variants |
+| 5 | Genetic variation & population genetics | Allele and genotype frequencies, Hardy-Weinberg, heterozygosity, $F_{ST}$ |
 | 6 | Genetic ancestry & admixture | Genotype-based ancestry inference: principal components and admixture |
-| 7 | Local & fine-scale ancestry | Haplotype-based inference, chromosome by chromosome |
-| 8 | Rare, monogenic disease | What happens when one variant breaks a gene outright |
-| 9 | Clinical genetic testing | How a laboratory decides whether a variant means anything |
-| 10 | Complex traits & GWAS | What to do when thousands of variants each contribute a little |
-| 11 | Post-GWAS analysis | Fine mapping, colocalization, and getting from a locus to a gene |
-| 12 | Polygenic risk scores | Turning association statistics into prediction for an individual |
-| 13 | Cancer genomics | Somatic variation, and the tumour profile that guides treatment |
+| 7 | Local & fine-scale ancestry | Haplotype-based ancestry inference, chromosome by chromosome |
+| 8 | Rare, monogenic disease | Discovery of genetic variants that cause disease |
+| 9 | Clinical genetic testing | Testing for genetic variants that cause disease |
+| 10 | Complex traits & GWAS | Genetic associations with common, complex disease |
+| 11 | Post-GWAS analysis | Going from genetic associations to biological insight |
+| 12 | Polygenic risk scores | Turning association statistics into disease risk prediction |
+| 13 | Cancer genomics | Somatic variation, and the tumor profile that guides treatment |
 | 14 | Pharmacogenomics | Variation that predicts how a person responds to a drug |
 
-Interpretation is the destination. The early chapters exist to get you there with results you can
-defend.
+## Genomics and Applied Bioinformatics textbook
 
-## The textbook
-
-This book, *Computing the Human Genome*, is the reading for the course. Each chapter corresponds to a
-week; each module to a block of a lecture, with more detail than the lecture has time for. Work through
-the modules in order, answer the self-check questions, and arrive at the Friday lab having already met
-the ideas you are about to use.
+*Computing the Human Genome* was written as the companion textbook for the Genomics & Applied
+Bioinformatics (BIOS 4150 / BIOL 6150) course that I teach at Georgia Tech. Each chapter corresponds
+to one week of class material. Each module corresponds to a single lecture block, with more
+information than the lecture has time to cover. For students of my course, the expectation is that
+you will work through the modules in order prior to class, answer the self-check questions for each
+module, attend Monday and Wednesday lectures, and arrive at the Friday lab session having already
+assimilated the concepts that you will then put into action with your class projects.
 
 ## Self-check
 
