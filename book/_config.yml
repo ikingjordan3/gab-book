@@ -37,6 +37,17 @@ sphinx:
     # with {cite}`key`; each chapter's references page renders one ```{bibliography}` filtered on
     # the chapter slug in an entry's keywords. The unsrt style numbers entries in the order they
     # are first cited, so the numbers run 1, 2, 3 through each chapter.
+    # The left sidebar is built from _toc.yml, so unreleased chapters would not appear at all.
+    # forthcoming.html appends their names below the navigation, for readers to see what is coming.
+    templates_path:
+      - _templates
+    html_sidebars:
+      "**":
+        - navbar-logo.html
+        - icon-links.html
+        - search-button-field.html
+        - sbt-sidebar-nav.html
+        - forthcoming.html
     bibtex_bibfiles:
       - references.bib
     bibtex_default_style: unsrt
