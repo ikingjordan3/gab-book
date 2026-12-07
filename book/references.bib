@@ -1,28 +1,21 @@
-% Computing the Human Genome — bibliography
+% Computing the Human Genome -- bibliography
 %
-% One entry per work. The `keywords` field carries the module slug (and the chapter slug), which is
-% what per-module bibliographies filter on, e.g.
+% One entry per work. The `keywords` field carries the chapter slug (and the module slug, as a note
+% of where the work is introduced). Each chapter's references page renders a single bibliography
+% filtered on the chapter slug:
 %
 %     ```{bibliography}
-%     :filter: '"logic-of-the-tape" in keywords'   <- note the outer single quotes: MyST parses
-%                                                     options as YAML, so a value that starts with a
-%                                                     double quote must be wrapped
-%     :list: bullet
+%     :filter: '"human-genome" in keywords'   <- note the outer single quotes: MyST parses
+%                                                options as YAML, so a value that starts with a
+%                                                double quote must be wrapped
 %     ```
 %
-% Add the module slug to an entry's keywords to make it appear in that module's reading list.
-% Keep the slugs disjoint: a key rendered by two bibliography directives on the SAME page is a
-% duplicate target. List a work under the module that assigns it and mention it in prose elsewhere.
+% Cite a work in the module text with {cite}`key`. The unsrt style numbers entries in the order they
+% are first cited, so the numbers run 1, 2, 3 through each chapter. Anything matching the filter but
+% never cited is still listed, after the cited works.
 %
-% TODO: {cite}/{cite:t} roles currently fail with "could not find bibtex key" in this build even
-% though the bibliography directives resolve the same keys. Module pages name works in prose until
-% that is sorted out; the bibliography directives below are unaffected.
-
-% ---------------------------------------------------------------------------
-% Chapter 1 · The human genome
-% ---------------------------------------------------------------------------
-
-% --- Module: in the beginning there was computation ---
+% Numbering restarts in each chapter, so _config.yml silences bibtex.duplicate_label and
+% bibtex.duplicate_citation. Labels and links are page-local and correct.
 
 @book{aguerayarcas2025intelligence,
   author    = {Ag{\"u}era y Arcas, Blaise},
@@ -31,10 +24,7 @@
   address   = {Cambridge, MA},
   year      = {2025},
   isbn      = {9780262049955},
-  annote    = {The fullest statement of the argument this lecture opens with: that everything alive is a
-               computer, and that life, evolution and AI are stages of one computational process. An essay
-               version appeared as "In the Beginning, There Was Computation" (Nautilus, 19 August 2024).},
-  keywords  = {human-genome, life-as-computation, interest-special}
+  keywords  = {human-genome, life-as-computation}
 }
 
 @misc{aguerayarcas2024computational,
@@ -44,8 +34,7 @@
   howpublished = {arXiv:2406.19108 [cs.NE]},
   year         = {2024},
   doi          = {10.48550/arXiv.2406.19108},
-  note         = {Preprint. The experiments behind the essay: random programs with no fitness landscape
-                  give rise to self-replicators},
+  note         = {Preprint},
   keywords     = {human-genome, life-as-computation}
 }
 
@@ -59,9 +48,7 @@
   pages   = {e2220022120},
   doi     = {10.1073/pnas.2220022120},
   note    = {PMID 37307461; PMC10288622},
-  annote   = {Makes this chapter's argument — life as computation, DNA as the tape — from inside structural
-              biology rather than from outside it. Short and open access.},
-  keywords = {human-genome, life-as-computation, interest-special}
+  keywords = {human-genome, life-as-computation}
 }
 
 % --- Module: the logic of the tape ---
@@ -76,10 +63,7 @@
   pages   = {230--265},
   doi     = {10.1112/plms/s2-42.1.230},
   note    = {Read to the Society in November 1936 and usually dated 1936; printed in the 1937 volume},
-  annote   = {Defines computation itself — a machine reading and writing symbols on a tape — and proves that one
-              such machine can run any program written on its own tape. Every claim this book makes about
-              reading a genome computationally traces back here.},
-  keywords = {human-genome, logic-of-the-tape, interest-outstanding}
+  keywords = {human-genome, logic-of-the-tape}
 }
 
 @book{schrodinger1944what,
@@ -89,10 +73,7 @@
   address   = {Cambridge},
   year      = {1944},
   note      = {Ch.~2 introduces the hereditary ``code-script''; Ch.~5--6 the ``aperiodic crystal''},
-  annote   = {Predicted that heredity would be carried by an aperiodic crystal holding a code-script, nine years
-              before anyone saw the structure of DNA. The reasoning is physical rather than biological, and
-              still startling.},
-  keywords  = {human-genome, logic-of-the-tape, interest-special}
+  keywords  = {human-genome, logic-of-the-tape}
 }
 
 @incollection{vonneumann1951automata,
@@ -131,9 +112,7 @@
   pages   = {737--738},
   doi     = {10.1038/171737a0},
   note    = {PMID 13054692},
-  annote   = {One page that gave biology its central object. The structure explains heredity because the base
-              pairing implies the copying mechanism, in the famous sentence near the end.},
-  keywords = {human-genome, dna-structure-and-representation, interest-outstanding}
+  keywords = {human-genome, dna-structure-and-representation}
 }
 
 @article{watson1953genetical,
@@ -182,9 +161,7 @@
   pages   = {444--448},
   doi     = {10.1038/nature01410},
   note    = {PMID 12540920},
-  annote   = {The clearest short statement of the claim this chapter is built on: that the genome is digital
-                in the strict sense, and that this is why it reduces to a text file.},
-  keywords = {human-genome, dna-structure-and-representation, interest-special}
+  keywords = {human-genome, dna-structure-and-representation}
 }
 
 % --- Module: how much information? ---
@@ -199,9 +176,7 @@
   pages   = {379--423},
   doi     = {10.1002/j.1538-7305.1948.tb01338.x},
   note    = {Continued in 27(4):623--656},
-  annote   = {Founded information theory and gave information a unit. Without it, asking how much information a
-              genome holds has no answer, only a metaphor.},
-  keywords = {human-genome, amount-of-information, interest-outstanding}
+  keywords = {human-genome, amount-of-information}
 }
 
 @article{goldman2013towards,
@@ -230,9 +205,7 @@
   pages   = {860--921},
   doi     = {10.1038/35057062},
   note    = {PMID 11237011; the public draft},
-  annote   = {The draft human genome, and the start of everything this course does. Worth reading for the
-              analysis as much as the sequence: the gene count alone overturned a decade of expectation.},
-  keywords = {human-genome, building-the-reference, interest-outstanding}
+  keywords = {human-genome, building-the-reference}
 }
 
 @article{venter2001sequence,
@@ -257,7 +230,7 @@
   number  = {7011},
   pages   = {931--945},
   doi     = {10.1038/nature03001},
-  note    = {PMID 15496913; Build 35: 2.85 Gbp in 341 gaps, about 99\% of euchromatin},
+  note    = {PMID 15496913; Build 35},
   keywords = {human-genome, genome-by-the-numbers}
 }
 
@@ -271,11 +244,8 @@
   number  = {7},
   pages   = {e1001091},
   doi     = {10.1371/journal.pbio.1001091},
-  note    = {PMID 21750661; PMC3130012. The GRC assembly model: alternate loci and patches},
-  annote   = {Describes the assembly model still in force, alternate loci and patches, and so explains why a
-              reference genome is not simply a string of letters and why a coordinate means nothing without a
-              build.},
-  keywords = {human-genome, coordinate-system, interest-special}
+  note    = {PMID 21750661; PMC3130012},
+  keywords = {human-genome, coordinate-system}
 }
 
 @article{schneider2017evaluation,
@@ -289,7 +259,7 @@
   number  = {5},
   pages   = {849--864},
   doi     = {10.1101/gr.213611.116},
-  note    = {PMID 28396521; the first reference with sequence-based centromere representations},
+  note    = {PMID 28396521},
   keywords = {human-genome, coordinate-system}
 }
 
@@ -303,12 +273,8 @@
   number  = {6588},
   pages   = {44--53},
   doi     = {10.1126/science.abj6987},
-  note    = {PMID 35357919; PMC9186530. T2T-CHM13: 3.055 Gbp, gapless but for {Y}},
-  annote   = {The first complete sequence of a human genome: 3.055 Gbp with no gaps outside the Y chromosome,
-                closing the 8 per cent that twenty years of finishing had left untouched. It is also the
-                assembly the field is migrating to, so it is the reference this course will be taught against
-                before long.},
-  keywords = {human-genome, building-the-reference, interest-outstanding}
+  note    = {PMID 35357919; PMC9186530},
+  keywords = {human-genome, building-the-reference}
 }
 
 @article{rhie2023complete,
@@ -321,7 +287,7 @@
   number  = {7978},
   pages   = {344--354},
   doi     = {10.1038/s41586-023-06457-y},
-  note    = {PMID 37612512; PMC10752217. Completes what T2T-CHM13 left out},
+  note    = {PMID 37612512; PMC10752217},
   keywords = {human-genome, building-the-reference}
 }
 
@@ -335,10 +301,8 @@
   number  = {7960},
   pages   = {312--324},
   doi     = {10.1038/s41586-023-05896-x},
-  note    = {PMID 37165242; PMC10172123. 94 haplotype assemblies from 47 individuals},
-  annote   = {The first draft pangenome: 94 haplotype assemblies from 47 people, and the field's admission that
-              one linear reference cannot represent human variation. This is where reference genomics is going.},
-  keywords = {human-genome, building-the-reference, interest-special}
+  note    = {PMID 37165242; PMC10172123},
+  keywords = {human-genome, building-the-reference}
 }
 
 @article{hansen2026complete,
@@ -350,10 +314,8 @@
   number  = {16},
   pages   = {4857--4875.e31},
   doi     = {10.1016/j.cell.2026.06.016},
-  note    = {PMID 42561913; PMC13456413. Last author Phillippy AM},
-  annote   = {A complete diploid benchmark, which is what makes a variant call gradeable. The validation
-              strategy behind every lab in this course depends on truth sets built this way.},
-  keywords = {human-genome, building-the-reference, interest-special}
+  note    = {PMID 42561913; PMC13456413},
+  keywords = {human-genome, building-the-reference}
 }
 
 % --- Module: one variant, four representations ---
@@ -370,9 +332,7 @@
   pages   = {2156--2158},
   doi     = {10.1093/bioinformatics/btr330},
   note    = {PMID 21653522; PMC3137218. For the 1000 Genomes Project Analysis Group},
-  annote   = {VCF became the universal currency of variant data, and this is the paper that defined it. Every
-              variant file in this course, and in most of the field, is in this format.},
-  keywords = {human-genome, one-variant, interest-outstanding}
+  keywords = {human-genome, one-variant}
 }
 
 @misc{vcfspec,
@@ -393,7 +353,7 @@
   number  = {13},
   pages   = {3327--3336},
   doi     = {10.1093/bioinformatics/btac327},
-  note    = {PMID 35575355; PMC9237710. Formalizes BED and tests tools against the result},
+  note    = {PMID 35575355; PMC9237710},
   keywords = {human-genome, one-variant}
 }
 
@@ -402,7 +362,6 @@
   title        = {The {BED} Format},
   howpublished = {GA4GH approved standard, hts-specs},
   url          = {https://samtools.github.io/hts-specs/BEDv1.pdf},
-  note         = {The first formal BED specification; BED had none for two decades},
   keywords     = {human-genome, one-variant}
 }
 
@@ -416,10 +375,8 @@
   number  = {5},
   pages   = {R44},
   doi     = {10.1186/gb-2005-6-5-r44},
-  note    = {PMID 15892872; PMC1175956. Why the GFF3 type column is ontology-typed},
-  annote   = {The controlled vocabulary that makes the type column of a GFF3 file mean something precise — the
-              difference between annotation software can reason about and annotation that is merely text.},
-  keywords = {human-genome, one-variant, interest-special}
+  note    = {PMID 15892872; PMC1175956},
+  keywords = {human-genome, one-variant}
 }
 
 @misc{gff3spec,
@@ -454,11 +411,8 @@
   number  = {D1},
   pages   = {D966--D975},
   doi     = {10.1093/nar/gkae1078},
-  annote  = {The current source of the gene counts this book quotes. Worth reading for how an annotation is
-             actually built, and for MANE Select and GENCODE Primary, the filtered gene sets that decide which
-             transcript a clinical report names.},
   note    = {PMID 39565199; PMC11701607},
-  keywords = {human-genome, scale-and-organization, interest-special}
+  keywords = {human-genome, scale-and-organization}
 }
 
 @article{frankish2019gencode,
@@ -471,7 +425,7 @@
   number  = {D1},
   pages   = {D766--D773},
   doi     = {10.1093/nar/gky955},
-  note    = {PMID 30357393; PMC6323946. Superseded by the 2025 release paper above},
+  note    = {PMID 30357393; PMC6323946},
   keywords = {human-genome, scale-and-organization}
 }
 
@@ -485,7 +439,7 @@
   number  = {9},
   pages   = {1760--1774},
   doi     = {10.1101/gr.135350.111},
-  note    = {PMID 22955987; PMC3431492. The original GENCODE reference paper, written for ENCODE},
+  note    = {PMID 22955987; PMC3431492},
   keywords = {human-genome, scale-and-organization}
 }
 
@@ -498,12 +452,8 @@
   number  = {7414},
   pages   = {57--74},
   doi     = {10.1038/nature11247},
-  annote  = {Mapped transcription, transcription factor binding, chromatin structure and methylation across
-             147 cell types, and reported biochemical activity for 80 per cent of the genome. The claim that
-             this amounts to function was contested immediately, and the argument is the best available
-             lesson in what "functional" can and cannot mean.},
   note    = {PMID 22955616; PMC3439153},
-  keywords = {human-genome, scale-and-organization, interest-outstanding}
+  keywords = {human-genome, scale-and-organization}
 }
 
 @article{pearson1988improved,
@@ -515,11 +465,8 @@
   number  = {8},
   pages   = {2444--2448},
   doi     = {10.1073/pnas.85.8.2444},
-  annote  = {The paper that introduced the FASTA program, and with it the input convention that became
-             the FASTA file format. Like BED, the format was never formally specified; it is the usage
-             of a program that everyone adopted.},
   note    = {PMID 3162770; PMC280013},
-  keywords = {human-genome, dna-structure-and-representation, interest-special}
+  keywords = {human-genome, dna-structure-and-representation}
 }
 
 @article{crow2002unequal,
@@ -531,8 +478,5 @@
   number  = {1},
   pages   = {81--88},
   url     = {https://www.amacad.org/publication/daedalus/unequal-nature-geneticists-perspective-human-differences},
-  annote  = {The source of this module's closing idea, put plainly by one of the great population
-             geneticists: most of our DNA specifies that we are human rather than how we differ from
-             one another, which is why any two people are 99.9 per cent identical. Open access.},
-  keywords = {human-genome, amount-of-information, interest-special}
+  keywords = {human-genome, amount-of-information}
 }

@@ -29,16 +29,22 @@ launch_buttons:
   # jupyterhub_url: https://<pace-ice-hub>
 
 sphinx:
-  local_extensions:
-    gab_bib_style: _ext
   extra_extensions:
     - sphinxcontrib.bibtex
   config:
     html_show_copyright: true
-    # Bibliography. Entries live in references.bib; each module page renders its own slice with
-    # ```{bibliography}` filtered on the module slug in an entry's keywords.
+    # Bibliography. Entries live in references.bib. Works are cited numerically in the module text
+    # with {cite}`key`; each chapter's references page renders one ```{bibliography}` filtered on
+    # the chapter slug in an entry's keywords. The unsrt style numbers entries in the order they
+    # are first cited, so the numbers run 1, 2, 3 through each chapter.
     bibtex_bibfiles:
       - references.bib
-    bibtex_default_style: gabstars
+    bibtex_default_style: unsrt
+    # Numbering restarts at 1 in every chapter, so the same label is used on more than one
+    # references page. The labels and their links are page-local and correct; only the global
+    # uniqueness check objects, so it is silenced here.
     # %%R and %%bash cells in the labs are highlighted as Python; silence the lexer warning
-    suppress_warnings: ["misc.highlighting_failure"]
+    suppress_warnings:
+      - "misc.highlighting_failure"
+      - "bibtex.duplicate_label"
+      - "bibtex.duplicate_citation"
