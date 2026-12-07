@@ -68,7 +68,9 @@ and written down by nobody — the same story as BED, two decades earlier.
 
 Shannon is the source of what "information" means once this chapter puts a number on the genome.
 Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
-synthesized DNA and read them back, which is the tape running in the other direction.
+synthesized DNA and read them back, which is the tape running in the other direction. Crow's essay is
+where the module ends up: that the overwhelming majority of our DNA specifies what we have in common
+rather than how we differ.
 
 ```{bibliography}
 :filter: '"amount-of-information" in keywords'
