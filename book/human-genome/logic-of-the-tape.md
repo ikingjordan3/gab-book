@@ -20,7 +20,7 @@ comparison holds and where it breaks down.
 ```
 
 Between 1936 and 1949, three of the 20th century's greatest thinkers converged on the essential
-features of a genetic code. None of these scientists was working explicitly on genetics. They were
+features of a genetic code {cite}`alhashimi2023turing`. None of these scientists was working explicitly on genetics. They were
 focused instead on mathematics and physics, and the inferences that they drew were about computation,
 automata, and self-replicating machines. Nevertheless, the convergence of their thinking on the
 nature of the digital code that underlies all of life is the reason why the book opens with their
@@ -33,7 +33,7 @@ computable. His answer to this question was an imaginary device that consisted o
 made up of individual cells, each of which contained a symbol, paired with a head that could read or
 write a symbol, moving one cell at a time to the left or right. The machine's proximate action depends
 solely on the symbol under the head and the machine's corresponding state. This extraordinarily simple
-device is the universal Turing machine (UTM).
+device is the universal Turing machine (UTM) {cite}`turing1937computable`.
 
 ```{figure} images/turing_tape.png
 :alt: A Turing machine tape of discrete cells beside a strand of DNA, with symbols on the tape aligned to bases on the strand.
@@ -69,7 +69,7 @@ structural pattern would carry little to no information (all units bearing the s
 Following this logic, he concluded that what was needed was stability of a crystal without its
 repetition. The hereditary object he landed on was an **aperiodic crystal**, consisting of a regular
 backbone supporting an irregular sequence of units. He even went as far as referring to the
-information carried by such an object as a **code-script**.
+information carried by such an object as a **code-script** {cite}`schrodinger1944what`.
 
 It is worth reiterating that Schrödinger made his prediction nine years before the structure of DNA
 was elucidated. Nevertheless, the properties of the aperiodic crystal he hypothesized — a stable,
@@ -85,7 +85,8 @@ machine would need to be able to make a copy of itself. The challenge was a logi
 required an infinite regress loop. A self-replicating machine must contain a complete description of
 itself and that description must also describe the description, without end.
 
-His solution to this paradox was to divide the machine's description into two roles:
+His solution to this paradox was to divide the machine's description into two roles
+{cite}`vonneumann1951automata,vonneumann1966selfreproducing`:
 
 - it is **interpreted** as a set of instructions followed to build the new machine; and
 - it is **copied** as uninterpreted data and faithfully transferred to the next generation of

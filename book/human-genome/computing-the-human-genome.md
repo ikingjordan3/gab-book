@@ -58,7 +58,8 @@ they provide.
 For the results of any genome analysis to be reliable, they must be checked against an external source
 of ground-truth.
 
-- Variant calls can be scored against a benchmark genome with known variants.
+- Variant calls can be scored against a benchmark genome with known variants
+  {cite}`hansen2026complete`.
 - Clinical associations can be checked against known findings.
 - Polygenic scores can be validated in a held-out cohort.
 

@@ -26,7 +26,7 @@ reported in 1953 satisfied all three of these predictions at once.
 ## Watson and Crick, 1953
 
 Watson and Crick's seminal *Nature* paper reporting the structure of DNA (deoxyribonucleic acid) runs
-a single page. The structure that they proposed is a double helix made up of two sugar-phosphate
+a single page {cite}`watson1953structure`. The structure that they proposed is a double helix made up of two sugar-phosphate
 backbones running in opposite directions, with pairs of hydrogen-bonded nitrogenous bases on the
 inside. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
 and 3′ ("three prime") describe the two ends of each single DNA strand, corresponding to which carbon
@@ -43,7 +43,7 @@ In a sense, the DNA structure that they proposed is modest in its simplicity, an
 decidedly low-key. The implications of the structure, on the other hand, are profound. The famous line
 at the end of their paper drives this home: "*It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material.*" Indeed, the structure
 points directly to a copying mechanism, with each strand serving as a template that specifies the
-sequence of its complement. In short, their DNA structural model explained the molecular mechanism of
+sequence of its complement. In short, their DNA structural model {cite}`watson1953genetical` explained the molecular mechanism of
 heredity.
 
 Their structural model also embodies the duality of von Neumann's self-replicating machines. The
@@ -52,7 +52,8 @@ to make protein — or copied into the next cell and across generations.
 
 ## Why the DNA alphabet matters
 
-DNA's four-letter alphabet, both discrete and exact, is the physical essence of heredity:
+DNA's four-letter alphabet, both discrete and exact, is the physical essence of heredity
+{cite}`hood2003digital`:
 
 - **Discrete.** The bases are A, T, G or C. There are no intermediate values that can drift into
   noise.
@@ -73,7 +74,7 @@ reason, you can store a single DNA strand as text, thereby reducing the amount o
 without any loss of information.
 
 The FASTA format is the simplest and most widely used plain-text file format used to store nucleotide
-(DNA or RNA) and amino acid (protein) sequences using single letter codes. The redundancy of DNA
+(DNA or RNA) and amino acid (protein) sequences using single letter codes {cite}`pearson1988improved`. The redundancy of DNA
 sequence means that FASTA records only contain the sequence of a single strand in 5′ to 3′
 orientation. The choice of which strand is stored in any FASTA record, referred to as the plus strand,
 is an arbitrary one typically based on the orientation of the larger sequence assembly or chromosome

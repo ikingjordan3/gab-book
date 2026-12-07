@@ -21,7 +21,7 @@ information they store.
 ```
 
 Given that the genome is a digital code, the amount of information stored in any DNA sequence can be
-calculated with precision. The fundamental unit of information was supplied by Claude Shannon in 1948:
+calculated with precision. The fundamental unit of information was supplied by Claude Shannon in 1948 {cite}`shannon1948mathematical`:
 a single **bit** captures the amount of information in a choice between two equally likely
 alternatives.
 
@@ -122,7 +122,7 @@ Two human genomes picked at random will differ at less than one percent of posit
 single nucleotide variants.
 
 Here it must be stressed that most of our DNA, the part that remains unchanged, specifies what it
-means to be human, rather than encoding differences between individuals. Thus, it is not surprising
+means to be human, rather than encoding differences between individuals {cite}`crow2002unequal`. Thus, it is not surprising
 that any two individual humans are so similar at the DNA level. That conserved genetic program is
 essential; it specifies a wide variety of universal human traits: neurological and cognitive
 architecture, upper limb and fine motor anatomy, life history and physiology, and deep cellular

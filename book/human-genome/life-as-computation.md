@@ -20,7 +20,7 @@ and (2) clarify what distinguishes that claim from a mere metaphor.
 
 Genomes are typically introduced in terms of their molecular structure and function. This book begins
 with a different premise — for bioinformatics, a genome is an information storage system, and reading
-the genome is a matter of computation. This conceptualization of a genome as information is intended
+the genome is a matter of computation {cite}`aguerayarcas2025intelligence`. This conceptualization of a genome as information is intended
 to be more than a metaphor; it is a central claim about how DNA makes us who we are, and how we can
 use computation to comprehend ourselves. The rest of this book, and the major aim of the class that it
 supports, is to understand how the human genome stores information and how computation can be used to
@@ -54,7 +54,7 @@ Here, computation means the manipulation of discrete symbols according to a set 
 can be described in terms of computation if it entails: reading symbols, applying rules, and writing
 symbols. This is true irrespective of what those symbols are made of.
 
-The key point is that computation is generalizable; it is not tied to any particular material. The
+The key point is that computation is generalizable; it is not tied to any particular material {cite}`aguerayarcas2024computational`. The
 computation performed by cells happens to be carried out on DNA symbols, but the same computation
 could, in principle, be run on paper or transistors. This general property is what allows us to
 compute the human genome using the tools and techniques of bioinformatics. It is what allows the
