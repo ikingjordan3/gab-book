@@ -28,7 +28,7 @@ reported in 1953 satisfied all three of these predictions at once.
 Watson and Crick's seminal *Nature* paper reporting the structure of DNA (deoxyribonucleic acid) runs
 a single page {cite}`watson1953structure`. The structure that they proposed is a double helix made up of two sugar-phosphate
 backbones running in opposite directions, with pairs of hydrogen-bonded nitrogenous bases on the
-inside. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
+inside {cite}`wilkins1953molecular,franklin1953configuration`. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
 and 3′ ("three prime") describe the two ends of each single DNA strand, corresponding to which carbon
 atom on the deoxyribose sugar molecule is exposed.
 
@@ -43,8 +43,8 @@ In a sense, the DNA structure that they proposed is modest in its simplicity, an
 decidedly low-key. The implications of the structure, on the other hand, are profound. The famous line
 at the end of their paper drives this home: "*It has not escaped our notice that the specific pairing we have postulated immediately suggests a possible copying mechanism for the genetic material.*" Indeed, the structure
 points directly to a copying mechanism, with each strand serving as a template that specifies the
-sequence of its complement. In short, their DNA structural model {cite}`watson1953genetical` explained the molecular mechanism of
-heredity.
+sequence of its complement. In short, their DNA structural model explained the molecular mechanism of
+heredity {cite}`watson1953genetical`.
 
 Their structural model also embodies the duality of von Neumann's self-replicating machines. The
 same DNA molecule can alternatively be interpreted — transcribed to make RNA, which is then translated
@@ -128,7 +128,7 @@ on string operations.
 
 As a slightly less prosaic aside, the process I just described happens to be reversible. In 2013
 Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
-synthesized DNA and read them back out. The tape of life runs in both directions.
+synthesized DNA and read them back out {cite}`goldman2013towards`. The tape of life runs in both directions.
 
 ```{admonition} What the file does not contain
 :class: warning
