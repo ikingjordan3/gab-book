@@ -80,7 +80,7 @@ which text conventions are used for this purpose.
 
 **Genetic variants can be characterized as differences between text strings.** Characterizing what
 makes one person's genome different from another's becomes a problem of comparing strings of text. The
-chapter on {doc}`../read-mapping-variant-calling/index` details how this principle is put into
+chapter on {doc}`../read-genome-mapping/index` details how this principle is put into
 practice.
 
 **The rules are mechanical, so they can be automated.** All of the bioinformatics applications used in

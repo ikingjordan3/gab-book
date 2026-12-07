@@ -21,8 +21,11 @@ parts:
           - file: human-genome/one-variant
           - file: human-genome/references
       - file: genomic-data-qc/index
-      - file: read-mapping-variant-calling/index
-      - file: genetic-inheritance/index
+      - file: read-genome-mapping/index
+      - file: variant-calling/index
+      - file: genetic-variation-popgen/index
+      - file: genetic-ancestry-admixture/index
+      - file: local-fine-scale-ancestry/index
       - file: monogenic-disease/index
       - file: clinical-genetic-testing/index
       - file: complex-traits-gwas/index
@@ -39,6 +42,7 @@ parts:
           - file: complex-traits-gwas/significance-and-plots
           - file: complex-traits-gwas/snp-heritability
           - file: complex-traits-gwas/lab-single-snp-association
+      - file: post-gwas-analysis/index
       - file: polygenic-risk-scores/index
         sections:
           - file: polygenic-risk-scores/gwas-to-prs
@@ -67,5 +71,3 @@ parts:
           - file: pharmacogenomics/pharmasnp-variation
           - file: pharmacogenomics/from-variants-to-assays
           - file: pharmacogenomics/lab-pharmacogenomics
-      - file: genetic-diversity-pca/index
-      - file: genetic-ancestry-admixture/index

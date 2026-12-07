@@ -145,7 +145,7 @@ PCA of simulated genotypes (4,000 SNPs) for reference and admixed individuals.
 PCA summarizes the main axes of genetic variation among the people in a study. Here the first principal
 component (PC1) separates African from non-African ancestry and PC2 separates European from Native American
 ancestry, while admixed individuals fall in between. **Each person's PC values (PC1, PC2, …) summarize their
-genetic ancestry**, computed from genome-wide SNPs. Chapters {doc}`11 <../genetic-diversity-pca/index>` and
+genetic ancestry**, computed from genome-wide SNPs. Chapters {doc}`11 <../genetic-variation-popgen/index>` and
 {doc}`12 <../genetic-ancestry-admixture/index>` cover PCA and ancestry in depth.
 
 The PCs are then added to the association model as covariates:
