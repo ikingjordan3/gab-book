@@ -14,45 +14,59 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Computing the human genome &nbsp;·&nbsp; **Prerequisite:** {doc}`amount-of-information`
 
-**After this module you should be able to:** describe the path from sequence to interpretation that
-the rest of this book follows, and say what each stage adds.
+**After this module you should be able to:** (1) describe the path from genome sequence to variant
+interpretation that the rest of this book follows, and (2) indicate what each stage adds to the
+analysis.
 ```
 
-The previous four modules established that a genome is information, that the information is digital,
-and that it is small enough to fit on a disc. None of that tells you anything about a person. Turning
-sequence into something that can be acted on is the work of the field this course is about.
+The previous four modules in this chapter established that the human genome is information, that the
+information is stored as a digital code, and that it is small enough to fit on a compact disc or USB
+drive. None of that tells you anything about how the DNA code specifies an individual person. This
+book is an introduction to how bioinformatics can help us to convert raw sequence information into
+actionable knowledge.
 
 ## From information to knowledge
 
-Applied bioinformatics is a sequence of translations, each one discarding detail and adding meaning:
+Applied bioinformatics is a sequence of analysis steps, each one leading closer to a meaningful
+interpretation of human genetic variation:
 
 | Stage | What you have | What it takes to get there |
 |---|---|---|
 | Sequence | Reads from an instrument | A sequencing experiment |
 | Alignment | Reads placed on a reference | A reference genome and an aligner |
-| Variants | Differences from the reference | A variant caller, and a truth set to check it |
-| Annotation | Which variants fall in genes, and what they do | Gene models and databases |
-| Interpretation | What this means for this person | Population frequencies, clinical evidence, statistics |
+| Variants | Differences from the reference | A variant caller |
+| Annotation | Variant functional consequences | Gene models and variant effect databases |
+| Interpretation | What this means for this person | Allele frequencies, clinical evidence, statistical genetics |
 
-Each row throws information away. That is not a defect; it is the point. A hundred gigabytes of reads
-is not knowledge about anybody. Four million variants is closer. One variant with a known clinical
-consequence is actionable.
+Each step in this process results in a loss of information but a gain in knowledge. 100 GB of
+sequence reads does not tell us anything about an individual, whereas 4 million variants gets us a lot
+closer to biological insight. Indeed, a single genetic variant with a known clinical consequence can
+be directly actionable. A pathogenic G>T variant at position 682 of the *LDLR* gene coding sequence,
+resulting in a premature stop codon, causes familial hypercholesterolemia. This variant not only
+causes disease, but it is actionable. Early, aggressive lipid-lowering therapy can greatly reduce the
+risk of disease for variant carriers, and family cascade screening can identify affected relatives at
+high risk of disease.
 
-The upper rows are mechanical and nearly solved. The lower rows are where the open problems are, and
-they are where this course spends most of its time.
+The first three lines in the table represent analysis steps that are mechanical and for the most part
+solved. There are widely used, best practice tools that can execute each of these steps, yielding
+reliable results. The last two steps are where the open problems remain. Most of the book is squarely
+focused on these last two areas in light of the challenges that they entail and the opportunities that
+they provide.
 
-## What makes a result trustworthy
+## What makes results trustworthy
 
-A theme runs through every lab in this book, and it is worth stating before the first one: **every
-analysis is checked against something external**.
+For the results of any genome analysis to be reliable, they must be checked against an external source
+of ground-truth.
 
-- Variant calls are scored against a benchmark genome with a known answer.
-- Ancestry estimates are compared with reference panels.
-- Polygenic scores are evaluated in a held-out cohort.
+- Variant calls can be scored against a benchmark genome with known variants.
+- Clinical associations can be checked against known findings.
+- Polygenic scores can be validated in a held-out cohort.
 
-This is unusual among computational disciplines, and it is a gift. In genomics you can often find out
-whether you were right. Any pipeline that produces an answer without a way of checking it is a
-pipeline you should not trust, including your own.
+This is often not the case in other computational disciplines. With bioinformatics and genomics, we
+can often, but not always, find out if our analysis is reliable. Any bioinformatics pipeline that
+produces a result that cannot be externally validated is one that should be treated with extreme
+caution. This is especially relevant in the age of artificial intelligence (AI), where the
+implementation and execution of bioinformatics pipelines are increasingly outsourced to AI agents.
 
 ## What the rest of the book does
 
