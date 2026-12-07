@@ -14,12 +14,15 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Human reference genome &nbsp;·&nbsp; **Prerequisite:** {doc}`computing-the-human-genome`
 
-**After this module you should be able to:** state the size and organization of the nuclear and
-mitochondrial genomes, and say where each number comes from and when it was measured.
+**After this module you should be able to:** (1) describe the size and organization of the nuclear
+and mitochondrial genomes, and (2) understand how and why this information has changed over time.
 ```
 
-Every number in this module has a source and a date. That sounds pedantic until the first time a
-student quotes a gene count from a textbook written in 2005 and is wrong by thousands.
+The first draft of the human genome was published in 2001, with numerous refinements to the sequence
+over the last 25 years. While the assertions about the size and organization of the human genome
+sequence made here are largely accurate, they should still be considered as approximate and subject
+to change. In support of this idea, we point to specific sources for the numbers and percentages
+cited here, indicating how they may have changed over time and could change again in the future.
 
 ## The karyotype
 
@@ -30,10 +33,11 @@ student quotes a gene count from a textbook written in 2005 and is wrong by thou
 The human karyotype: 22 pairs of autosomes, plus a pair of sex chromosomes.
 ```
 
-Every nucleated cell holds about **2 m** of DNA inside a nucleus roughly **6 µm** across — packaged as
-chromatin into **23 pairs** of chromosomes: 22 pairs of autosomes plus the sex chromosomes, XX or XY.
+Every nucleated human cell holds about **2 m** of DNA inside a nucleus that is ~5–10 µm in diameter.
+This DNA is tightly packaged as chromatin into the **23 pairs** of chromosomes shown above, with 22
+pairs of autosomes plus the sex chromosome pairs, XX or XY.
 
-The 2 m figure is for the diploid cell, and it is worth checking rather than believing:
+The figure of 2 m is for the diploid genome, and it can be checked using the python code below:
 
 ```{code-cell} ipython3
 rise_per_bp_nm = 0.34          # the rise along the helix axis per base pair
@@ -42,15 +46,16 @@ print(f"{diploid_bp * rise_per_bp_nm * 1e-9:.2f} m of DNA per diploid cell")
 print(f"{3.1e9 * rise_per_bp_nm * 1e-9:.2f} m for a single copy")
 ```
 
-So "about 2 m" is the diploid figure; one copy of the genome is a little over a metre. The nucleus is
-5–10 µm across, a ratio of around 10⁵.
+As shown by the code, the 2 m figure checks out for a diploid human genome, with a haploid genome
+measuring just over 1 m.
 
-```{admonition} Two things the picture gets wrong
+```{admonition} Two things this picture gets wrong
 :class: warning
-A karyotype is drawn with the sex chromosomes twice because any one cell carries **one** pair, XY or
-XX — 22 pairs of autosomes plus one pair of sex chromosomes is the 23. And chromosomes look like this
-only during mitosis. For the rest of the cell cycle they are decondensed chromatin, which is the state
-every assay in this course actually samples.
+The karyotype above is drawn with the sex chromosome pairs shown twice; in reality, any one cell
+carries only one pair of sex chromosomes, XY or XX, along with 22 pairs of autosomes. Moreover, human
+chromosomes look like this only during the metaphase stage of mitosis. For the rest of the cell
+cycle, they are present in decondensed chromatin, which corresponds to the state that every assay in
+this course actually samples.
 ```
 
 ## The nuclear genome
@@ -58,13 +63,20 @@ every assay in this course actually samples.
 | Quantity | Value | Source |
 |---|---|---|
 | Chromosomes | 23 pairs (46) | — |
-| Haploid length | ~3.1 billion bp | GRCh38; T2T-CHM13 is 3.055 Gbp with no gaps |
-| Protein-coding genes | ~20,000 | GENCODE, and still slowly falling |
-| Repetitive sequence | ≥50% | A floor, not a fact — see below |
+| Haploid length | ~3.1 billion bp | GRCh38; T2T-CHM13 is 3.055 Gbp |
+| Protein-coding genes | ~19,500 | GENCODE 50 |
+| Repetitive sequence | ≥50% | A lower bound estimate (see below) |
 
-The gene count is the number that has moved most. Estimates before the genome was sequenced ran to
-100,000; the 2001 draft cut that to 30,000–40,000; the current figure is just under 20,000. Each
-revision came from better evidence, and the direction has been consistently downward.
+The number of protein-coding genes is the estimate that has changed the most over time. Estimates of
+the human gene number before the genome was sequenced were as high as 100,000. The 2001 draft
+sequence cut that number by more than half to an estimated 30,000–40,000 genes, and the current best
+estimate is just under 20,000 protein-coding genes. Each of these revisions in the number of human
+protein-coding genes has been a result of better evidence, and the direction of change has been
+consistently downward. There are also an estimated ~43,500 non-protein-coding genes, including small
+non-coding RNA genes such as miRNAs, snRNAs, rRNAs, and tRNAs, along with numerous long non-coding
+RNAs {cite}`mudge2025gencode`. The number of non-protein-coding genes, which are even more difficult
+to unambiguously characterize, is likely to be far more uncertain than the number of protein-coding
+genes.
 
 ```{figure} images/genome_composition.png
 :alt: Composition of the human genome by category, showing exons as about one per cent, introns around a third, and intergenic sequence the majority.
@@ -73,10 +85,13 @@ revision came from better evidence, and the direction has been consistently down
 What the genome is made of. Protein-coding exons are about 1%.
 ```
 
-The repeat figure deserves its caveat. The familiar "about half" comes from annotation of the kind
-RepeatMasker produces. Analyses of the gapless T2T assembly, which finally includes the satellite
-arrays that earlier assemblies could not represent, put the figure closer to two-thirds. If a student
-has read the T2T paper and challenges the 50%, they are right to.
+The often-cited figure of 50% repeats shown above should be treated with caution, as it is likely a
+lower bound for the amount of repetitive DNA in the human genome. This estimate comes from the kinds
+of annotations produced by the program RepeatMasker, which compares human genome sequence to a
+library of known repeat consensus sequences {cite}`repeatmasker`. Moreover, earlier genome sequencing
+efforts based on short sequence reads were hampered by difficult to characterize repetitive
+sequences. More recent analysis of the gapless T2T assembly, which includes the satellite arrays and
+other repeats that earlier assemblies did not capture, puts this figure closer to two-thirds repeats.
 
 ## The mitochondrial genome
 
@@ -96,13 +111,15 @@ The mitochondrial genome: 16,569 bp, circular, densely packed.
 | Copies per cell | hundreds to thousands |
 
 Three features make it behave unlike the nuclear genome, and all three matter later in the course. It
-is **maternally inherited**, so it does not recombine and traces a single lineage. It is present in
-**many copies per cell**, so a mutation can be present in some copies and not others —
-*heteroplasmy*, which has no nuclear equivalent. And it is **densely packed**: almost every base is
-coding, with essentially no introns.
+is **maternally inherited**, so it does not recombine and traces a single maternal lineage over time.
+It is present in **many copies per cell**, so a mutation can be present in some copies and not
+others; this is known as *heteroplasmy*, and it has no nuclear equivalent. Finally, the mitochondrial
+genome is **densely packed**; almost every base is gene coding, with essentially no introns.
 
-Its size is also a useful calibration. At 16.6 kb it is about the size of a single average human gene,
-and it sits between a gene and a chromosome on any scale you draw.
+Its small size is also worth noting. At 16.6 kb it is about the size of a single average human gene.
+The distinct size and structure of the mitochondrial genome led Lynn Margulis to propose her
+endosymbiotic theory of how eukaryotic cells evolved from a symbiotic union in which an ancestral
+host cell engulfed free-living bacteria that eventually became mitochondria.
 
 ## Self-check
 
