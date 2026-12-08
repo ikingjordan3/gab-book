@@ -138,11 +138,11 @@ What T2T added: the regions earlier assemblies could not represent at all.
 ```
 
 `T2T-CHM13` added 1,956 new genes to the reference genome, including 99 predicted protein-coding
-genes. Nearly all of the new protein-coding genes were paralogs (duplicates) of highly duplicated gene
-families rather than entirely new genes. The vast majority of added sequence was from repetitive
-regions that were previously impossible to sequence and assemble: 76% from centromeric satellites,
-19% from segmental duplications, and 4% from ribosomal DNA (rDNA) arrays on the short arms of
-acrocentric chromosomes.
+genes. However, nearly all of the new protein-coding genes were paralogs (duplicates) of highly
+duplicated gene families rather than entirely new genes. The vast majority of added sequence was
+from repetitive regions that were previously impossible to sequence and assemble: 76% from
+centromeric satellites, 19% from segmental duplications, and 4% from ribosomal DNA (rDNA) arrays on
+the short arms of acrocentric chromosomes.
 
 Hydatidiform mole cell lines are homozygous for the X chromosome (46,XX), because the 46,YY karyotype
 is not viable. Thus, `T2T-CHM13`, while nearly complete, did not include a Y chromosome sequence. The
