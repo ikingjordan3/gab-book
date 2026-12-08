@@ -121,8 +121,9 @@ genomes of key model organisms {cite}`church2011modernizing,church2015extending`
 updates to reference assemblies as builds (major changes) and patches (minor changes). Builds are
 full-scale releases of new assemblies, and patches are relatively minor additions that improve
 specific regions of the assembly. Patches are used to correct sequence errors, misassemblies, and
-gaps in the primary build. Each new build entails a distinct coordinate system, whereas patches
-refine builds without changing the coordinates.
+gaps in the primary build. An important distinction with practical implications: each new build
+entails a distinct coordinate system, whereas patches refine builds without changing genome
+coordinates.
 
 The GRC also refines assemblies by providing alternate haplotype sequences (alt contigs) for highly
 variable regions that cannot be accurately represented by a single reference sequence. Hypervariable
