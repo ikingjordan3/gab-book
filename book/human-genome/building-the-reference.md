@@ -123,10 +123,10 @@ analysis of the human genome {cite}`schneider2017evaluation`:
 
 ## 2022: telomere to telomere
 
-The T2T Consortium released its `T2T-CHM13` assembly in 2022, adding close to 200 Mb of new sequence,
-representing 6.5% of the human genome {cite}`nurk2022complete`. `T2T-CHM13` was assembled using DNA
-isolated from a hydatidiform mole cell line, which results in a genome that is nearly homozygous and
-thus effectively haploid, and long-read sequencing technology. These technological innovations
+The T2T Consortium released its `T2T-CHM13` assembly in 2022, adding close to 200 Mb of new
+sequence, representing 6.5% of the human genome {cite}`nurk2022complete`. `T2T-CHM13` was assembled
+using long-read sequencing of DNA isolated from a hydatidiform mole cell line, which results in a
+genome that is nearly homozygous and thus effectively haploid. These technological innovations
 eliminated phasing errors and enabled gapless reconstruction of entire chromosomes, including highly
 repetitive heterochromatic regions.
 
