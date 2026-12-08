@@ -90,12 +90,12 @@ interpretation — work based on symbol manipulations that can be automatically 
 
 ## The origins of this idea
 
-The idea that life can be defined as computation does not come from genomics (or even genetics). It
-emerged in the mid-20th century from scientists who were not, for the most part, biologists; they were
-a physicist asking what life is and a pair of mathematicians pondering how machines could compute and
-build copies of themselves. All three of these great thinkers described the essence of a digital code
-very much like DNA before anyone knew of its structure. This description is the subject of
-{doc}`logic-of-the-tape`.
+The idea that life can be defined as computation does not come from genetics (or even biology). It
+emerged in the mid-20th century from scientists who were not, for the most part, biologists; they
+were a physicist asking what life is and a pair of mathematicians pondering how machines could
+compute and build copies of themselves. All three of these great thinkers described the essence of a
+digital code very much like DNA before anyone knew of its structure. This description is the subject
+of {doc}`logic-of-the-tape`.
 
 ## Self-check
 
