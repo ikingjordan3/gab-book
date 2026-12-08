@@ -137,6 +137,13 @@ complex (MHC) along with loci that contain drug-metabolizing genes {cite}`schnei
 | Updates | Integrated into the primary assembly | Added as separate sequences (contigs) |
 | Compatibility | Requires liftover to harmonize coordinates between builds | Fully coordinate-compatible with parent build |
 
+The differences in genome coordinates between builds are a major source of error in bioinformatic
+analysis of the human genome. Because the same variant will have different coordinates across
+different builds, knowing which build you are working with and harmonizing coordinates between builds
+as needed are essential bioinformatics skills.
+The {doc}`One variant, four representations <one-variant>` module will cover this issue in greater
+detail.
+
 ## Self-check
 
 Pick an answer to see whether it is right and why. You can change your answer as often as you like.
