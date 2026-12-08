@@ -70,11 +70,11 @@ private company Celera Genomics in *Science* {cite}`ihgsc2001initial,venter2001s
 draft genome included sequences from ~20 donors, while the Celera genome came from a single donor,
 the company's founder J. Craig Venter.
 
-The human genome reference sequences that are routinely used for bioinformatics sequence analysis are
-derived from that original IHGSC draft genome, so that is the version of the human genome that this
-book focuses on. The IHGSC draft was ~2.7 Gb, corresponding to 88% of the complete genome. The first
-draft genome was highly fragmented; it was assembled into ~150,000 contigs (contiguous sequences),
-with the order and orientation of many unresolved.
+The human genome reference sequences that are routinely used for bioinformatics sequence analysis
+are derived from that original IHGSC draft genome, so that is the version of the human genome that
+this book focuses on. The IHGSC draft was ~2.7 Gb, corresponding to 88% of the complete genome. The
+first draft genome was highly fragmented; it was assembled into ~150,000 contigs (contiguous
+sequences), with the order and orientation of many contigs unresolved.
 
 One of the big surprises from the draft genome was the reported count of 30,000–40,000 protein-coding
 genes, which has since fallen to just below 20,000. This number was far lower than many expected –
@@ -124,7 +124,7 @@ analysis of the human genome {cite}`schneider2017evaluation`:
 ## 2022: telomere to telomere
 
 The T2T Consortium released its `T2T-CHM13` assembly in 2022, adding close to 200 Mb of new sequence,
-representing 8% of the human genome {cite}`nurk2022complete`. `T2T-CHM13` was assembled using DNA
+representing 6.5% of the human genome {cite}`nurk2022complete`. `T2T-CHM13` was assembled using DNA
 isolated from a hydatidiform mole cell line, which results in a genome that is nearly homozygous and
 thus effectively haploid, and long-read sequencing technology. These technological innovations
 eliminated phasing errors and enabled gapless reconstruction of entire chromosomes, including highly
