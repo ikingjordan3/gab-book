@@ -72,18 +72,18 @@ backbone supporting an irregular sequence of units. He even went as far as refer
 information carried by such an object as a **code-script** {cite}`schrodinger1944what`.
 
 It is worth reiterating that Schrödinger made his prediction nine years before the structure of DNA
-was elucidated. Nevertheless, the properties of the aperiodic crystal he hypothesized — a stable,
-ordered, non-repeating molecule carrying a coded message — are remarkably similar to those of DNA.
-Indeed, the DNA double helix is characterized by a regular sugar-phosphate backbone that carries
-nitrogenous bases that assume any order at all.
+was elucidated. Nevertheless, the properties of the aperiodic crystal that he hypothesized — a
+stable, ordered, non-repeating molecule carrying a coded message — are remarkably similar to those
+of DNA. Indeed, the DNA double helix is characterized by a regular sugar-phosphate backbone that
+carries nitrogenous bases that can assume any order at all.
 
 ## Von Neumann, 1948–49: the self-reproducing automaton
 
-John von Neumann was a Hungarian American polymath, who made seminal contributions in math, physics,
+John von Neumann was a Hungarian American polymath who made seminal contributions in math, physics,
 computer science, and engineering. Von Neumann asked a different question. He wanted to know what a
-machine would need to be able to make a copy of itself. The challenge was a logical one — it seemingly
-required an infinite regress loop. A self-replicating machine must contain a complete description of
-itself and that description must also describe the description, without end.
+machine would need to be able to make a copy of itself. The challenge was a logical one — it
+seemingly required an infinite regress loop. A self-replicating machine must contain a complete
+description of itself and that description must also describe the description, without end.
 
 His solution to this paradox was to divide the machine's description into two roles
 {cite}`vonneumann1951automata,vonneumann1966selfreproducing`:
