@@ -37,7 +37,7 @@ position in the genome has a specific coordinate expressed as chromosome and pos
 `chr10:112998590`.
 
 The reference genome is often referred to as a consensus sequence and considered to be a 'typical'
-sequence for any species. Both of these formulations, while broadly reasonable, are nevertheless
+sequence for any species. Both of these formulations, while reasonable in the colloquial sense, are
 misleading in important ways.
 
 The human reference genome was assembled from multiple donors, where any given stretch of DNA in the
