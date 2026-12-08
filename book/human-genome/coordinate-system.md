@@ -87,10 +87,7 @@ With respect to the reference genome sequence, variants are positions in the gen
 differences among individuals, and alleles are the specific nucleotide differences observed at those
 positions. Accordingly, any given genetic variant has: (1) a **position** in the reference genome,
 (2) a **reference allele**, which is the base at that position in the reference, and (3) one or more
-**alternate alleles**, which are all the different bases at that position. For example, the
-reference allele at position 112998590 of chromosome 10 is C, and the alternate allele is T. This
-variant can be unambiguously annotated as: 10-112998590-C-T (`GRCh38`), where `GRCh38` refers to the
-specific reference genome build.
+**alternate alleles**, which are all the different bases at that position.
 
 ## The genome is a coordinate system
 
@@ -101,9 +98,6 @@ specific reference genome build.
 Every base has an address: a chromosome and a position along it.
 ```
 
-`chromosome : position` — every nucleotide in the reference genome has a specific position, and
-bioinformatics file formats have different conventions for representing these positions.
-
 The figure above shows an ideogram for chromosome 10, indicating the two chromosome arms and
 alternating cytogenetic bands. These cytogenetic bands – distinct light- or dark-staining regions in
 condensed chromosomes that are visible under a microscope – were used in the pre-sequencing era to
@@ -113,6 +107,11 @@ long arm (q), region 2, band 5, sub-band 2.
 Genetic variants can be located and annotated along the reference genome with far greater specificity,
 but clinical genetics reports still use cytogenetic bands to indicate the locations of disease-causing
 variants, particularly for large deletions and duplications.
+
+`chromosome : position` — given the reference genome sequence coordinate system, variants can now be
+annotated even more precisely. For example, the reference allele at position 112998590 of chromosome
+10 is C, and the alternate allele is T. This variant can be unambiguously annotated as:
+10-112998590-C-T (`GRCh38`), where `GRCh38` refers to the specific reference genome build.
 
 ## Refining the reference genome sequence
 
