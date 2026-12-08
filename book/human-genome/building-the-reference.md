@@ -171,14 +171,14 @@ A pangenome represents variation as alternative paths rather than as differences
 Unlike traditional linear reference genomes represented as a single string of text, the pangenome
 represents global human diversity as a sequence graph. Variants appear as alternative paths in the
 pangenome graph, rather than differences from a single reference sequence. The pangenome graph
-structure captures sequences that are missing from linear references that only represent one
+structure captures sequences that are missing from linear references, which only represent one
 haplotype per locus. This improves both read mapping and variant calling by facilitating the mapping
 of reads that would be too different from the reference sequence to map accurately. This is
 especially relevant for reads bearing complex structural variants.
 
 The human pangenome and its associated bioinformatics tools are still very much an active area of
-development. As such, most human genome analysis pipelines, including the ones described in this book,
-still rely on linear genome reference sequences (`GRCh38` and `T2T-CHM13`).
+development. As such, most human genome analysis pipelines, including the ones described in this
+book, still rely on linear genome reference sequences.
 
 ## Which build should you use?
 
