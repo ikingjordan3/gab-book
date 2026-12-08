@@ -131,14 +131,14 @@ However, these connections break down in important ways that bear mention.
 - **The tape is chemically modified.** All symbols present in the Turing machine are readable at any
   given moment. Epigenetic modifications of the genome, methylation and chromatin states, can change
   what is readable without altering the underlying DNA sequence.
-- **Nothing is infinite.** The Turing machine tape is infinite, whereas the human genome tape has a
+- **DNA is not infinite.** The Turing machine tape is infinite, whereas the human genome tape has a
   large but finite number of units.
 
 Having said that, none of these caveats negate the fact that the human genome is a discrete, readable,
 and copyable store of information. Still, the cell is an even stranger machine, and DNA a more
 marvelous code object, than the ones imagined by Turing, Schrödinger, and von Neumann. The dissonance
-between their imaginary machines and the reality of the cell underscores important areas of genome
-research on epigenetics and gene regulation.
+between their imaginary machines and the reality of the cell underscores important areas of research on gene
+regulation, epigenetics, and the three-dimensional structure of the genome.
 
 ## Self-check
 
