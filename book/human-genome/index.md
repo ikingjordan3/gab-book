@@ -2,10 +2,11 @@
 
 The two sections in this chapter provide an overview of the human genome and describe how sequence
 data are represented in bioinformatics data and analysis. The first section, *Computing the human
-genome*, uses computation as a metaphor to describe the structure and function of the human genome in
-terms of the storage, copying, and execution of information. The second section, *Human reference
+genome*, uses computation as a metaphor to describe the structure and function of the human genome
+in terms of the storage, copying, and execution of information. The second section, *Human reference
 genome*, provides an overview of the scale and organization of the genome, detailing the development
-of the reference sequence over the last 25 years and how it is used to ground human genome analyses.
+of the reference sequence over the last 25 years and describing how it is used to ground human
+genome analyses.
 
 As with every chapter, students should work through the modules in order, each of which ends with a
 short self-check quiz.
