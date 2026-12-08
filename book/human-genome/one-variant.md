@@ -107,7 +107,7 @@ builds and how it is represented differently in 1-based and 0-based file formats
 :alt: The same variant shown on two genome builds, with the GRCh37 and GRCh38 coordinates and the 1.76 megabase difference between them marked.
 :width: 720px
 
-One variant, two builds. Same base, different address.
+One variant, different coordinates.
 ```
 
 | Representation | Written as |
