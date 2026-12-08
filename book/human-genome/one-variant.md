@@ -18,7 +18,7 @@ kernelspec:
 and (2) convert variant coordinates between reference genome builds.
 ```
 
-By now, it should be clear that the human reference genome is a coordinate system. It is critically
+By now it should be clear that the human reference genome is a coordinate system. It is critically
 important to be aware that coordinates for the same variant, or the same sequence range, can change
 according to (1) the bioinformatics file format specification or (2) the version of the reference
 genome. These differences are one of the most common sources of error in bioinformatics analysis of
@@ -165,7 +165,7 @@ publications. On the other hand, rsIDs do not work well for computation for seve
 
 For bioinformatics analysis, it is best to use variant identifiers that specify both the chromosomal
 position and the alleles at that position – `chr:pos:ref:alt` or `chr-pos-ref-alt`. For example, the
-conventions `chr10:112998590:C:T` or `chr10-112998590-C-T` are both widely used. This allows for
+conventions `10:112998590:C:T` or `10-112998590-C-T` are both widely used. This allows for
 unambiguous representation of multi-allelic variants as well as insertions and deletions (indels).
 
 ## Self-check
