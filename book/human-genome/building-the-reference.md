@@ -14,12 +14,13 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Human reference genome &nbsp;·&nbsp; **Prerequisite:** {doc}`coordinate-system`
 
-**After this module you should be able to:** trace the reference from 2001 to the pangenome, and say
-which build to work on and why.
+**After this module you should be able to:** (1) trace changes in the human genome reference from 2001
+to the pangenome, and (2) understand how and why to navigate between different builds.
 ```
 
-The human reference sequence is a continuous work in progress, with constant refinements over the last
-26 years.
+The human genome reference sequence is an ongoing work in progress. The reference has been
+continuously refined, by different working groups, since the first draft of the human genome was
+announced in 2000.
 
 ```{figure} images/reference_timeline.png
 :alt: Timeline of the human reference genome from the 2001 drafts through the 2004 euchromatic finish, GRCh37, GRCh38, T2T-CHM13 and the draft pangenome.
@@ -30,25 +31,41 @@ Twenty-six years of the reference. Each "completion" was followed by another.
 
 ## 2001: two drafts in one week
 
-Two draft sequences appeared in February 2001, one from the publicly funded International Human Genome
-Sequencing Consortium in *Nature* and one from Celera Genomics in *Science*. Neither was finished. The
-public draft covered about 94% of the genome in roughly 150,000 pieces, with the order and orientation
-of many segments unresolved.
+The initial human genome draft assembly – put together by researchers from the University of
+California, Santa Cruz (UCSC), using data from the International Human Genome Sequencing Consortium
+(IHGSC) – was announced in June 2000. In February 2001, a pair of publications reporting draft
+sequences of the human genome were simultaneously released: one from the publicly funded IHGSC in
+*Nature* and another from the private company Celera Genomics in *Science*
+{cite}`ihgsc2001initial,venter2001sequence`. The IHGSC draft genome included sequences from ~20
+donors, while the Celera genome came from a single donor, the company's founder J. Craig Venter.
 
-Read the 2001 paper for the analysis as much as the sequence. Its most quoted result was a
-disappointment: 30,000–40,000 protein-coding genes, against pre-sequencing expectations of 100,000.
-The count has fallen since, and the gap between gene number and organismal complexity is one of the
-questions the next two decades of genomics was built around.
+The human genome reference sequences that are routinely used for bioinformatics sequence analysis are
+derived from that original IHGSC draft genome, so that is the version of the human genome that this
+book focuses on. The IHGSC draft was ~2.7 Gb, corresponding to 94% of the complete genome. The first
+draft genome was highly fragmented; it was assembled into ~150,000 contigs (contiguous sequences),
+with the order and orientation of many unresolved.
+
+One of the big surprises from the draft genome was the reported count of 30,000–40,000 protein-coding
+genes, which has since fallen to just below 20,000. This number was far lower than many expected –
+previous estimates were as high as 100,000 – suggesting that human organismal complexity could not be
+explained by gene number alone.
 
 ## 2004: the euchromatic finish
 
-The consortium then spent three years converting the draft into something usable. The 2004 paper
-reports **2.85 billion nucleotides interrupted by only 341 gaps**, covering about 99% of the
-euchromatic genome, accurate to roughly one error per 100,000 bases.
+For the next several years, the IHGSC labored to complete the human genome draft sequence. The
+'complete' genome sequence was finally published in 2004 {cite}`ihgsc2004finishing`. However, this
+referred only to the euchromatic portion of the genome, which was 99% complete at the time; most
+heterochromatic regions remained uncharacterized. Nevertheless, this version of the reference genome
+was indeed far more complete and accurate than the first draft: 2.85 Gb, with only 341 gaps, and an
+error rate of 1 in 100,000 nucleotides.
 
-This is the version most people mean when they say the genome was "completed" — and the qualifier
-*euchromatic* is carrying all the weight. The heterochromatic regions were not merely unfinished; they
-were out of reach of the technology.
+```{admonition} Euchromatin and heterochromatin
+:class: note
+Chromatin is the complex of DNA wrapped around histone proteins in the nucleus. Euchromatin is
+loosely packed, accessible DNA that is actively transcribed, whereas heterochromatin is tightly
+packed, inaccessible, and transcriptionally silent. Heterochromatin tends to be highly repetitive and
+is thus far more difficult to sequence and assemble.
+```
 
 ## 2009–2013: the Genome Reference Consortium
 
