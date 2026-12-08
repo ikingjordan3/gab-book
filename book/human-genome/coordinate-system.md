@@ -116,8 +116,8 @@ variants, particularly for large deletions and duplications.
 
 The Genome Reference Consortium (GRC) is an international team of researchers who are charged with
 maintaining, updating, and improving reference genome assemblies for the human genome and the genomes
-of key model organisms. The GRC releases updates to reference assemblies as builds (major) and patches
-(minor) {cite}`church2011modernizing`. Builds are full-scale releases of new assemblies, and patches
+of key model organisms {cite}`church2011modernizing,church2015extending`. The GRC releases updates to reference assemblies as builds (major) and patches
+(minor). Builds are full-scale releases of new assemblies, and patches
 are minor additions that improve specific regions of the assembly. Patches are used to correct
 sequence errors, misassemblies, and gaps in the primary build. Each new build entails a distinct
 coordinate system, whereas patches refine builds without changing the coordinates.
