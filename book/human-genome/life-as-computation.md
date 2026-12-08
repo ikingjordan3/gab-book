@@ -84,9 +84,9 @@ makes one person's genome different from another's becomes a problem of comparin
 chapter on read to genome mapping details how this principle is put into
 practice.
 
-**The rules are mechanical, so they can be automated.** All of the bioinformatics applications used in
-this course — read mappers, variant callers, and the many variant analysis tools we will deploy — work
-based on symbol manipulations that can be automatically executed by machines.
+**The rules are mechanical, so they can be automated.** All of the bioinformatics applications
+described in this book — read mappers, variant callers, and the tools for variant analysis and
+interpretation — work based on symbol manipulations that can be automatically executed by machines.
 
 ## The origins of this idea
 
