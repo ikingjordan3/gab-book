@@ -122,15 +122,6 @@ analysis of the human genome {cite}`schneider2017evaluation`:
 - **Standardized the mitochondrial reference.** The revised Cambridge Reference Sequence (rCRS)
   version of the mitochondrial genome sequence was adopted.
 
-## Which build should you use?
-
-This book relies on `GRCh38` (`hg38`), which is currently the most widely used human genome reference.
-Nevertheless, the `GRCh37` (`hg19`) remains widely used in clinical applications and still exists in
-many data sets in circulation. `T2T-CHM13` is a superior assembly, but it has not yet been adopted for
-wide use, partially because of analytical inertia but more so owing to a lack of deep annotation
-compared to `GRCh38`. In any case, knowing which reference genome you are working on is far more
-important than which one you choose (see {doc}`One variant, four representations <one-variant>`).
-
 ## 2022: telomere to telomere
 
 The T2T Consortium released its `T2T-CHM13` assembly in 2022, adding close to 200 Mb of new sequence,
@@ -198,6 +189,15 @@ Every lab in this book scores its output against a truth set of this kind. Witho
 caller produces a list of claims with no way to tell how many are right. This is the external check
 described in {doc}`computing-the-human-genome`, and the reason the course can ask you to measure
 precision and recall rather than simply admire your output.
+
+## Which build should you use?
+
+This book relies on `GRCh38` (`hg38`), which is currently the most widely used human genome reference.
+Nevertheless, the `GRCh37` (`hg19`) remains widely used in clinical applications and still exists in
+many data sets in circulation. `T2T-CHM13` is a superior assembly, but it has not yet been adopted for
+wide use, partially because of analytical inertia but more so owing to a lack of deep annotation
+compared to `GRCh38`. In any case, knowing which reference genome you are working on is far more
+important than which one you choose (see {doc}`One variant, four representations <one-variant>`).
 
 ## Self-check
 
