@@ -179,17 +179,6 @@ The human pangenome and its associated bioinformatics tools are still very much 
 development. As such, most human genome analysis pipelines, including the ones described in this book,
 still rely on linear genome reference sequences (`GRCh38` and `T2T-CHM13`).
 
-## 2026: a complete diploid benchmark
-
-The most recent step matters more for this course than its place in the timeline suggests. A complete
-**diploid** benchmark — both haplotypes of a single individual, finished and validated — is what makes
-a variant call *gradeable*.
-
-Every lab in this book scores its output against a truth set of this kind. Without one, a variant
-caller produces a list of claims with no way to tell how many are right. This is the external check
-described in {doc}`computing-the-human-genome`, and the reason the course can ask you to measure
-precision and recall rather than simply admire your output.
-
 ## Which build should you use?
 
 This book relies on `GRCh38` (`hg38`), which is currently the most widely used human genome reference.
