@@ -25,8 +25,8 @@ the characterization of genetic variation. Genetic variants are called by compar
 with the reference genome.
 
 **It is a mosaic.** The reference is a mosaic made up of contributions from multiple individuals. The
-most widely used human reference genome (`GRCh38`) contains sequences from more than 60 donors, with a
-single donor (RP11) contributing ~70% {cite}`schneider2017evaluation`.
+version of the human reference genome currently in use (`GRCh38`) contains sequences from more than 60
+donors, with a single donor (RP11) contributing ~70% {cite}`schneider2017evaluation`.
 
 **It is haploid.** Humans are diploid, with two copies of every nuclear chromosome, but the reference
 genome consists of a single haploid sequence of each chromosome.
