@@ -52,19 +52,19 @@ were out of reach of the technology.
 
 ## 2009–2013: the Genome Reference Consortium
 
-Maintenance passed to the GRC, which produced GRCh37 (2009) and GRCh38 (2013), and introduced the
+Maintenance passed to the GRC, which produced `GRCh37` (2009) and `GRCh38` (2013), and introduced the
 assembly model described in {doc}`coordinate-system`: alternate loci for variable regions, and patches
 for corrections between releases.
 
-GRCh38 brought sequence-based representations of the centromeres for the first time, expanded the
+`GRCh38` brought sequence-based representations of the centromeres for the first time, expanded the
 alternate loci, and corrected errors — including falsely duplicated regions — that had distorted read
-alignment in GRCh37. The 2017 evaluation of GRCh38 is the paper to read on what an assembly update
+alignment in `GRCh37`. The 2017 evaluation of `GRCh38` is the paper to read on what an assembly update
 actually does to downstream analysis, because the answer is "more than you expect".
 
 ```{admonition} Which build should you use?
 :class: tip
-**GRCh38**, for anything in this course, and for most current work. GRCh37/hg19 persists in clinical
-pipelines and in older summary statistics; T2T-CHM13 is better but its ecosystem of annotation and
+**`GRCh38`**, for anything in this course, and for most current work. `GRCh37`/`hg19` persists in clinical
+pipelines and in older summary statistics; `T2T-CHM13` is better but its ecosystem of annotation and
 population resources is still catching up. The important thing is not which you choose but that you
 **know which one you are on** — see {doc}`one-variant`.
 ```
@@ -84,7 +84,7 @@ What T2T added: the regions earlier assemblies could not represent at all.
 
 What it added was not more of the same. The new sequence is concentrated in centromeric satellite
 arrays, segmental duplications, the short arms of the acrocentric chromosomes, and the ribosomal DNA
-arrays — regions that are repetitive, functionally important, and had been represented in GRCh38 as
+arrays — regions that are repetitive, functionally important, and had been represented in `GRCh38` as
 multi-megabase stretches of `N`. The complete Y chromosome followed in 2023.
 
 CHM13 is a hydatidiform mole cell line, which is effectively homozygous — convenient for assembly,

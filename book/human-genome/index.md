@@ -26,6 +26,6 @@ short self-check quiz.
 ```{admonition} Friday lab
 :class: note
 The lab for this chapter, *Human genome*, is still being written. It will work with chromosome 20 of
-GRCh38: measuring what is actually in a FASTA file, converting between coordinate conventions, and
+`GRCh38`: measuring what is actually in a FASTA file, converting between coordinate conventions, and
 lifting a variant between builds.
 ```
