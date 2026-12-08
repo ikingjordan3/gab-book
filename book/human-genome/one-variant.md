@@ -67,7 +67,7 @@ print("length:", interval_length(999, 1000), "bp")
 
 A single nucleotide position 1000 is written as `999 1000` in BED. This may seem unwieldy, but the
 half-open convention makes calculating the length of a segment a simple subtraction – `end - start`
-– and it helps ensure that adjacent segments do not overlap or leave a gap.
+– and it helps ensure that annotations for adjacent segments do not overlap or leave a gap.
 
 ```{admonition} Warning about 1 bp shifts
 :class: warning
