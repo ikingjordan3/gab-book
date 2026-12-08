@@ -81,7 +81,7 @@ genes, which has since fallen to just below 20,000. This number was far lower th
 previous estimates were as high as 100,000 – suggesting that human organismal complexity could not be
 explained by gene number alone.
 
-## 2004: the euchromatic finish
+## 2004: finishing the euchromatic genome
 
 For the next several years, the IHGSC labored to complete the human genome draft sequence. The
 'complete' genome sequence was finally published in 2004 {cite}`ihgsc2004finishing`. However, this
