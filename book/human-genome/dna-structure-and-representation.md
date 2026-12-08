@@ -36,7 +36,7 @@ atom on the deoxyribose sugar molecule is exposed.
 :alt: Illustration of the DNA double helix: two antiparallel ribbons labelled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
 :width: 165px
 
-The structure. Two antiparallel backbones, with bases paired A–T and G–C across the middle.
+The structure of DNA. Two antiparallel backbones, with bases paired A–T and G–C across the middle.
 ```
 
 The DNA structure they proposed is modest in its simplicity, and the paper's tone is
@@ -88,8 +88,8 @@ is an arbitrary one typically based on the orientation of the larger sequence as
 in which its sub-sequence is located. Thus, for any given chromosome, approximately half of all genes
 are transcribed from one (plus) strand and half from the other (minus) strand. Practically, this means
 that a genetic variant reporting a change from a C to T nucleotide (C>T) on a gene's coding strand
-could appear as G>A in a variant annotation, if that gene is transcribed from the minus strand. The
-{doc}`coordinate-system` module covers this issue in detail and provides insight on how to deal with
+could appear as G>A in a variant annotation, if that gene is transcribed from the minus strand.
+The {doc}`reference as a coordinate system <coordinate-system>` module covers this issue in detail and provides insight on how to deal with
 it.
 
 ```{figure} images/strand_variant.png
