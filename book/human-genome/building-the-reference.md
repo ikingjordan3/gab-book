@@ -144,21 +144,22 @@ from repetitive regions that were previously impossible to sequence and assemble
 centromeric satellites, 19% from segmental duplications, and 4% from ribosomal DNA (rDNA) arrays on
 the short arms of acrocentric chromosomes.
 
-Hydatidiform mole cell lines are homozygous for the X chromosome (46,XX), because the 46,YY karyotype
-is not viable. Thus, `T2T-CHM13`, while nearly complete, did not include a Y chromosome sequence. The
-T2T consortium completed a gapless Y chromosome assembly in 2023, yielding a truly complete human
-genome reference sequence for the very first time – `T2T-CHM13v2.0` (`hs1`) {cite}`rhie2023complete`.
+Hydatidiform mole cell lines are homozygous for the X chromosome (46,XX), because the 46,YY
+karyotype is not viable. Thus, `T2T-CHM13`, while nearly complete, did not include a Y chromosome
+sequence. The T2T consortium completed a gapless Y chromosome assembly in 2023, yielding a truly
+complete human genome reference sequence with DNA from two donors, for the very first time –
+`T2T-CHM13v2.0` (`hs1`) {cite}`rhie2023complete`.
 
 ## 2023–2025: the pangenome
 
-Despite all of the aforementioned improvements to the reference genome, it is not possible to
-capture the full extent of global human genetic diversity with a single, linear reference genome.
-Pangenomes are designed to do just that. A pangenome is a collection of reference genome sequences
-from multiple individuals; it contains the core genome shared among individuals as well as accessory
-genome sequences containing population-specific alleles and structural variants. In 2023, the Human
-Pangenome Reference Consortium (HPRC) released its first draft pangenome, including 94 haplotype
-assemblies from 47 ancestrally diverse individuals {cite}`liao2023draft`, followed by a second
-pangenome in 2025, expanding to 460 assemblies from 230 individuals {cite}`lucas2026hprc2`.
+Despite these improvements, a single linear reference genome cannot capture the full extent of
+global human genetic diversity. Pangenomes are designed to do just that. A pangenome is a collection
+of reference genome sequences from multiple individuals; it contains the core genome shared among
+individuals as well as accessory genome sequences containing population-specific alleles and
+structural variants. In 2023, the Human Pangenome Reference Consortium (HPRC) released its first
+draft pangenome, including 94 haplotype assemblies from 47 ancestrally diverse individuals
+{cite}`liao2023draft`, followed by a second pangenome in 2025, expanding to 460 assemblies from 230
+individuals {cite}`lucas2026hprc2`.
 
 ```{figure} images/pangenome_graph.png
 :alt: A pangenome graph in which a shared backbone sequence splits into alternative paths at variable sites and rejoins, with several individuals' haplotypes threading different paths.
