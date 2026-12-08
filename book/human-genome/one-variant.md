@@ -23,7 +23,7 @@ important to be aware that coordinates for the same variant, or the same sequenc
 according to (1) the bioinformatics file format specification or (2) the version of the reference
 genome. These differences are one of the most common sources of error in bioinformatics analysis of
 the human genome. Fortunately, errors of this kind can be easily avoided or corrected if you are
-aware of how and why they occur.
+aware of why and how they occur.
 
 ## Two conventions: 0-based and 1-based
 
