@@ -29,11 +29,43 @@ announced in 2000.
 Twenty-six years of the reference. Each "completion" was followed by another.
 ```
 
+There have been successive eras of human reference genome assembly. The first human genome assemblies
+were put together by researchers from the University of California, Santa Cruz (UCSC), using data from
+the International Human Genome Sequencing Consortium (IHGSC). UCSC generated assemblies `hg1`–`hg8`
+from 2000 to 2001, the National Center for Biotechnology Information (NCBI) took over from 2001 to
+2006 (`hg10`–`hg18`), and the previously described GRC has managed assemblies since 2007
+(`GRCh37`/`hg19` and `GRCh38`/`hg38`). The telomere-to-telomere (T2T) consortium has maintained a
+gapless assembly of a single genome since 2022 (`hs1`).
+
+| Build | Release date | Source |
+|---|---|---|
+| `hg1` | May 2000 | UCSC |
+| `hg2` | June 2000 | UCSC |
+| `hg3` | July 2000 | UCSC |
+| `hg4` | September 2000 | UCSC |
+| `hg5` | October 2000 | UCSC |
+| `hg6` | December 2000 | UCSC |
+| `hg7` | April 2001 | UCSC |
+| `hg8` | August 2001 | UCSC |
+| `hg10` (NCBI Build 28) | December 2001 | NCBI |
+| `hg11` (NCBI Build 29) | April 2002 | NCBI |
+| `hg12` (NCBI Build 30) | June 2002 | NCBI |
+| `hg13` (NCBI Build 31) | November 2002 | NCBI |
+| `hg15` (NCBI Build 33) | April 2003 | NCBI |
+| `hg16` (NCBI Build 34) | July 2003 | NCBI |
+| `hg17` (NCBI Build 35) | May 2004 | NCBI |
+| `hg18` (NCBI Build 36.1) | March 2006 | NCBI |
+| `hg19` (`GRCh37`) | February 2009 | GRC |
+| `hg38` (`GRCh38`) | December 2013 | GRC |
+| `hs1` (`T2T-CHM13v2.0`) | January 2022 | T2T Consortium |
+
+There is no `hg9` or `hg14`; both numbers were skipped.
+
 ## 2001: two drafts in one week
 
 The initial human genome draft assembly – put together by researchers from the University of
 California, Santa Cruz (UCSC), using data from the International Human Genome Sequencing Consortium
-(IHGSC) – was announced in June 2000. In February 2001, a pair of publications reporting draft
+(IHGSC) – was announced in May 2000. In February 2001, a pair of publications reporting draft
 sequences of the human genome were simultaneously released: one from the publicly funded IHGSC in
 *Nature* and another from the private company Celera Genomics in *Science*
 {cite}`ihgsc2001initial,venter2001sequence`. The IHGSC draft genome included sequences from ~20
@@ -69,22 +101,26 @@ is thus far more difficult to sequence and assemble.
 
 ## 2009–2013: the Genome Reference Consortium
 
-Maintenance passed to the GRC, which produced `GRCh37` (2009) and `GRCh38` (2013), and introduced the
-assembly model described in {doc}`coordinate-system`: alternate loci for variable regions, and patches
-for corrections between releases.
+The GRC was established in 2007, and it produced the `GRCh37` assembly in 2009, followed by `GRCh38`
+in 2013. `GRCh38` has been refined with patches numerous times since its release, and it remains the
+most widely used reference genome assembly build.
 
-`GRCh38` brought sequence-based representations of the centromeres for the first time, expanded the
-alternate loci, and corrected errors — including falsely duplicated regions — that had distorted read
-alignment in `GRCh37`. The 2017 evaluation of `GRCh38` is the paper to read on what an assembly update
-actually does to downstream analysis, because the answer is "more than you expect".
+The `GRCh38` reference includes a number of improvements that facilitate more accurate bioinformatic
+analysis of the human genome {cite}`schneider2017evaluation`:
 
-```{admonition} Which build should you use?
-:class: tip
-**`GRCh38`**, for anything in this course, and for most current work. `GRCh37`/`hg19` persists in clinical
-pipelines and in older summary statistics; `T2T-CHM13` is better but its ecosystem of annotation and
-population resources is still catching up. The important thing is not which you choose but that you
-**know which one you are on** — see {doc}`one-variant`.
-```
+- **Corrected sequence errors.** Over 8,000 single-nucleotide errors were corrected, and rare,
+  non-representative, or clinically pathogenic, alleles were replaced with more common alleles.
+- **Closed sequence gaps.** More than 100 euchromatic gaps were filled with new sequence data,
+  reducing the number of uncharacterized nucleotides (Ns) to ~84 Mb.
+- **Expanded alt contigs.** 261 alternate haplotypes were added for 178 structurally variable genomic
+  regions.
+- **Modeled centromere sequences.** Replaced ~3 Mb of unsequenced centromere gaps with realistic
+  alpha-satellite models. This prevented centromeric reads from erroneously mapping to chromosome
+  arms.
+- **Resolved misassemblies.** Misoriented and incorrectly duplicated regions were resolved to improve
+  structural and copy number variant calls.
+- **Standardized the mitochondrial reference.** The revised Cambridge Reference Sequence (rCRS)
+  version of the mitochondrial genome sequence was adopted.
 
 ## 2022: telomere to telomere
 
@@ -136,6 +172,15 @@ Every lab in this book scores its output against a truth set of this kind. Witho
 caller produces a list of claims with no way to tell how many are right. This is the external check
 described in {doc}`computing-the-human-genome`, and the reason the course can ask you to measure
 precision and recall rather than simply admire your output.
+
+## Which build should you use?
+
+This book relies on `GRCh38` (`hg38`), which is currently the most widely used human genome reference.
+Nevertheless, `GRCh37` (`hg19`) remains widely used in clinical applications and still exists in many
+data sets in circulation. `T2T-CHM13` is a superior assembly, but it has not yet been adopted for wide
+use, partially because of analytical inertia but more so owing to a lack of deep annotation compared
+to `GRCh38`. In any case, knowing which reference genome you are working on is far more important than
+which one you choose (see {doc}`One variant, four representations <one-variant>`).
 
 ## Self-check
 
