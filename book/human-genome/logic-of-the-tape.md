@@ -47,10 +47,10 @@ establishes computational universality in two ways. First, one machine can simul
 reading a functional description of that machine from its own tape and performing its operations.
 Second, it can, in principle, compute anything that any mechanical procedure could ever compute.
 
-The universal nature of the UTM is what fits the analogy so well to DNA and the metaphor of life as
-information. This is because a universal machine is defined by what it is able to compute rather than
-the substance that it is made of. Any given computation executed by a UTM could be run on paper, on
-transistors, or on macromolecular polymers.
+The universal nature of the UTM is what makes it such a compelling metaphor for DNA as information
+and for life as computation. This is because a universal machine is defined by what it is able to
+compute rather than the substance that it is made of. Any given computation executed by a UTM could
+be run on paper, on transistors, or on macromolecular polymers.
 
 ```{admonition} A caution about dates
 :class: note
