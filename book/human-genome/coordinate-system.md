@@ -26,18 +26,19 @@ with the reference genome.
 
 **It is a mosaic.** The reference is a mosaic made up of contributions from multiple individuals. The
 version of the human reference genome currently in use (`GRCh38`) contains sequences from more than 60
-donors, with a single donor (RP11) contributing ~70% {cite}`schneider2017evaluation`.
+donors, with a single donor (RP11) contributing ~70%
+{cite}`schneider2017evaluation,smart2024untold`.
 
 **It is haploid.** Humans are diploid, with two copies of every nuclear chromosome, but the reference
-genome consists of a single haploid sequence of each chromosome.
+genome consists of a single haploid sequence for each chromosome.
 
 **It is a coordinate system.** The use of a single haploid sequence as a reference means that each
 position in the genome has a specific coordinate expressed as chromosome and position, e.g.
 `chr10:112998590`.
 
-The reference genome is often referred to as a consensus sequence and considered a 'typical' sequence
-for any species. Both of these formulations, while broadly reasonable, are nevertheless misleading in
-important ways.
+The reference genome is often referred to as a consensus sequence and considered to be a 'typical'
+sequence for any species. Both of these formulations, while broadly reasonable, are nevertheless
+misleading in important ways.
 
 The human reference genome was assembled from multiple donors, where any given stretch of DNA in the
 reference contains sequence from a single donor. It is not a population-wide consensus chosen by
