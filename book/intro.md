@@ -4,13 +4,12 @@
 
 This is the companion book for the **Genomics & Applied Bioinformatics** (BIOS 4150 / BIOL 6150) course that I teach
 at Georgia Tech. The course provides a practical introduction to concepts and methods in computational genomics,
-using the human genome as a working model. Chapters follow the course structure, with lecture notes and slides
-transformed into content modules using Claude.ai.
+using the human genome as a working model.
 
 *Applied bioinformatics* entails the use of programming, software, and workflows to answer biological questions via
 data analysis. Where theoretical bioinformatics develops new algorithms, applied bioinformatics puts established tools
-to work. At its core, applied bioinformatics is about transforming raw information (data) into actionable knowledge —
-the theme of this book.
+to work. At its core, applied bioinformatics is about transforming raw information (data) into actionable knowledge,
+and that is the overarching theme of this book.
 
 Each chapter covers a weekly concept and has three parts:
 
