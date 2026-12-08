@@ -28,13 +28,13 @@ convert that information into actionable knowledge.
 
 ## Life runs on information
 
-Information is what converts matter into life. For human life to exist, our cells must collaborate to
-build tissue and bodies, and our bodies then generate more of the same cells, ad infinitum, for as
-long as the lineage lasts. The material with which our bodies are built — the atoms and molecules that
-make up our cells — is continuously replaced throughout our life and across the generations.
-Information is what persists, not material. That information contains a specification — a description
-of how to build the organism and how to execute its functions. Crucially, that specification provides
-for its own copying, from cell to cell and from generation to generation.
+Information is what converts matter into life. For human life to exist, our cells must collaborate
+to build tissue and bodies, and our bodies then generate more of the same cells, for as long as the
+lineage lasts. The material with which our bodies are built — the atoms and molecules that make up
+our cells — is continuously replaced throughout our life and across the generations. Information is
+what persists, not material. That information contains a specification — a description of how to
+build the organism and how to execute its functions. Crucially, that specification provides for its
+own copying, from cell to cell and from generation to generation.
 
 To persist over time and across generations, the specification must have three properties:
 
