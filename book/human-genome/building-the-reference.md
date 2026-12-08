@@ -73,7 +73,7 @@ the company's founder J. Craig Venter.
 The human genome reference sequences that are routinely used for bioinformatics sequence analysis
 are derived from that original IHGSC draft genome, so that is the version of the human genome that
 this book focuses on. The IHGSC draft was ~2.7 Gb, corresponding to 88% of the complete genome. The
-first draft genome was highly fragmented; it was assembled into ~150,000 contigs (contiguous
+first draft genome was highly fragmented; it was assembled into ~150,000 **contigs** (contiguous
 sequences), with the order and orientation of many contigs unresolved.
 
 One of the big surprises from the draft genome was the reported count of 30,000–40,000 protein-coding
@@ -92,9 +92,9 @@ error rate of 1 in 100,000 nucleotides.
 
 ```{admonition} Euchromatin and heterochromatin
 :class: note
-Chromatin is the complex of DNA and proteins that packages DNA into the nucleus and regulates gene
-accessibility. Euchromatin is loosely packed, accessible DNA that is actively transcribed, whereas
-heterochromatin is tightly packed, inaccessible, and transcriptionally silent. Heterochromatin tends
+**Chromatin** is the complex of DNA and proteins that packages DNA into the nucleus and regulates gene
+accessibility. **Euchromatin** is loosely packed, accessible DNA that is actively transcribed, whereas
+**heterochromatin** is tightly packed, inaccessible, and transcriptionally silent. Heterochromatin tends
 to be highly repetitive and is thus far more difficult to sequence and assemble.
 ```
 
@@ -125,7 +125,7 @@ analysis of the human genome {cite}`schneider2017evaluation`:
 
 The T2T Consortium released its `T2T-CHM13` assembly in 2022, adding close to 200 Mb of new
 sequence, representing 6.5% of the human genome {cite}`nurk2022complete`. `T2T-CHM13` was assembled
-using long-read sequencing of DNA isolated from a hydatidiform mole cell line, which results in a
+using long-read sequencing of DNA isolated from a **hydatidiform mole** cell line, which results in a
 genome that is nearly homozygous and thus effectively haploid. These technological innovations
 eliminated phasing errors and enabled gapless reconstruction of entire chromosomes, including highly
 repetitive heterochromatic regions.
@@ -138,7 +138,7 @@ What T2T added: the regions earlier assemblies could not represent at all.
 ```
 
 `T2T-CHM13` added 1,956 new genes to the reference genome, including 99 predicted protein-coding
-genes. However, nearly all of the new protein-coding genes were paralogs (duplicates) of highly
+genes. However, nearly all of the new protein-coding genes were **paralogs** (duplicates) of highly
 duplicated gene families rather than entirely new genes. The vast majority of added sequence was
 from repetitive regions that were previously impossible to sequence and assemble: 76% from
 centromeric satellites, 19% from segmental duplications, and 4% from ribosomal DNA (rDNA) arrays on
@@ -153,7 +153,7 @@ complete human genome reference sequence with DNA from two donors, for the very 
 ## 2023–2025: the pangenome
 
 Despite these improvements, a single linear reference genome cannot capture the full extent of
-global human genetic diversity. Pangenomes are designed to do just that. A pangenome is a collection
+global human genetic diversity. Pangenomes are designed to do just that. A **pangenome** is a collection
 of reference genome sequences from multiple individuals; it contains the core genome shared among
 individuals as well as accessory genome sequences containing population-specific alleles and
 structural variants. In 2023, the Human Pangenome Reference Consortium (HPRC) released its first
@@ -169,7 +169,7 @@ A pangenome represents variation as alternative paths rather than as differences
 ```
 
 Unlike traditional linear reference genomes represented as a single string of text, the pangenome
-represents global human diversity as a sequence graph. Variants appear as alternative paths in the
+represents global human diversity as a **sequence graph**. Variants appear as alternative paths in the
 pangenome graph, rather than differences from a single reference sequence. The pangenome graph
 structure captures sequences that are missing from linear references, which only represent one
 haplotype per locus. This improves both read mapping and variant calling by facilitating the mapping
