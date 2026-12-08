@@ -97,11 +97,11 @@ a `.` in the other fields.
 
 ## One variant: rs7903146
 
-`rs7903146` is the [dbSNP id](https://www.ncbi.nlm.nih.gov/snp/rs7903146) for the variant at position
-112998590 in chromosome 10. The alternate T allele at this position is the strongest known common
-genetic risk factor for type 2 diabetes. This variant will be covered again in the complex traits and
-GWAS chapter. It is used here to demonstrate how its coordinate changes across builds and how it is
-represented differently in 1-based and 0-based file formats.
+`rs7903146` is the rsID from [dbSNP](https://www.ncbi.nlm.nih.gov/snp/rs7903146) for the variant at
+position 112998590 in chromosome 10. The alternate T allele at this position is one of the strongest
+known common genetic risk factors for type 2 diabetes. This variant will be covered again in the
+complex traits and GWAS chapter. It is used here to demonstrate how its coordinate changes across
+builds and how it is represented differently in 1-based and 0-based file formats.
 
 ```{figure} images/liftover_tcf7l2.png
 :alt: The same variant shown on two genome builds, with the GRCh37 and GRCh38 coordinates and the 1.76 megabase difference between them marked.
@@ -144,10 +144,11 @@ Fortunately, there is a simple set of steps that can eliminate this far too comm
 1. **Record the build number** every time a coordinate is used or reported. Do this for code
    documentation, file headers, methods descriptions, table columns, and figure legends.
 2. **Lift over carefully.** The **liftover** utility is used to convert coordinates between builds.
-   This must be run carefully. Some regions from the starting build have no equivalent in the target
-   build, and variants in these regions will be dropped.
+   This must be run carefully, since some regions from the starting build have no equivalent in the
+   target build, and variants in these regions will be dropped.
 3. **Never mix builds in one analysis.** This is, by far, the most common problem that occurs. Check
-   the builds carefully for summary statistics, reference panels, and your own variant files.
+   the builds carefully for any summary statistics, reference panels, and your own variant files that
+   will be combined in a single analysis.
 
 The rsIDs used by dbSNP, and commonly reported in the scientific literature, have advantages and
 disadvantages when it comes to changes in genomic coordinates between builds. On the one hand,
