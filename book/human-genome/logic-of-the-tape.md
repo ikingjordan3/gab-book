@@ -66,7 +66,7 @@ understanding via the process of elimination. He deduced that liquid would be to
 a specification, whereas a regular crystal, like salt, would be more stable, but its repeating
 structural pattern would carry little to no information (all units bearing the same configuration).
 
-Following this logic, he concluded that what was needed was stability of a crystal without its
+Following this logic, he concluded that what was needed was the stability of a crystal without its
 repetition. The hereditary object he landed on was an **aperiodic crystal**, consisting of a regular
 backbone supporting an irregular sequence of units. He even went as far as referring to the
 information carried by such an object as a **code-script** {cite}`schrodinger1944what`.
