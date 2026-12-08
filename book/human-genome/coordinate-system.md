@@ -87,7 +87,7 @@ those positions. Any given genetic variant has: (1) a position in the reference 
 reference allele, which is the base at that position in the reference, and (3) one or more alternate
 alleles, which are all the different bases at that position. For example, the reference allele at
 position 112998590 of chromosome 10 is C, and the alternate allele is T. This variant can be
-unambiguously annotated as: 10-112998590 (GRCh38), where GRCh38 refers to the specific reference
+unambiguously annotated as: 10-112998590-C-T (GRCh38), where GRCh38 refers to the specific reference
 genome build.
 
 ## The genome is a coordinate system
