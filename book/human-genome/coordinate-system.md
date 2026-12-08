@@ -40,7 +40,7 @@ The reference genome is often referred to as a consensus sequence and considered
 sequence for any species. Both of these formulations, while reasonable in the colloquial sense, are
 misleading in important ways.
 
-The human reference genome was assembled from multiple donors, where any given stretch of DNA in the
+The human reference genome was assembled from multiple donors, but any given stretch of DNA in the
 reference contains sequence from a single donor. It is not a population-wide consensus chosen by
 comparing sequences between individuals and choosing the most common allele – A, T, C, or G – at every
 position. Since the reference genome includes actual donor haplotypes, positions in the reference may
