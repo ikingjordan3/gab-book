@@ -92,10 +92,10 @@ error rate of 1 in 100,000 nucleotides.
 
 ```{admonition} Euchromatin and heterochromatin
 :class: note
-Chromatin is the complex of DNA wrapped around histone proteins in the nucleus. Euchromatin is
-loosely packed, accessible DNA that is actively transcribed, whereas heterochromatin is tightly
-packed, inaccessible, and transcriptionally silent. Heterochromatin tends to be highly repetitive and
-is thus far more difficult to sequence and assemble.
+Chromatin is the complex of DNA and proteins that packages DNA into the nucleus and regulates gene
+accessibility. Euchromatin is loosely packed, accessible DNA that is actively transcribed, whereas
+heterochromatin is tightly packed, inaccessible, and transcriptionally silent. Heterochromatin tends
+to be highly repetitive and is thus far more difficult to sequence and assemble.
 ```
 
 ## 2009–2013: the Genome Reference Consortium
