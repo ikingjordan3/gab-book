@@ -50,15 +50,15 @@ considered as a typical or average genome sequence of the species.
 ```{admonition} A note of caution about the term variant
 :class: warning
 "Variant" simply means different from the reference genome. Since the reference is not a consensus
-sequence or a typical genome, variant does not necessarily mean abnormal, rare, or deleterious.
+sequence or a typical genome, variant does not mean abnormal, rare, or deleterious.
 ```
 
 ## One strand, one allele
 
 {doc}`DNA structure and representation <dna-structure-and-representation>` established how the base
-pairing rules make a single strand sufficient for representing a DNA sequence, with no loss of
-information. Considering that together with haploidy: the human genome reference sequence is a single
-strand, with one allele per position, written and stored as text.
+pairing rules – A:T and G:C – make a single strand sufficient for representing a DNA sequence with no
+loss of information. Considering that together with haploidy: the human genome reference sequence is
+a single strand, with one allele per position, written and stored as text.
 
 ```{figure} images/one_strand.png
 :alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
