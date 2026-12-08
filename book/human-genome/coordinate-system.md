@@ -14,41 +14,50 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Human reference genome &nbsp;·&nbsp; **Prerequisite:** {doc}`scale-and-organization`
 
-**After this module you should be able to:** say what a reference genome is and is not, explain why
-variant calling needs one, and give every base an address.
+**After this module you should be able to:** (1) define the reference genome and how it is used for
+variant calling, and (2) describe the reference genome coordinate system.
 ```
 
-## What a reference genome is
+## The reference genome defined
 
-A reference genome is a **haploid consensus sequence that gives every nucleotide a coordinate**.
-Comparison with the reference is how genetic variants are called.
+A reference genome is a representative sequence assembly for a species that is used as a baseline for
+the characterization of genetic variation. Genetic variants are called by comparison of sequence reads
+with the reference genome.
 
-Each part of that sentence is doing work, and each is a place where intuition goes wrong.
+**It is a mosaic.** The reference is a mosaic made up of contributions from multiple individuals. The
+most widely used human reference genome (GRCh38) contains sequences from more than 60 donors, with a
+single donor (RP11) contributing ~70% {cite}`schneider2017evaluation`.
 
-**It is a model, not a person.** GRCh38, the build in general use, is a mosaic assembled from more
-than 60 donors. No human being has this genome. Asking whose genome the reference is has no answer,
-and the question itself reveals a misunderstanding of what the object is for.
+**It is haploid.** Humans are diploid, with two copies of every nuclear chromosome, but the reference
+genome consists of a single haploid sequence of each chromosome.
 
-**It is haploid.** You carry two copies of each autosome, which may differ at millions of positions.
-The reference carries one allele per position. It is not the "normal" allele, the ancestral allele, or
-the most common allele — at many positions the reference carries the minor allele, simply because the
-donor whose sequence won that region happened to have it.
+**It is a coordinate system.** The use of a single haploid sequence as a reference means that each
+position in the genome has a specific coordinate expressed as chromosome and position, e.g.
+`chr1:112345`.
 
-**It is a consensus.** Where donors differed, one sequence was chosen. The result is a sequence that
-is internally consistent and biologically arbitrary.
+The reference genome is often referred to as a consensus sequence and considered a 'typical' sequence
+for any species. Both of these formulations, while broadly reasonable, are nevertheless misleading in
+important ways.
 
-```{admonition} A sentence worth being careful with
+The human reference genome was assembled from multiple donors, where any given stretch of DNA in the
+reference contains sequence from a single donor. It is not a population-wide consensus chosen by
+comparing sequences between individuals and choosing the most common allele – A, T, C, or G – at every
+position. Since the reference genome includes actual donor haplotypes, positions in the reference may
+include rare alleles. Thus, the reference genome, while intended to be representative, should not be
+considered as a typical or average genome sequence of the species.
+
+```{admonition} A note of caution about the term variant
 :class: warning
-"Variant" means *difference from the reference*. It does not mean abnormal, deleterious, or rare. Most
-of your four to five million variants are shared with millions of other people, and some of them are
-positions where the reference is the unusual one.
+"Variant" simply means different from the reference genome. Since the reference is not a consensus
+sequence or a typical genome, variant does not necessarily mean abnormal, rare, or deleterious.
 ```
 
 ## One strand, one allele
 
-{doc}`dna-structure-and-representation` established that base pairing makes one strand sufficient. Put
-that together with haploidy and the definition is complete: a reference genome is **one strand, one
-allele per position, written as text**.
+{doc}`DNA structure and representation <dna-structure-and-representation>` established how the base
+pairing rules make a single strand sufficient for representing a DNA sequence, with no loss of
+information. Considering that together with haploidy: the human genome reference sequence is a single
+strand, with one allele per position, written and stored as text.
 
 ```{figure} images/one_strand.png
 :alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
@@ -57,7 +66,7 @@ allele per position, written as text**.
 The plus strand is stored, written 5′ → 3′. The minus strand is implied by it.
 ```
 
-## Why variant calling needs one
+## Variant calling with the reference genome
 
 ```{figure} images/reads_vs_reference.png
 :alt: Short reads stacked against a reference sequence. Every read covering one column carries a T where the reference carries a G, with a legend marking G as the reference allele and T as the alternate allele.
@@ -66,13 +75,20 @@ The plus strand is stored, written 5′ → 3′. The minus strand is implied by
 Resequencing: map reads to the reference, then report positions and alleles that differ.
 ```
 
-Reads are 100–300 bp and arrive in no order, from both strands, from a genome six orders of magnitude
-longer. The only way to say where a read came from is to find where it matches a sequence that already
-has coordinates. Once reads are placed, a variant is a column where the reads disagree with the
-reference: a **position** and one or more **alternate alleles**.
+The reference genome allows for the unambiguous characterization and annotation of inter-individual
+genetic variation. Variants are called by sequencing DNA from individual donors, mapping the resulting
+sequence reads to the reference genome, and identifying positions where mapped reads differ from the
+reference. The process of sequencing followed by reference genome-enabled variant calling is referred
+to as "resequencing".
 
-This is what "resequencing" means, and it is why this chapter comes before any chapter about variants.
-Without the reference there is no position to report.
+With respect to the reference genome sequence, variants are positions in the genome that show
+differences among individuals, and alleles are the specific nucleotide base differences observed at
+those positions. Any given genetic variant has: (1) a position in the reference genome, (2) a
+reference allele, which is the base at that position in the reference, and (3) one or more alternate
+alleles, which are all the different bases at that position. For example, the reference allele at
+position 112998590 of chromosome 10 is C, and the alternate allele is T. This variant can be
+unambiguously annotated as: 10-112998590 (GRCh38), where GRCh38 refers to the specific reference
+genome build.
 
 ## The genome is a coordinate system
 
@@ -83,27 +99,40 @@ Without the reference there is no position to report.
 Every base has an address: a chromosome and a position along it.
 ```
 
-`chromosome : position` — every nucleotide in the genome has a specific position, and the
-bioinformatics file formats used in this course have different ways of storing these positions.
+`chromosome : position` — every nucleotide in the reference genome has a specific position, and
+bioinformatics file formats have different conventions for representing these positions.
 
-The ideogram in that figure is schematic, but the bands on it are real history. Before base-pair
-addresses, positions were named by **cytogenetic band**: `10q25.2` means chromosome 10, long arm,
-region 2, band 5, sub-band 2 — a scheme defined by what could be seen down a microscope. Clinical
-reports still use band notation for large deletions and duplications, so you will meet both systems.
+The figure above shows an ideogram for chromosome 10, indicating the two chromosome arms and
+alternating cytogenetic bands. These cytogenetic bands – distinct light- or dark-staining regions in
+condensed chromosomes that are visible under a microscope – were used in the pre-sequencing era to
+annotate the locations of genes and variants. The location `10q25.2` corresponds to chromosome 10,
+long arm (q), region 2, band 5, sub-band 2.
 
-## The assembly is more than a string
+Genetic variants can be located and annotated along the reference genome with far greater specificity,
+but clinical genetics reports still use cytogenetic bands to indicate the locations of disease-causing
+variants, particularly for large deletions and duplications.
 
-A real reference assembly is not quite the flat sequence described so far. The Genome Reference
-Consortium maintains two mechanisms for regions where a single sequence cannot do the job:
+## Refining the reference genome sequence
 
-- **Alternate loci** (alt contigs) give additional sequences for regions too variable between people
-  to be represented by one haplotype — the MHC most famously.
-- **Patches** correct errors and add sequence between major releases without changing the coordinates
-  of the main chromosomes, which would break everything downstream.
+The Genome Reference Consortium (GRC) is an international team of researchers who are charged with
+maintaining, updating, and improving reference genome assemblies for the human genome and the genomes
+of key model organisms. The GRC releases updates to reference assemblies as builds (major) and patches
+(minor) {cite}`church2011modernizing`. Builds are full-scale releases of new assemblies, and patches
+are minor additions that improve specific regions of the assembly. Patches are used to correct
+sequence errors, misassemblies, and gaps in the primary build. Each new build entails a distinct
+coordinate system, whereas patches refine builds without changing the coordinates.
 
-This is why aligners need to be told what to do with alt contigs, and why a read can map equally well
-to two places that are both "the reference". It is also why a build has a version: GRCh38.p14 is the
-same coordinate system as GRCh38, with accumulated patches.
+The GRC also refines assemblies by providing alternate haplotype sequences (alt contigs) for highly
+variable regions that cannot be accurately represented by a single reference sequence. Hypervariable
+regions that have alt contigs in the human reference assembly include the major histocompatibility
+complex (MHC) along with loci that contain drug-metabolizing genes {cite}`schneider2017evaluation`.
+
+| | Build (assembly release) | Patch (update release) |
+|---|---|---|
+| Naming | GRCh37 → GRCh38 | GRCh38 → GRCh38.p14 |
+| Chromosome coordinates | Change between builds | No change between patches |
+| Updates | Integrated into primary assembly | Added as separate sequences (contigs) |
+| Compatibility | Requires liftover to compare coordinates between builds | Fully coordinate-compatible with parent build |
 
 ## Self-check
 
