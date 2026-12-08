@@ -63,7 +63,7 @@ this course actually samples.
 | Quantity | Value | Source |
 |---|---|---|
 | Chromosomes | 23 pairs (46) | — |
-| Haploid length | ~3.1 billion bp | GRCh38; T2T-CHM13 is 3.055 Gbp |
+| Haploid length | ~3.1 billion bp | `GRCh38`; `T2T-CHM13` is 3.055 Gbp |
 | Protein-coding genes | ~19,500 | GENCODE 50 |
 | Repetitive sequence | ≥50% | A lower bound estimate (see below) |
 

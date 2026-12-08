@@ -106,10 +106,10 @@ One variant, two builds. Same base, different address.
 | Representation | Written as |
 |---|---|
 | rsID | `rs7903146` |
-| GRCh37 | `chr10:114,758,349` |
-| GRCh38 | `chr10:112,998,590` |
-| VCF (GRCh38, 1-based) | `chr10  112998590  rs7903146  C  T` |
-| BED (GRCh38, 0-based) | `chr10  112998589  112998590` |
+| `GRCh37` | `chr10:114,758,349` |
+| `GRCh38` | `chr10:112,998,590` |
+| VCF (`GRCh38`, 1-based) | `chr10  112998590  rs7903146  C  T` |
+| BED (`GRCh38`, 0-based) | `chr10  112998589  112998590` |
 
 ```{code-cell} ipython3
 grch37, grch38 = 114_758_349, 112_998_590
@@ -122,7 +122,7 @@ coordinate is meaningless without the build it refers to.
 ## Why this causes problems
 
 The dangerous property of a wrong-build coordinate is that **it is still a valid coordinate**. Nothing
-errors. `chr10:114,758,349` exists in GRCh38; it simply points at an unrelated base 1.76 Mb away. A
+errors. `chr10:114,758,349` exists in `GRCh38`; it simply points at an unrelated base 1.76 Mb away. A
 pipeline that mixes builds produces plausible output that is silently wrong, and there is no warning.
 
 Three rules follow, and they are worth more than any fact in this chapter:
