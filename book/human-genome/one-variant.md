@@ -14,13 +14,16 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Human reference genome &nbsp;·&nbsp; **Prerequisite:** {doc}`building-the-reference`
 
-**After this module you should be able to:** write one variant's position across two builds and two
-coordinate conventions, and convert between them.
+**After this module you should be able to:** (1) understand different genome coordinate conventions,
+and (2) convert variant coordinates between reference genome builds.
 ```
 
-Everything so far has treated a position as a simple thing. It is not. The same base can be written
-four different ways, all of them correct, and the differences are large enough to change which gene
-you think you are looking at.
+By now, it should be clear that the human reference genome is a coordinate system. It is critically
+important to be aware that coordinates for the same variant, or the same sequence range, can change
+according to (1) the bioinformatics file format specification or (2) the version of the reference
+genome. These differences are one of the most common sources of error in bioinformatics analysis of
+the human genome. Fortunately, errors of this kind can be easily avoided or corrected if you are
+aware of how and why they occur.
 
 ## Two conventions: 0-based and 1-based
 
@@ -31,18 +34,24 @@ you think you are looking at.
 Two ways to number a sequence. One counts bases; the other counts the gaps between them.
 ```
 
-**1-based, fully closed.** The first base is position 1. An interval `[start, end]` includes both
-endpoints. VCF, GFF3, SAM and the genome browsers use this.
+**1-based, fully closed.** The first nucleotide corresponds to position 1 in this coordinate system. A
+sequence range `[start, end]` includes the positions at both end points. This coordinate system is
+used by genome browsers, like the [UCSC Genome Browser](https://genome.ucsc.edu/), along with the
+GFF3, SAM, and VCF file formats {cite}`danecek2011variant,vcfspec,gff3spec`.
 
-**0-based, half-open.** Positions number the gaps between bases, starting at 0. An interval
-`[start, end)` includes the start and excludes the end. BED, BAM internals and most programming
-languages use this.
+**0-based, half-open.** The positions in this coordinate system start at 0 and correspond to gaps
+between nucleotides. A sequence range `[start, end)` includes the start and excludes the end. This
+coordinate system is used by the BED format {cite}`bedspec`, inside binary BAM files, and with most
+programming languages.
 
-The conversion rule is short, and the asymmetry is the part people get wrong:
+Converting between 1- and 0-based coordinate systems is straightforward:
 
 $$
 \text{1-based start} = \text{0-based start} + 1, \qquad \text{end is unchanged}
 $$
+
+This python code performs a 0-based BED to 1-based GFF3 conversion for a single reference genome
+position:
 
 ```{code-cell} ipython3
 def bed_to_gff(start0, end0):
@@ -56,14 +65,15 @@ print("BED  chr1 999 1000 ->", "chr1", *bed_to_gff(999, 1000), "in GFF3")
 print("length:", interval_length(999, 1000), "bp")
 ```
 
-A single base at 1-based position 1,000 is written `999 1000` in BED. The half-open convention is not
-perversity: it makes lengths subtract cleanly, and adjacent intervals meet without overlapping or
-leaving a gap.
+A single nucleotide position 1000 is written as `999 1000` in BED. The half-open convention makes
+calculating the length of a segment a simple subtraction – `end - start` – and it helps ensure that
+adjacent segments do not overlap or leave a gap.
 
-```{admonition} The off-by-one that actually bites
+```{admonition} Warning about 1 bp shifts
 :class: warning
-A one-base shift usually does not move you out of a gene, but it does move you into a different codon,
-and it moves a splice-site variant off the splice site. Tools handle this correctly; hand-written
+A single nucleotide shift caused by changing between conventions can have drastic consequences for
+your analysis; it can change the reading frame of a protein-coding sequence or move a splice-site
+variant out of the splice site. Bioinformatics tools typically handle this correctly, whereas bespoke
 scripts frequently do not.
 ```
 
@@ -76,25 +86,21 @@ scripts frequently do not.
 The same three genes in BED and in GFF3. The starts differ by one; the ends do not.
 ```
 
-The two formats differ in more than coordinates, in a way that matters for parsing:
-
-- **GFF3 requires a version line** as its first line: `##gff-version 3`.
-- **BED has no header at all** — only optional `track` and `browser` lines that a genome browser reads
-  and a parser should ignore.
-
-So a parser that skips comment lines is mandatory for GFF and harmless for BED, which is why the lab
-writes one that handles both.
-
-BED is the instructive case. It was used for two decades with no formal specification, only the UCSC
-browser's description of it. When a formal specification was finally written and tools were tested
-against it, they disagreed with each other. That is this module's problem in miniature: a format
-everyone believes they understand, whose ambiguities are invisible until someone writes the rules
-down.
+BED and GFF3 are both tab-delimited text formats used to store genome annotations – they describe the
+coordinates and features, like exons, introns, and regulatory regions, along the genome reference
+sequence. BED files have no header {cite}`niu2022assessing`, whereas GFF3 requires the version to be
+specified on its first line {cite}`eilbeck2005sequence,saha2022recommendations`. BED files require the
+first 3 fields, specifying the feature genomic location, with up to nine more optional columns to hold
+annotations. GFF3 files must contain 9 tab-delimited columns, with the feature location (1, 4, 5) and
+type (3) fields required. Missing information can be represented with a `.` in the other fields.
 
 ## One variant: rs7903146
 
-`rs7903146`, in an intron of *TCF7L2*, is the strongest common genetic risk factor for type 2 diabetes
-known. It will reappear when we come to complex traits and GWAS. Here it serves as a worked example.
+`rs7903146` is the [dbSNP id](https://www.ncbi.nlm.nih.gov/snp/rs7903146) for the variant at position
+112998590 in chromosome 10. The alternate T allele at this position is the strongest known common
+genetic risk factor for type 2 diabetes. This variant will be covered again in the complex traits and
+GWAS chapter. It is used here to demonstrate how its coordinate changes across builds and how it is
+represented differently in 1-based and 0-based file formats.
 
 ```{figure} images/liftover_tcf7l2.png
 :alt: The same variant shown on two genome builds, with the GRCh37 and GRCh38 coordinates and the 1.76 megabase difference between them marked.
@@ -111,31 +117,56 @@ One variant, two builds. Same base, different address.
 | VCF (`GRCh38`, 1-based) | `chr10  112998590  rs7903146  C  T` |
 | BED (`GRCh38`, 0-based) | `chr10  112998589  112998590` |
 
+This python code calculates the magnitude of the difference in positions for this variant between the
+`GRCh37` and `GRCh38` reference genome builds.
+
 ```{code-cell} ipython3
 grch37, grch38 = 114_758_349, 112_998_590
 print(f"difference between builds: {grch37 - grch38:,} bp")
 ```
 
-A 1.76 Mb shift. The same base, the same molecule, two addresses — and both are correct, because a
-coordinate is meaningless without the build it refers to.
+The coordinates differ by 1.76 Mb. The same variant in the same gene has two very different
+coordinates for the two reference genome builds. This example underscores the importance of knowing
+which genome build you are working with – a coordinate without a build is meaningless.
 
-## Why this causes problems
+## How this causes problems
 
-The dangerous property of a wrong-build coordinate is that **it is still a valid coordinate**. Nothing
-errors. `chr10:114,758,349` exists in `GRCh38`; it simply points at an unrelated base 1.76 Mb away. A
-pipeline that mixes builds produces plausible output that is silently wrong, and there is no warning.
+A vexing property of a coordinate-build mismatch is that it is still a valid coordinate. It still
+points to a position in a reference genome, and therefore no error will occur if it is used as part of
+an analysis pipeline. `chr10:114,758,349` exists in `GRCh38`; it simply points at an unrelated base
+1.76 Mb away. A pipeline that mixes coordinates from different builds will produce erroneous results
+with no error warning.
 
-Three rules follow, and they are worth more than any fact in this chapter:
+Fortunately, there is a simple set of steps that can eliminate this far too common problem:
 
-1. **Record the build with every coordinate.** In file headers, in column names, in figure captions.
-2. **Lift over deliberately.** Converting between builds is a real operation with real failure modes;
-   some regions have no equivalent in the target build and are dropped. Check what was lost.
-3. **Never mix builds in one analysis.** Summary statistics from one study, a reference panel from
-   another, and your own calls from a third is the most common way this goes wrong.
+1. **Record the build number** every time a coordinate is used or reported. Do this for code
+   documentation, file headers, methods descriptions, table columns, and figure legends.
+2. **Lift over carefully.** The **liftover** utility is used to convert coordinates between builds.
+   This must be run carefully. Some regions from the starting build have no equivalent in the target
+   build, and variants in these regions will be dropped.
+3. **Never mix builds in one analysis.** This is, by far, the most common problem that occurs. Check
+   the builds carefully for summary statistics, reference panels, and your own variant files.
 
-The rsID is the exception that proves the rule. `rs7903146` identifies the variant itself rather than
-its address, so it survives build changes — which is why rsIDs are the right currency for talking
-about variants across papers, and the wrong currency for computing with them.
+The rsIDs used by dbSNP, and commonly reported in the scientific literature, have advantages and
+disadvantages when it comes to changes in genomic coordinates between builds. On the one hand,
+`rs7903146` identifies the variant itself rather than its genomic position, so it points to the same
+information across builds. For this reason, rsIDs are useful when reporting variants in scientific
+publications. On the other hand, rsIDs do not work well for computation for several reasons:
+
+- **Instability.** The information contained in rsIDs can change as reference assemblies and variant
+  calling improves.
+- **Lack of allele specificity.** rsIDs are variant identifiers and thus point to a genomic position
+  rather than a specific allele change. This will be problematic for tri-allelic variants or for cases
+  when datasets have flipped strands.
+- **Missingness.** rsIDs only exist for variants that have previously been reported. Novel variants
+  cannot be represented in this way.
+- **No positional sorting.** Many bioinformatics applications rely on sorting by chromosomal position,
+  and rsIDs contain no positional information.
+
+For bioinformatics analysis, it is best to use variant identifiers that specify both the chromosomal
+position and the alleles at that position – `chr:pos:ref:alt`. For example, the conventions
+`chr10:112998590-C-T` or `10-112998590-C-T` are both widely used. This allows for unambiguous
+representation of multi-allelic variants as well as insertions and deletions (indels).
 
 ## Self-check
 
