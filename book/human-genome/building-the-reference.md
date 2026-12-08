@@ -29,8 +29,8 @@ announced in 2000.
 Twenty-six years of the reference. Each "completion" was followed by another.
 ```
 
-There have been successive eras of human reference genome assembly. The first human genome assemblies
-were put together by researchers from the University of California, Santa Cruz (UCSC), using data from
+There have been four successive eras of human reference genome assembly. The first human genome assemblies
+were put together by researchers from the University of California, Santa Cruz (UCSC) using data from
 the International Human Genome Sequencing Consortium (IHGSC). UCSC generated assemblies `hg1`–`hg8`
 from 2000 to 2001, the National Center for Biotechnology Information (NCBI) took over from 2001 to
 2006 (`hg10`–`hg18`), and the previously described GRC has managed assemblies since 2007
@@ -64,7 +64,7 @@ There is no `hg9` or `hg14`; both numbers were skipped.
 ## 2001: two drafts in one week
 
 The initial human genome draft assembly – put together by researchers from the University of
-California, Santa Cruz (UCSC), using data from the International Human Genome Sequencing Consortium
+California, Santa Cruz (UCSC) using data from the International Human Genome Sequencing Consortium
 (IHGSC) – was announced in May 2000. In February 2001, a pair of publications reporting draft
 sequences of the human genome were simultaneously released: one from the publicly funded IHGSC in
 *Nature* and another from the private company Celera Genomics in *Science*
