@@ -50,9 +50,10 @@ drift, whereas analog features cannot.
 
 Computation at the cellular level, and in the way that it is used throughout this book, does not
 refer to mathematical calculations on paper or electrical signals run through transistors on a
-silicon chip. Here, computation means the manipulation of discrete symbols according to a set of
-rules. Any process can be described in terms of computation if it entails: reading symbols, applying
-rules, and writing symbols. This is true irrespective of what those symbols are made of.
+silicon chip. Here, computation is defined more generally as the manipulation of discrete symbols
+according to a set of rules. Any process can be described in terms of computation if it entails:
+reading symbols, applying rules, and writing symbols. This is true irrespective of what those
+symbols are made of.
 
 The key point is that computation is generalizable; it is not tied to any particular material {cite}`aguerayarcas2024computational`. The
 computation performed by cells happens to be carried out on DNA symbols, but the same computation
