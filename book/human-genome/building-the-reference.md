@@ -72,7 +72,7 @@ the company's founder J. Craig Venter.
 
 The human genome reference sequences that are routinely used for bioinformatics sequence analysis are
 derived from that original IHGSC draft genome, so that is the version of the human genome that this
-book focuses on. The IHGSC draft was ~2.7 Gb, corresponding to 94% of the complete genome. The first
+book focuses on. The IHGSC draft was ~2.7 Gb, corresponding to 88% of the complete genome. The first
 draft genome was highly fragmented; it was assembled into ~150,000 contigs (contiguous sequences),
 with the order and orientation of many unresolved.
 
