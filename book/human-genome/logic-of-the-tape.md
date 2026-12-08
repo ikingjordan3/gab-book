@@ -42,10 +42,10 @@ device is the universal Turing machine (UTM) {cite}`turing1937computable`.
 The tape is a linear sequence of discrete symbols that a head reads and acts on. So is a chromosome.
 ```
 
-Turing's design of the UTM has two major implications. First, the machine can, in principle, compute
-anything that any mechanical procedure could compute. Second, the machine is universal in the sense
-that it can read a functional description of any other machine from its own tape and then perform the
-same operations as that machine.
+Turing's design of the [UTM](https://www.gabormelli.com/RKB/Universal_Turing_Machine_(UTM))
+establishes computational universality in two ways. First, one machine can simulate any other by
+reading a functional description of that machine from its own tape and performing its operations.
+Second, it can, in principle, compute anything that any mechanical procedure could ever compute.
 
 The universal nature of the UTM is what fits the analogy so well to DNA and the metaphor of life as
 information. This is because a universal machine is defined by what it is able to compute rather than
