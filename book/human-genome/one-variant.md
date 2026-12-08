@@ -132,11 +132,11 @@ which genome build you are working with – a coordinate without a build is mean
 
 ## How this causes problems
 
-A vexing property of a coordinate-build mismatch is that it is still a valid coordinate. It still
-points to a position in a reference genome, and therefore no error will occur if it is used as part of
-an analysis pipeline. `chr10:114,758,349` exists in `GRCh38`; it simply points at an unrelated base
-1.76 Mb away. A pipeline that mixes coordinates from different builds will produce erroneous results
-with no error warning.
+A vexing property of a coordinate-to-build mismatch is that it can still be a valid coordinate. It
+may well point to a position in a (mismatched) reference genome build, and therefore no error will
+occur if the wrong build is used as part of an analysis pipeline. `chr10:114,758,349` exists in
+`GRCh38`; it simply points at an unrelated base 1.76 Mb away. A pipeline that mixes coordinates from
+different builds will produce erroneous results with no error warning.
 
 Fortunately, there is a simple set of steps that can eliminate this far too common problem:
 
