@@ -129,7 +129,7 @@ complex (MHC) along with loci that contain drug-metabolizing genes {cite}`schnei
 
 | | Build (assembly release) | Patch (update release) |
 |---|---|---|
-| Naming | GRCh37 → GRCh38 | GRCh38 → GRCh38.p14 |
+| Naming | `GRCh37` → `GRCh38` | `GRCh38` → `GRCh38.p14` |
 | Chromosome coordinates | Change between builds | No change between patches |
 | Updates | Integrated into primary assembly | Added as separate sequences (contigs) |
 | Compatibility | Requires liftover to compare coordinates between builds | Fully coordinate-compatible with parent build |
