@@ -101,9 +101,9 @@ The dual role of the description. Interpreted, it builds. Copied, it is inherite
 
 In this way, the regress is eliminated because the copying step does not treat the description as a
 set of instructions to execute. This distinction between instructions to be executed and information
-to be copied mirrors the role of DNA in the cell. Genes are transcribed with one set of molecular
-machinery when they are to be interpreted as a set of instructions, and they are replicated by a
-completely different machinery when they are to be copied as information.
+to be copied mirrors the role of DNA in the cell. Genes are transcribed by one set of enzymes when
+they are to be interpreted as a set of instructions, and they are replicated by a completely
+different set of enzymes when they are to be copied as information.
 
 ## Where the connections fail
 
