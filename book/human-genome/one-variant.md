@@ -44,7 +44,7 @@ between nucleotides. A sequence range `[start, end)` includes the start and excl
 coordinate system is used by the BED format {cite}`bedspec`, inside binary BAM files, and with most
 programming languages.
 
-Converting between 1- and 0-based coordinate systems is straightforward:
+Converting between 1-based and 0-based coordinate systems is straightforward:
 
 $$
 \text{1-based start} = \text{0-based start} + 1, \qquad \text{end is unchanged}
@@ -65,9 +65,9 @@ print("BED  chr1 999 1000 ->", "chr1", *bed_to_gff(999, 1000), "in GFF3")
 print("length:", interval_length(999, 1000), "bp")
 ```
 
-A single nucleotide position 1000 is written as `999 1000` in BED. The half-open convention makes
-calculating the length of a segment a simple subtraction – `end - start` – and it helps ensure that
-adjacent segments do not overlap or leave a gap.
+A single nucleotide position 1000 is written as `999 1000` in BED. This may seem unwieldy, but the
+half-open convention makes calculating the length of a segment a simple subtraction – `end - start`
+– and it helps ensure that adjacent segments do not overlap or leave a gap.
 
 ```{admonition} Warning about 1 bp shifts
 :class: warning
