@@ -42,10 +42,12 @@ misleading in important ways.
 
 The human reference genome was assembled from multiple donors, but any given stretch of DNA in the
 reference contains sequence from a single donor. It is not a population-wide consensus chosen by
-comparing sequences between individuals and choosing the most common allele – A, T, C, or G – at every
-position. Since the reference genome includes actual donor haplotypes, positions in the reference may
-include rare alleles. Thus, the reference genome, while intended to be representative, should not be
-considered as a typical or average genome sequence of the species.
+comparing sequences between individuals and choosing the most common allele – A, T, C, or G – at
+every position. Since the reference genome includes actual donor haplotypes, positions in the
+reference may include rare alleles. Thus, the reference genome, while intended to be representative,
+is not accurately considered as a typical or average genome sequence of the species. It should be
+noted, however, that some rare, or clinically pathogenic, alleles present in early reference
+assemblies were corrected in subsequent versions (see {doc}`building-the-reference`).
 
 ```{admonition} A note of caution about the term variant
 :class: warning
