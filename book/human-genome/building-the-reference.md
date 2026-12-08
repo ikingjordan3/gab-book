@@ -63,13 +63,12 @@ There is no `hg9` or `hg14`; both numbers were skipped.
 
 ## 2001: two drafts in one week
 
-The initial human genome draft assembly – put together by researchers from the University of
-California, Santa Cruz (UCSC) using data from the International Human Genome Sequencing Consortium
-(IHGSC) – was announced in May 2000. In February 2001, a pair of publications reporting draft
-sequences of the human genome were simultaneously released: one from the publicly funded IHGSC in
-*Nature* and another from the private company Celera Genomics in *Science*
-{cite}`ihgsc2001initial,venter2001sequence`. The IHGSC draft genome included sequences from ~20
-donors, while the Celera genome came from a single donor, the company's founder J. Craig Venter.
+The initial human genome draft assembly – based on IHGSC data assembled by UCSC – was announced in
+May 2000. In February 2001, a pair of publications reporting draft sequences of the human genome
+were simultaneously released: one from the publicly funded IHGSC in *Nature* and another from the
+private company Celera Genomics in *Science* {cite}`ihgsc2001initial,venter2001sequence`. The IHGSC
+draft genome included sequences from ~20 donors, while the Celera genome came from a single donor,
+the company's founder J. Craig Venter.
 
 The human genome reference sequences that are routinely used for bioinformatics sequence analysis are
 derived from that original IHGSC draft genome, so that is the version of the human genome that this
