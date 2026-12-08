@@ -84,7 +84,7 @@ reference. The process of sequencing followed by reference genome-enabled varian
 to as "resequencing".
 
 With respect to the reference genome sequence, variants are positions in the genome that show
-differences among individuals, and alleles are the specific nucleotide base differences observed at
+differences among individuals, and alleles are the specific nucleotide differences observed at
 those positions. Any given genetic variant has: (1) a position in the reference genome, (2) a
 reference allele, which is the base at that position in the reference, and (3) one or more alternate
 alleles, which are all the different bases at that position. For example, the reference allele at
