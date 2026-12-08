@@ -62,9 +62,16 @@ DNA's four-letter alphabet, both discrete and exact, is the physical essence of 
   This is exactly like Schrödinger's aperiodic crystal.
 
 It is useful to compare this discrete code with an analog carrier of information. For instance, an
-analog concentration or gradient that is copied thousands of times will quickly become noise. A
-sequence of discrete symbols copied thousands of times, with error correction, remains the same in
-perpetuity.
+analog concentration or gradient that is copied thousands of times will quickly become noise.
+
+```{admonition} On the fidelity of DNA replication
+:class: warning
+A sequence of discrete symbols copied thousands of times, with error correction, remains the same in
+perpetuity. Here, it should be noted that DNA replication is not completely error-free. Even with
+proofreading and repair, roughly one error slips through for every billion to ten billion bases
+copied, and the mutations introduced by those rare copying errors are the raw material for
+evolution.
+```
 
 ## One DNA strand is enough
 
