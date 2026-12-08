@@ -33,7 +33,7 @@ genome consists of a single haploid sequence of each chromosome.
 
 **It is a coordinate system.** The use of a single haploid sequence as a reference means that each
 position in the genome has a specific coordinate expressed as chromosome and position, e.g.
-`chr1:112345`.
+`chr10:112998590`.
 
 The reference genome is often referred to as a consensus sequence and considered a 'typical' sequence
 for any species. Both of these formulations, while broadly reasonable, are nevertheless misleading in
