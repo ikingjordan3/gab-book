@@ -95,7 +95,7 @@ optional columns to hold annotations. GFF3 files must contain 9 tab-delimited co
 feature location (1, 4, 5) and type (3) fields required. Missing information can be represented with
 a `.` in the other fields.
 
-## One variant: rs7903146
+## One variant, different coordinates
 
 `rs7903146` is the rsID from [dbSNP](https://www.ncbi.nlm.nih.gov/snp/rs7903146) for the variant at
 position 112998590 in chromosome 10. The alternate T allele at this position is one of the strongest
@@ -107,7 +107,7 @@ builds and how it is represented differently in 1-based and 0-based file formats
 :alt: The same variant shown on two genome builds, with the GRCh37 and GRCh38 coordinates and the 1.76 megabase difference between them marked.
 :width: 720px
 
-One variant, different coordinates.
+One variant, two builds. Same base, different address.
 ```
 
 | Representation | Written as |
