@@ -57,8 +57,9 @@ sequence or a typical genome, variant does not mean abnormal, rare, or deleterio
 
 {doc}`DNA structure and representation <dna-structure-and-representation>` established how the base
 pairing rules – A:T and G:C – make a single strand sufficient for representing a DNA sequence with no
-loss of information. Considering that together with haploidy: the human genome reference sequence is
-a single strand, with one allele per position, written and stored as text.
+loss of information. Considering those rules together with the fact that the reference is haploid,
+the human genome reference sequence can be written and stored as a single DNA strand, oriented in the
+5′ to 3′ direction, with one allele per position.
 
 ```{figure} images/one_strand.png
 :alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
