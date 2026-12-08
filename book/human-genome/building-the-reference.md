@@ -122,11 +122,23 @@ analysis of the human genome {cite}`schneider2017evaluation`:
 - **Standardized the mitochondrial reference.** The revised Cambridge Reference Sequence (rCRS)
   version of the mitochondrial genome sequence was adopted.
 
+## Which build should you use?
+
+This book relies on `GRCh38` (`hg38`), which is currently the most widely used human genome reference.
+Nevertheless, the `GRCh37` (`hg19`) remains widely used in clinical applications and still exists in
+many data sets in circulation. `T2T-CHM13` is a superior assembly, but it has not yet been adopted for
+wide use, partially because of analytical inertia but more so owing to a lack of deep annotation
+compared to `GRCh38`. In any case, knowing which reference genome you are working on is far more
+important than which one you choose (see {doc}`One variant, four representations <one-variant>`).
+
 ## 2022: telomere to telomere
 
-The T2T Consortium's CHM13 assembly closed the remaining 8%: **3.055 billion base pairs**, gapless for
-every chromosome except Y, adding nearly 200 Mb of sequence and 1,956 gene predictions, 99 of them
-protein-coding.
+The T2T Consortium released its `T2T-CHM13` assembly in 2022, adding close to 200 Mb of new sequence,
+representing 8% of the human genome {cite}`nurk2022complete`. `T2T-CHM13` was assembled using DNA
+isolated from a hydatidiform mole cell line, which results in a genome that is nearly homozygous and
+thus effectively haploid, and long-read sequencing technology. These technological innovations
+eliminated phasing errors and enabled gapless reconstruction of entire chromosomes, including highly
+repetitive heterochromatic regions.
 
 ```{figure} images/t2t_added_bases.png
 :alt: Bar chart of sequence added by T2T-CHM13 relative to GRCh38, broken down by region type including satellite arrays, segmental duplications and acrocentric short arms.
@@ -135,15 +147,27 @@ protein-coding.
 What T2T added: the regions earlier assemblies could not represent at all.
 ```
 
-What it added was not more of the same. The new sequence is concentrated in centromeric satellite
-arrays, segmental duplications, the short arms of the acrocentric chromosomes, and the ribosomal DNA
-arrays — regions that are repetitive, functionally important, and had been represented in `GRCh38` as
-multi-megabase stretches of `N`. The complete Y chromosome followed in 2023.
+`T2T-CHM13` added 1,956 new genes to the reference genome, including 99 predicted protein-coding
+genes. Nearly all of the new protein-coding genes were paralogs (duplicates) of highly duplicated gene
+families rather than entirely new genes. The vast majority of added sequence was from repetitive
+regions that were previously impossible to sequence and assemble: 76% from centromeric satellites,
+19% from segmental duplications, and 4% from ribosomal DNA (rDNA) arrays on the short arms of
+acrocentric chromosomes.
 
-CHM13 is a hydatidiform mole cell line, which is effectively homozygous — convenient for assembly,
-and a reminder that the easiest genome to assemble is the least representative one.
+Hydatidiform mole cell lines are homozygous for the X chromosome (46,XX), because the 46,YY karyotype
+is not viable. Thus, `T2T-CHM13`, while nearly complete, did not include a Y chromosome sequence. The
+T2T consortium completed a gapless Y chromosome assembly in 2023, yielding a truly complete human
+genome reference sequence for the very first time – `T2T-CHM13v2.0` (`hs1`) {cite}`rhie2023complete`.
 
 ## 2023: the pangenome
+
+Despite all of the aforementioned improvements to the reference genome, it is not possible to capture
+the full extent of global human genetic diversity with a single, linear reference genome. Pangenomes
+are designed to do just that. A pangenome is a collection of reference genome sequences from multiple
+individuals; it contains the core genome shared among individuals as well as accessory genome
+sequences containing population-specific alleles and structural variants. In 2023, the Human
+Pangenome Reference Consortium (HPRC) released 94 haplotype assemblies from 47 ancestrally diverse
+individuals {cite}`liao2023draft`.
 
 ```{figure} images/pangenome_graph.png
 :alt: A pangenome graph in which a shared backbone sequence splits into alternative paths at variable sites and rejoins, with several individuals' haplotypes threading different paths.
@@ -152,15 +176,17 @@ and a reminder that the easiest genome to assemble is the least representative o
 A pangenome represents variation as alternative paths rather than as differences from one sequence.
 ```
 
-The draft human pangenome assembled **94 haplotype assemblies from 47 ancestrally diverse individuals**
-into a graph, where variable regions appear as alternative paths rather than as deviations from a
-single sequence.
+Unlike traditional linear reference genomes represented as a single string of text, the pangenome
+represents global human diversity as a sequence graph. Variants appear as alternative paths in the
+pangenome, rather than differences from a single reference sequence. The pangenome graph structure
+captures sequences that are missing from linear references that only represent one haplotype per
+locus. This improves both read mapping and variant calling by facilitating the mapping of reads that
+would be too different from the reference sequence to map accurately. This is especially relevant for
+reads bearing complex structural variants.
 
-This is the admission that a linear reference was always a compromise. One sequence cannot represent a
-species, and the consequences are measurable: reads carrying alleles absent from the reference map
-poorly or not at all, which biases variant calling against exactly the people least like the reference
-donors. A graph removes that asymmetry in principle. In practice the tooling is young, and almost
-everything in this course still assumes a linear reference.
+The human pangenome and its associated bioinformatics tools are still very much an active area of
+development. As such, most human genome analysis pipelines, including the ones described in this book,
+still rely on linear genome reference sequences (`GRCh38` and `T2T-CHM13`).
 
 ## 2026: a complete diploid benchmark
 
@@ -172,15 +198,6 @@ Every lab in this book scores its output against a truth set of this kind. Witho
 caller produces a list of claims with no way to tell how many are right. This is the external check
 described in {doc}`computing-the-human-genome`, and the reason the course can ask you to measure
 precision and recall rather than simply admire your output.
-
-## Which build should you use?
-
-This book relies on `GRCh38` (`hg38`), which is currently the most widely used human genome reference.
-Nevertheless, `GRCh37` (`hg19`) remains widely used in clinical applications and still exists in many
-data sets in circulation. `T2T-CHM13` is a superior assembly, but it has not yet been adopted for wide
-use, partially because of analytical inertia but more so owing to a lack of deep annotation compared
-to `GRCh38`. In any case, knowing which reference genome you are working on is far more important than
-which one you choose (see {doc}`One variant, four representations <one-variant>`).
 
 ## Self-check
 
