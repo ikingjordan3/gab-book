@@ -81,8 +81,8 @@ carries nitrogenous bases that can assume any order at all.
 
 John von Neumann was a Hungarian American polymath who made seminal contributions in math, physics,
 computer science, and engineering. Von Neumann asked a different question. He wanted to know what a
-machine would need to be able to make a copy of itself. The challenge was a logical one — it
-seemingly required an infinite regress loop. A self-replicating machine must contain a complete
+machine would need in order to make a copy of itself. Answering this question presented a paradox,
+as it seemed to require an infinite regress. A self-replicating machine must contain a complete
 description of itself and that description must also describe the description, without end.
 
 His solution to this paradox was to divide the machine's description into two roles
