@@ -113,7 +113,8 @@ variants, particularly for large deletions and duplications.
 `chromosome : position` — given the reference genome sequence coordinate system, variants can now be
 annotated even more precisely. For example, the reference allele at position 112998590 of chromosome
 10 is C, and the alternate allele is T. This variant can be unambiguously annotated as:
-`10-112998590-C-T` (`GRCh38`), where `GRCh38` refers to the specific reference genome build.
+`10-112998590-C-T` (`GRCh38`), where `GRCh38` refers to the specific reference genome build. The next
+module on {doc}`building the reference <building-the-reference>` goes into detail on different reference genome builds.
 
 ## Refining the reference genome sequence
 
