@@ -37,13 +37,13 @@ closer to a meaningful interpretation of human genetic variation:
 | Annotation | Variant functional consequences | Gene models and variant effect databases |
 | Interpretation | What this means for this person | Allele frequencies, clinical evidence, statistical genetics |
 
-Each step in this process results in a loss of information but a gain in knowledge. 150 GB of
+Each step in this process results in a **loss of information** but a **gain in knowledge**. 150 GB of
 sequence reads does not tell us anything about an individual, whereas 4.5 million variants gets us a
 lot closer to biological insight. Indeed, a single genetic variant with a known clinical consequence can
 be directly actionable. A pathogenic G>T variant at position 682 of the *LDLR* gene coding sequence —
 c.682G>T (p.Glu228Ter) — resulting in a premature stop codon, causes familial hypercholesterolemia
 {cite}`hobbs1992molecular`. This variant not only
-causes disease, but it is actionable. Early, aggressive lipid-lowering therapy can greatly reduce the
+causes disease, but it is **actionable**. Early, aggressive lipid-lowering therapy can greatly reduce the
 risk of disease for variant carriers, and family cascade screening can identify relatives who carry
 the same variant and are thus at high risk of disease.
 
@@ -56,7 +56,7 @@ light of the challenges that they entail and the opportunities that they provide
 ## What makes results reliable
 
 For the results of any genome analysis to be reliable, they must be checked against an external source
-of ground-truth.
+of **ground-truth**.
 
 - Variant calls can be scored against a benchmark genome with known variants
   {cite}`hansen2026complete`.
