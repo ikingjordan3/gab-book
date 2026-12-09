@@ -129,8 +129,8 @@ Lynn Margulis to propose the endosymbiotic theory for the origin of eukaryotes
 For years, biological research was conducted by small research groups working on narrowly defined
 problems. Watson and Crick elucidated the structure of DNA working as a two-person team, albeit with
 a major assist from Franklin, Gosling, and Wilkins; Sanger sequencing was developed by Frederick
-Sanger and a select group of colleagues, and Kary Mullis conceived of PCR working with a small
-oligonucleotide synthesis team. All of that changed with the Human Genome Project, which ushered in
+Sanger and a select group of colleagues {cite}`sanger1977dna`, and Kary Mullis conceived of PCR
+working with a small oligonucleotide synthesis team {cite}`mullis1987specific`. All of that changed with the Human Genome Project, which ushered in
 the age of global research consortia. The Human Genome Project was so ambitious in its scope that it
 required the collaboration of thousands of researchers from around the world. The project
 industrialized data production, which in turn led to an increasing demand for computational
@@ -138,6 +138,21 @@ knowledge and skills needed to analyze the massive data sets that were being pro
 led to the formation of genomic consortia dedicated to the sequencing and analysis of the human
 genome along with the genomes of key model organisms. These genomic consortia have been, and remain,
 a critical part of the biological research ecosystem.
+
+The table below lists the consortia whose work the rest of this book relies on, along with two data
+resources, NCBI and the UCSC Genome Browser, that are not consortia themselves but host and serve
+the data that the consortia produce.
+
+| Consortium or resource | Formed | What it does |
+|---|---|---|
+| National Center for Biotechnology Information (NCBI) | 1988 | US national centre for biomedical data; hosts GenBank, dbSNP and ClinVar, and serves the reference assemblies |
+| International Human Genome Sequencing Consortium (IHGSC) | 1990 | The public Human Genome Project effort; produced the 2001 draft and the 2004 finished euchromatic sequence |
+| UCSC Genome Browser | 2000 | Assembled and released the first public draft; provides the browser and annotation tracks used throughout this book |
+| Encyclopedia of DNA Elements (ENCODE) | 2003 | Catalogues functional elements in the genome, including the regulatory sequence described in this chapter |
+| GENCODE | 2003 | Produces the reference gene annotation for human and mouse; the source of the gene counts in this module |
+| Genome Reference Consortium (GRC) | 2007 | Maintains the human reference assembly, issuing builds and patches |
+| Telomere-to-Telomere (T2T) Consortium | 2019 | Produced `T2T-CHM13`, the first gapless human genome assembly |
+| Human Pangenome Reference Consortium (HPRC) | 2019 | Builds a graph-based pangenome reference from many ancestrally diverse assemblies |
 
 ## Self-check
 
