@@ -123,8 +123,8 @@ to the plus strand.
 
 ## From molecule to file format
 
-Considering all three of these DNA properties together — discrete symbols, exact base pairing, with
-one strand sufficient — genome sequences can be represented as strings from a four-letter alphabet. In
+Considering all three of these DNA properties together — discrete symbols, exact base pairing, and one
+strand sufficient — genome sequences can be represented as strings from a four-letter alphabet. In
 practice, the string alphabet used to represent DNA sequences can be slightly more complicated owing
 to additional letters that represent incompletely specified nucleotide positions: e.g., R for puRine
 (A or G), Y for pYrimidine (C or T), and N for aNY base, among others. Storing DNA sequences as
