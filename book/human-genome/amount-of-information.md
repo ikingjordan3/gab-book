@@ -27,8 +27,8 @@ alternatives.
 
 ## The arithmetic
 
-Since the four bases of DNA are each equally likely a priori, the information contained in a single
-base is a choice among four alternatives:
+Since the four nucleotides of DNA are each equally likely a priori, the information contained in a
+single nucleotide is a choice among four alternatives:
 
 $$
 \log_2 4 = 2 \text{ bits per nucleotide}
@@ -51,20 +51,20 @@ diploid genome. In other words, the complete genetic specification for a human b
 easily on a compact disk, with plenty of room to spare. A standard 128 GB USB flash drive could hold
 the raw diploid genomes of approximately 85 individuals.
 
-## Why 2 bits per base is an upper bound
+## Why 2 bits per nucleotide is an upper bound
 
-The calculation used above assumes that every base is an independent, equally likely choice. In
+The calculation used above assumes that every nucleotide is an independent, equally likely choice. In
 reality, the human genome is far from random:
 
-- The four bases are not equally frequent. Human DNA is about 59% A+T.
-- Bases are not independent of their neighbors. CpG dinucleotides, for instance, are far rarer than
+- The four nucleotides are not equally frequent. Human DNA is about 59% A+T.
+- Nucleotides are not independent of their neighbors. CpG dinucleotides, for instance, are far rarer than
   chance would predict.
 - Roughly half the genome is repetitive, and repeats are inherently compressible: a single repeat can
   be stored and counted.
 
-So the entropy of the genome — Shannon's measure of the uncertainty per base — is actually less than
+So the entropy of the genome — Shannon's measure of the uncertainty per nucleotide — is actually less than
 2 bits per position. This allows for the human genome to be substantially compressed. General-purpose
-compressors realize ~1.9 bits per base for the human genome, and there are more specialized genomic
+compressors realize ~1.9 bits per nucleotide for the human genome, and there are more specialized genomic
 compressors that provide for even greater compression by leveraging repeats and the human genome
 reference sequence.
 
@@ -89,8 +89,8 @@ that evidence is redundant by design.
 
 - **Coverage.** 30× whole-genome sequencing reads every position in the genome about thirty times
   over.
-- **Quality scores.** Each base in a sequence read carries a confidence value, which takes up roughly
-  as much information as the base itself.
+- **Quality scores.** Each nucleotide in a sequence read carries a confidence value, which takes up
+  roughly as much information as the nucleotide itself.
 - **Read names and metadata.** Depending on the file format, there may also be sequence identifiers,
   flags, mapping positions, and alignment strings.
 - **Read errors.** Sequencing noise does not compress, since it is largely random.
