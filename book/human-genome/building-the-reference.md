@@ -147,7 +147,7 @@ the short arms of acrocentric chromosomes.
 Hydatidiform mole cell lines are homozygous for the X chromosome (46,XX), because the 46,YY
 karyotype is not viable. Thus, `T2T-CHM13`, while nearly complete, did not include a Y chromosome
 sequence. The T2T consortium completed a gapless Y chromosome assembly in 2023, yielding a truly
-complete human genome reference sequence with DNA from two donors, for the very first time –
+complete human genome reference sequence, with DNA from two donors, for the very first time –
 `T2T-CHM13v2.0` (`hs1`) {cite}`rhie2023complete`.
 
 ## 2023–2025: the pangenome
