@@ -62,7 +62,7 @@ reality, the human genome is far from random:
 - Roughly half the genome is repetitive, and repeats are inherently compressible: a single repeat can
   be stored and counted.
 
-So the entropy of the genome — Shannon's measure of the uncertainty per nucleotide — is actually less than
+So the **entropy** of the genome — Shannon's measure of the uncertainty per nucleotide — is actually less than
 2 bits per position. This allows for the human genome to be substantially compressed. General-purpose
 compressors realize ~1.9 bits per nucleotide for the human genome, and there are more specialized genomic
 compressors that provide for even greater compression by leveraging repeats and the human genome
@@ -84,7 +84,7 @@ The sequence is small. The evidence for the sequence is not.
 ```
 
 The reason for these size discrepancies is the fact that genome sequencing and analysis do not store
-the actual genome sequence, rather they store the evidence from which the genome can be inferred, and
+the actual genome sequence, rather they store the **evidence** from which the genome can be inferred, and
 that evidence is redundant by design.
 
 - **Coverage.** 30× whole-genome sequencing reads every position in the genome about thirty times
@@ -116,7 +116,7 @@ on a single proband. However, individual VCF files omit an important piece of in
 VCFs only show positions that contain alternate alleles, it is not possible to know if missing
 positions are homozygous reference (i.e., two copies of the reference allele) or if they were not
 assayed. This becomes a problem when genome sequences from multiple individuals are analyzed. This
-is why gVCF files are used for population-scale studies; this format contains genotypes for every
+is why **gVCF** files are used for population-scale studies; this format contains genotypes for every
 position that is assayed, irrespective of whether or not the positions contain an alternate allele.
 The best practice for population-scale studies is to generate per-sample gVCFs and then joint
 genotype them, rather than trying to merge single-sample VCFs.

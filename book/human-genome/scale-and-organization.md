@@ -79,8 +79,8 @@ print(f"an exome experiment therefore reads roughly {coding/1e6:.0f}–{2*coding
 
 ## Transcribed does not mean coding
 
-Genes' core promoter sequences are located immediately upstream of their transcription start sites.
-Enhancers, on the other hand, can be tens or hundreds of kilobases away from the genes that they
+Genes' **core promoter** sequences are located immediately upstream of their transcription start sites.
+**Enhancers**, on the other hand, can be tens or hundreds of kilobases away from the genes that they
 regulate. In addition to being upstream of the genes they regulate, as shown in the figure below,
 enhancers can be found in introns of the genes they regulate or introns of different genes, or on the
 other side of one or more neighboring genes. This is because DNA loops bring enhancers and their
@@ -100,7 +100,7 @@ and concluded that 80% of the genome showed evidence of biochemical activity, co
 functional role for the majority of the human genome {cite}`encode2012integrated`. If this were true,
 it would have been a major paradigm shift. However, this claim led to a major pushback from
 evolutionary biologists
-who emphasized the far smaller portion of the genome (2–15%) that was under purifying selection,
+who emphasized the far smaller portion of the genome (2–15%) that was under **purifying selection**,
 which would be expected for functionally relevant sequences
 {cite}`graur2013immortality,doolittle2013junk`. The 80% figure is best considered as a measure of
 activity, much of which may be spurious, rather than biological function *per se*.

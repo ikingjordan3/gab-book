@@ -27,7 +27,7 @@ reported in 1953 satisfied all three of these predictions at once.
 
 James Watson and Francis Crick's seminal *Nature* paper reporting the structure of DNA
 (deoxyribonucleic acid) runs
-a single page {cite}`watson1953structure`. The structure that they proposed is a double helix made up of two sugar-phosphate
+a single page {cite}`watson1953structure`. The structure that they proposed is a **double helix** made up of two sugar-phosphate
 backbones running in opposite directions, with pairs of hydrogen-bonded nitrogenous bases on the
 inside {cite}`wilkins1953molecular,franklin1953configuration`. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
 and 3′ ("three prime") describe the two ends of each single DNA strand, corresponding to which carbon
@@ -81,10 +81,10 @@ strand, oriented in the 5′ to 3′ direction by convention, you know the seque
 reason, you can store a single DNA strand as text, thereby reducing the amount of data needed by half,
 without any loss of information.
 
-The FASTA format is the simplest and most widely used plain-text file format used to store nucleotide
+The **FASTA** format is the simplest and most widely used plain-text file format used to store nucleotide
 (DNA or RNA) and amino acid (protein) sequences using single letter codes {cite}`pearson1988improved`. The redundancy of DNA
 sequence means that FASTA records only contain the sequence of a single strand in 5′ to 3′
-orientation. The choice of which strand is stored in any FASTA record, referred to as the plus strand,
+orientation. The choice of which strand is stored in any FASTA record, referred to as the **plus strand**,
 is an arbitrary one typically based on the orientation of the larger sequence assembly or chromosome
 in which its sub-sequence is located. Thus, for any given chromosome, approximately half of all genes
 are transcribed from one (plus) strand and half from the other (minus) strand. Practically, this means
@@ -129,7 +129,7 @@ strand sufficient — genome sequences can be represented as strings from a four
 practice, the string alphabet used to represent DNA sequences is actually more complicated owing
 to additional letters that represent incompletely specified nucleotide positions: e.g., R for puRine
 (A or G), Y for pYrimidine (C or T), and N for aNy base, among others. Storing DNA sequences as
-strings in this way entails no loss of information; in computer science parlance, it is 'lossless'.
+strings in this way entails no loss of information; in computer science parlance, it is **lossless**.
 This basic fact facilitates all of the bioinformatics analyses that follow in this book: sequence
 alignment, variant calling, and the myriad variant interpretation tools that we will deploy all rely
 on string operations.
