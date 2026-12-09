@@ -152,8 +152,8 @@ Fortunately, there is a simple set of steps that can eliminate this far too comm
 
 The rsIDs used by dbSNP, and commonly reported in the scientific literature, have advantages and
 disadvantages when it comes to changes in genomic coordinates between builds. On the one hand,
-`rs7903146` identifies the variant itself rather than its genomic position, so it points to the same
-information across builds. For this reason, rsIDs are useful when reporting variants in scientific
+`rs7903146` identifies the variant itself rather than its genomic position in a given build, so it
+points to the same information across builds. For this reason, rsIDs are useful when reporting variants in scientific
 publications. On the other hand, rsIDs do not work well for computation for several reasons:
 
 - **Instability.** The information contained in rsIDs can change as reference assemblies and variant
