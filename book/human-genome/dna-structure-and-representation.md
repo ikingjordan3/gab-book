@@ -141,8 +141,8 @@ synthesized DNA and read them back out {cite}`goldman2013towards`. The tape of l
 :class: warning
 It is important to recall that DNA does not cover the whole of heredity. Epigenetic changes like
 methylation and chromatin modifications, along with the three-dimensional organization of the genome
-within the nucleus, all affect how genetic information is read and executed. While the genome is
-indeed digital, the nucleus and cell are far more.
+within the nucleus, all affect how genetic information is read and executed. While the genome
+sequence is indeed digital, the nucleus and genome structure are far more complex.
 ```
 
 ## Self-check
