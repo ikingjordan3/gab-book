@@ -141,8 +141,10 @@ architecture, upper limb and fine motor anatomy, life history and physiology, an
 machinery, just to name a few. It cannot be overstated how crucial DNA is for specifying who and
 what we are.
 
-Nonetheless, this book is focused primarily on that small fraction of DNA that varies among
-individuals along with the phenotypic implications of those genetic variants.
+Nonetheless, this book is focused not on how DNA specifies a human, but rather on how DNA influences
+what makes one person different from another. Accordingly, the focus is placed primarily on that
+small fraction of DNA that varies among individuals along with the outsized phenotypic implications
+of those genetic variants.
 
 ## Self-check
 
