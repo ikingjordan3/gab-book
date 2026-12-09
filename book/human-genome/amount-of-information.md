@@ -34,7 +34,9 @@ $$
 \log_2 4 = 2 \text{ bits per base}
 $$
 
-The haploid human genome sequence contains about 3.1 billion bases. So:
+The haploid human genome sequence contains about 3.1 billion nucleotides. This python code
+calculates the amount of information (in bits) represented in a haploid genome sequence and the
+amount of storage needed to accommodate it:
 
 ```{code-cell} ipython3
 bases_haploid = 3.1e9
