@@ -143,16 +143,16 @@ The table below lists the consortia whose work the rest of this book relies on, 
 resources, NCBI and the UCSC Genome Browser, that are not consortia themselves but host and serve
 the data that the consortia produce.
 
-| Consortium or resource | Formed | What it does |
+| Consortium or resource | Formed | Role in the material covered in this chapter |
 |---|---|---|
-| National Center for Biotechnology Information (NCBI) | 1988 | US national centre for biomedical data; hosts GenBank, dbSNP and ClinVar, and serves the reference assemblies |
-| International Human Genome Sequencing Consortium (IHGSC) | 1990 | The public Human Genome Project effort; produced the 2001 draft and the 2004 finished euchromatic sequence |
-| UCSC Genome Browser | 2000 | Assembled and released the first public draft; provides the browser and annotation tracks used throughout this book |
-| Encyclopedia of DNA Elements (ENCODE) | 2003 | Catalogues functional elements in the genome, including the regulatory sequence described in this chapter |
-| GENCODE | 2003 | Produces the reference gene annotation for human and mouse; the source of the gene counts in this module |
-| Genome Reference Consortium (GRC) | 2007 | Maintains the human reference assembly, issuing builds and patches |
-| Telomere-to-Telomere (T2T) Consortium | 2019 | Produced `T2T-CHM13`, the first gapless human genome assembly |
-| Human Pangenome Reference Consortium (HPRC) | 2019 | Builds a graph-based pangenome reference from many ancestrally diverse assemblies |
+| National Center for Biotechnology Information (NCBI) | 1988 | Hosts and distributes the reference assembly, and issues the `GRCh` build names and the dbSNP identifiers used to report variants |
+| International Human Genome Sequencing Consortium (IHGSC) | 1990 | The public Human Genome Project effort; produced the 2001 draft assembly and the 2004 finished euchromatic sequence |
+| UCSC Genome Browser | 2000 | Assembled the IHGSC data into the first public draft, and issues the `hg` build names; its browser displays the gene models and annotation tracks described here |
+| Encyclopedia of DNA Elements (ENCODE) | 2003 | Catalogues functional elements, including the promoters, enhancers and pervasive transcription that make transcribed sequence far exceed coding sequence |
+| GENCODE | 2003 | Produces the reference gene annotation; the source of the protein-coding and non-coding gene counts in this module |
+| Genome Reference Consortium (GRC) | 2007 | Maintains the human reference assembly, issuing the builds and patches that define genome coordinates |
+| Telomere-to-Telomere (T2T) Consortium | 2019 | Produced `T2T-CHM13`, the first gapless assembly, adding the centromeric and repetitive sequence missing from earlier builds |
+| Human Pangenome Reference Consortium (HPRC) | 2019 | Builds a graph-based pangenome reference from many ancestrally diverse assemblies, in place of a single linear reference |
 
 ## Self-check
 
