@@ -18,13 +18,13 @@ kernelspec:
 and mitochondrial genomes, and (2) understand how and why this information has changed over time.
 ```
 
-The first draft of the human genome was published in 2001, with numerous refinements to the sequence
-over the last 25 years. While the assertions about the size and organization of the human genome
+The first draft of the human genome was announced in 2000, and published in 2001, with numerous
+refinements to the sequence over the last 25 years. While the assertions about the size and organization of the human genome
 sequence made here are largely accurate, they should still be considered as approximate and subject
 to change. In support of this idea, we point to specific sources for the numbers and percentages
 cited here, indicating how they may have changed over time and could change again in the future.
 
-## The karyotype
+## The human karyotype
 
 ```{figure} images/karyotype.png
 :alt: Human karyotype: 22 numbered pairs of autosomes arranged in rows, with the sex chromosomes shown as X and Y or as X and X.
@@ -67,7 +67,8 @@ this course actually samples.
 | Protein-coding genes | ~19,500 | GENCODE 50 |
 | Repetitive sequence | ≥50% | A lower bound estimate (see below) |
 
-The number of protein-coding genes is the estimate that has changed the most over time. Estimates of
+The number of protein-coding genes is the estimate that changed the most with the sequencing of
+the human genome. Estimates of
 the human gene number before the genome was sequenced were as high as 100,000. The 2001 draft
 sequence cut that number by more than half to an estimated 30,000–40,000 genes
 {cite}`ihgsc2001initial`, and the current best
