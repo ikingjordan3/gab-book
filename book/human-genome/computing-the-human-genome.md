@@ -37,15 +37,15 @@ closer to a meaningful interpretation of human genetic variation:
 | Annotation | Variant functional consequences | Gene models and variant effect databases |
 | Interpretation | What this means for this person | Allele frequencies, clinical evidence, statistical genetics |
 
-Each step in this process results in a loss of information but a gain in knowledge. 100 GB of
-sequence reads does not tell us anything about an individual, whereas 4 million variants gets us a lot
-closer to biological insight. Indeed, a single genetic variant with a known clinical consequence can
+Each step in this process results in a loss of information but a gain in knowledge. 150 GB of
+sequence reads does not tell us anything about an individual, whereas 4.5 million variants gets us a
+lot closer to biological insight. Indeed, a single genetic variant with a known clinical consequence can
 be directly actionable. A pathogenic G>T variant at position 682 of the *LDLR* gene coding sequence —
 c.682G>T (p.Glu228Ter) — resulting in a premature stop codon, causes familial hypercholesterolemia
 {cite}`hobbs1992molecular`. This variant not only
 causes disease, but it is actionable. Early, aggressive lipid-lowering therapy can greatly reduce the
-risk of disease for variant carriers, and family cascade screening can identify affected relatives at
-high risk of disease.
+risk of disease for variant carriers, and family cascade screening can identify relatives who carry
+the same variant and are thus at high risk of disease.
 
 The first three lines in the table represent analysis steps that are mechanical and for the most part
 solved. There are widely used, best practice tools that can execute each of these steps, yielding
