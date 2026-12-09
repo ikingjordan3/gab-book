@@ -126,9 +126,9 @@ grch37, grch38 = 114_758_349, 112_998_590
 print(f"difference between builds: {grch37 - grch38:,} bp")
 ```
 
-The coordinates differ by 1.76 Mb. The same variant in the same gene has two very different
-coordinates for the two reference genome builds. This example underscores the importance of knowing
-which genome build you are working with – a coordinate without a build is meaningless.
+The coordinates differ by 1.76 Mb between builds. The same variant in the same gene has two very
+different coordinates for the two reference genome builds. This example underscores the importance
+of knowing which genome build you are working with – a coordinate without a build is meaningless.
 
 ## How this causes problems
 
