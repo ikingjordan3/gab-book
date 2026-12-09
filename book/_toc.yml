@@ -20,12 +20,16 @@ parts:
           - file: human-genome/building-the-reference
           - file: human-genome/one-variant
           - file: human-genome/references
+      - file: genomic-data-qc/index
+        sections:
+          - file: genomic-data-qc/sequencing-technologies
+          - file: genomic-data-qc/sequencing-chemistry
+          - file: genomic-data-qc/references
 
 # Beta release. Only chapters that have been reviewed appear on the published site; the rest are
 # drafts in this repository and are not built (only_build_toc_files is true in _config.yml).
 # To release a chapter, move its entry back above this comment and restore any {doc} links to it.
 #
-#      - file: genomic-data-qc/index
 #      - file: read-genome-mapping/index
 #      - file: variant-calling/index
 #      - file: genetic-variation-popgen/index

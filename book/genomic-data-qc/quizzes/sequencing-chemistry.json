@@ -1,0 +1,58 @@
+[
+  {
+    "question": "In Sanger sequencing, why does each copied fragment stop at a different length?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "A dideoxynucleotide, which lacks the 3′ hydroxyl needed to extend, is incorporated at a random position", "correct": true,
+       "feedback": "Right. Each copy stops wherever a terminator happens to be added, so the reaction contains fragments of every length, each ending in a known, dye-labeled nucleotide."},
+      {"answer": "The polymerase falls off after a fixed number of nucleotides", "correct": false,
+       "feedback": "Polymerase processivity is not what produces the ladder. The terminators stop extension at random positions."},
+      {"answer": "The template is cut at random before copying", "correct": false,
+       "feedback": "The template stays intact. The copies are what stop at different lengths."},
+      {"answer": "Each fragment is copied from a different template molecule of a different length", "correct": false,
+       "feedback": "All copies start from the same primer on templates of the same sequence. Termination makes the lengths differ."}
+    ]
+  },
+  {
+    "question": "Why does Illumina quality fall along the read?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Copies in a cluster gradually fall out of step, so the signal from each cycle blurs", "correct": true,
+       "feedback": "Right. A few copies fail to extend, or extend twice, in each cycle. After 100–300 cycles the cluster no longer gives one clean color."},
+      {"answer": "The DNA template wears out after many cycles", "correct": false,
+       "feedback": "The template is not consumed. The problem is synchrony among the thousand copies in a cluster."},
+      {"answer": "Later nucleotides are harder to tell apart by color", "correct": false,
+       "feedback": "The dyes are the same in every cycle. What changes is how many copies in the cluster are at the same position."},
+      {"answer": "The camera loses focus during a run", "correct": false,
+       "feedback": "Imaging is refocused every cycle. The decline comes from the chemistry, not the optics."}
+    ]
+  },
+  {
+    "question": "A single pass of a PacBio polymerase is error-prone, yet HiFi reads are more than 99% accurate. Why?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "The looped template is read many times, and random errors fall in different places on each pass", "correct": true,
+       "feedback": "Right. Taking the consensus of many passes removes errors that are random, which is why HiFi errors average out."},
+      {"answer": "A more accurate polymerase is used for HiFi", "correct": false,
+       "feedback": "The gain comes from reading the same molecule repeatedly, not from a different enzyme."},
+      {"answer": "The reads are corrected against the reference genome", "correct": false,
+       "feedback": "HiFi consensus uses only the passes over the same molecule. Correcting against the reference would hide real variants."},
+      {"answer": "Errors are trimmed from the ends of each pass", "correct": false,
+       "feedback": "Single-pass errors are spread along the whole read. Trimming the ends would not remove them."}
+    ]
+  },
+  {
+    "question": "Which method reads the original DNA molecule without copying it?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Oxford Nanopore", "correct": true,
+       "feedback": "Right. The native strand itself passes through the pore, which is why nanopore reads can be very long and can carry chemical modifications such as methylation."},
+      {"answer": "PacBio HiFi", "correct": false,
+       "feedback": "HiFi reads a single molecule, but the polymerase copies it to produce the signal. Nanopore reads the strand directly."},
+      {"answer": "Illumina", "correct": false,
+       "feedback": "Illumina amplifies each fragment into a cluster of about a thousand copies before reading."},
+      {"answer": "Sanger", "correct": false,
+       "feedback": "Sanger sequencing reads the copies made by a polymerase, sorted by length."}
+    ]
+  }
+]
