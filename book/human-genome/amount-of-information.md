@@ -119,9 +119,10 @@ assayed. This becomes a problem when genome sequences from multiple individuals 
 is why gVCF files are used for population-scale studies; this format contains genotypes for every
 position that is assayed, irrespective of whether or not the positions contain an alternate allele.
 The best practice for population-scale studies is to generate per-sample gVCFs and then joint
-genotype them, rather than trying to merge single-sample VCFs. The python code below yields the
-typical number of variants in a human genome sequence along with the percent of the genome this
-figure represents.
+genotype them, rather than trying to merge single-sample VCFs.
+
+The python code below yields the typical number of variants in a human genome sequence along with
+the percent of the genome this figure represents.
 
 ```{code-cell} ipython3
 variants = 4.5e6          # typical number of variants per human genome vs the reference
@@ -137,7 +138,7 @@ means to be human, rather than encoding differences between individuals {cite}`c
 that any two individual humans are so similar at the DNA level. That conserved genetic program is
 essential; it specifies a wide variety of universal human traits: neurological and cognitive
 architecture, upper limb and fine motor anatomy, life history and physiology, and deep cellular
-machinery. Nevertheless, this book is focused primarily on that small fraction of genetic variation,
+machinery, just to name a few. Nevertheless, this book is focused primarily on that small fraction of genetic variation,
 differences between individuals and their outsized phenotypic implications.
 
 ## Self-check
