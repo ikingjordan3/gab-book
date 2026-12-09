@@ -121,7 +121,7 @@ Lander & Schork, 1994):
    East Asian ancestry, who also use chopsticks more, for cultural reasons.
 
 ```{figure} images/confounding_diagram.png
-:alt: Diagram. Ancestry points to both HLA allele frequency and chopstick use; a dashed line between HLA allele frequency and chopstick use is labelled spurious association.
+:alt: Diagram. Ancestry points to both HLA allele frequency and chopstick use; a dashed line between HLA allele frequency and chopstick use is labeled spurious association.
 :width: 560px
 
 Ancestry affects both the HLA allele frequency and chopstick use, creating a spurious association between them.

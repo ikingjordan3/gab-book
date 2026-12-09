@@ -63,7 +63,7 @@ change a prescription?"
 :class: note
 Antioquia and Chocó are adjacent departments in north-west Colombia with sharply different colonial
 histories, and — as {doc}`ancestry-antioquia-choco` shows — sharply different genomes. If pharmacogenomic
-allele frequencies differ even between neighbouring departments of one country, then a single national
+allele frequencies differ even between neighboring departments of one country, then a single national
 prescribing guideline cannot be right for both.
 ```
 

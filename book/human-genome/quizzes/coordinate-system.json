@@ -24,7 +24,7 @@
       {"answer": "The reference build must be wrong and needs patching", "correct": false,
        "feedback": "Carrying a minor allele is not an assembly error — the reference is a consensus of particular donors, not of the population."},
       {"answer": "The position should be excluded from analysis", "correct": false,
-       "feedback": "Such positions are analysed like any other. You may want to recode alleles relative to the population, but the site is perfectly valid."}
+       "feedback": "Such positions are analyzed like any other. You may want to recode alleles relative to the population, but the site is perfectly valid."}
     ]
   },
   {

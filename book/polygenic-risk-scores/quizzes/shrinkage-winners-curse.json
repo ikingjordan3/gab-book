@@ -4,7 +4,7 @@
     "type": "multiple_choice",
     "answers": [
       {"answer": "SNPs selected because they are significant tend to have over-estimated effect sizes", "correct": true,
-       "feedback": "Right. Selection favours estimates that sampling noise pushed upward, so the reported effects of top hits are too large."},
+       "feedback": "Right. Selection favors estimates that sampling noise pushed upward, so the reported effects of top hits are too large."},
       {"answer": "The most significant SNP is always a false positive", "correct": false,
        "feedback": "Top hits are usually real associations; it is their effect sizes that are inflated."},
       {"answer": "Large GWAS find fewer significant SNPs than small ones", "correct": false,

@@ -44,7 +44,7 @@
       {"answer": "It is shrunk to zero", "correct": false,
        "feedback": "Large, well-supported estimates are the ones the method keeps."},
       {"answer": "It is shrunk by the same proportion as every other estimate", "correct": false,
-       "feedback": "That is the behaviour with p = 1, the infinitesimal model."}
+       "feedback": "That is the behavior with p = 1, the infinitesimal model."}
     ]
   }
 ]

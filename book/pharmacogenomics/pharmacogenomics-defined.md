@@ -27,7 +27,7 @@ top-right corner — common **and** high-effect — was nearly empty.
 Pharmacogenomic variants sit in that corner.
 
 ```{figure} images/spectrum_pgx.png
-:alt: Allele frequency against effect size. The common, high-effect class, labelled "response to drugs (medication)", is highlighted; the rare Mendelian, low-frequency intermediate, common GWAS and rare small-effect classes are shown in grey.
+:alt: Allele frequency against effect size. The common, high-effect class, labeled "response to drugs (medication)", is highlighted; the rare Mendelian, low-frequency intermediate, common GWAS and rare small-effect classes are shown in gray.
 :width: 680px
 
 Drug response on the frequency × effect-size spectrum. Conceptual; redrawn after Manolio et al. (2009).
@@ -36,7 +36,7 @@ Drug response on the frequency × effect-size spectrum. Conceptual; redrawn afte
 No-function alleles of *CYP2D6*, *CYP2C19* and *SLCO1B1* reach frequencies of a few percent to twenty
 percent in many populations, and they still change drug exposure several-fold. High frequency *and* high
 penetrance is unusual for disease risk; for drug response it is the norm. Two consequences follow, and
-they organise the rest of this chapter:
+they organize the rest of this chapter:
 
 1. Because the effects are large, a genotype can change a prescribing decision for an individual patient.
 2. Because the variants are common, their frequencies differ among populations — the subject of the
@@ -59,7 +59,7 @@ A clinical population that looks homogeneous — one diagnosis, one prescription
 response groups.
 
 ```{figure} images/pgx_paradigm.png
-:alt: A group of patients with the same condition, each drawn in the colour of the response they will have. DNA profiling sorts them into three groups of unequal size: a large good-response group, a small no-response group and a small adverse-reaction group.
+:alt: A group of patients with the same condition, each drawn in the color of the response they will have. DNA profiling sorts them into three groups of unequal size: a large good-response group, a small no-response group and a small adverse-reaction group.
 :width: 100%
 
 The pharmacogenomics paradigm. The response groups exist before anyone is treated; genotyping says which

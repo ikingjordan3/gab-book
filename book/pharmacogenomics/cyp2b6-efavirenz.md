@@ -66,7 +66,7 @@ shape of a pharmacokinetic recommendation — the genotype moves the dose.
 ## Why the allele frequency matters
 
 The *CYP2B6\*6* allele, which carries no function, is common in African populations. In 2015 Zimbabwe
-switched its national HIV programme from a three-drug cocktail to a cheaper, once-daily single-pill
+switched its national HIV program from a three-drug cocktail to a cheaper, once-daily single-pill
 regimen containing efavirenz. The pharmacokinetics had been published years before: a large fraction of
 the population metabolizes efavirenz slowly, and those patients were over-exposed at the standard dose.
 Many experienced CNS adverse effects, and stopped taking the drug.

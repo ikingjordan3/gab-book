@@ -64,7 +64,7 @@ the human genome reference sequence can be written and stored as a single DNA st
 5′ to 3′ direction, with one allele per position.
 
 ```{figure} images/one_strand.png
-:alt: A short double-stranded sequence with the plus strand coloured and labelled as stored, and the minus strand greyed out and labelled as implied and never written down.
+:alt: A short double-stranded sequence with the plus strand colored and labeled as stored, and the minus strand grayed out and labeled as implied and never written down.
 :width: 660px
 
 The plus strand is stored, written 5′ → 3′. The minus strand is implied by it.
@@ -94,7 +94,7 @@ positions. Accordingly, any given genetic variant has: (1) a **position** in the
 ## The genome is a coordinate system
 
 ```{figure} images/address_zoom.png
-:alt: Three linked panels: a chromosome 10 ideogram with band q25.2 marked, a two-megabase window along the chromosome, and a short stretch of sequence with one base highlighted, labelled chr10:112,998,590.
+:alt: Three linked panels: a chromosome 10 ideogram with band q25.2 marked, a two-megabase window along the chromosome, and a short stretch of sequence with one base highlighted, labeled chr10:112,998,590.
 :width: 820px
 
 Every base has an address: a chromosome and a position along it.

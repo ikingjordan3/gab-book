@@ -38,7 +38,7 @@ the null hypothesis of no association (x-axis), both on a −log₁₀ scale. If
 would follow the diagonal.
 
 ```{figure} images/qq_single.png
-:alt: Simulated Q-Q plot. Points follow the diagonal within a grey 95% band, then a tail of points rises above the diagonal and past the genome-wide significance line. Lambda equals 1.00.
+:alt: Simulated Q-Q plot. Points follow the diagonal within a gray 95% band, then a tail of points rises above the diagonal and past the genome-wide significance line. Lambda equals 1.00.
 :width: 460px
 
 Q-Q plot of a simulated, well-controlled GWAS with true associations (λ = 1.00).
@@ -147,7 +147,7 @@ A **Manhattan plot** shows the −log₁₀-transformed P-values for each SNP–
 values are more significant.
 
 ```{figure} images/manhattan.png
-:alt: Simulated type 2 diabetes Manhattan plot. Points for each SNP across chromosomes 1 to 22, coloured alternately by chromosome. Peaks rise above the dashed genome-wide significance line at TCF7L2 (the tallest, on chromosome 10), CDKAL1, FTO, IGF2BP2, SLC30A8, PPARG and JAZF1.
+:alt: Simulated type 2 diabetes Manhattan plot. Points for each SNP across chromosomes 1 to 22, colored alternately by chromosome. Peaks rise above the dashed genome-wide significance line at TCF7L2 (the tallest, on chromosome 10), CDKAL1, FTO, IGF2BP2, SLC30A8, PPARG and JAZF1.
 :width: 100%
 
 Simulated T2D GWAS with peaks placed at well-known T2D loci (approximate GRCh38 positions). The dashed line is
@@ -155,7 +155,7 @@ the genome-wide significance threshold, 5 × 10⁻⁸.
 ```
 
 Each point is one SNP, plotted by genomic position (x) and −log₁₀ P (y). Each "tower" is a **locus**: many
-correlated SNPs in LD with a causal variant rise together, which is what gives the plot its skyline. The labelled
+correlated SNPs in LD with a causal variant rise together, which is what gives the plot its skyline. The labeled
 peaks are real, well-replicated T2D loci, including *TCF7L2*, the strongest common-variant T2D signal. Real T2D
 GWAS such as the multi-ancestry meta-analysis of 2.5 million people find more than 600 loci (Suzuki et al.,
 [2024](https://doi.org/10.1038/s41586-024-07019-6)).
@@ -166,13 +166,13 @@ A **LocusZoom plot** is a local Manhattan plot. It shows the **lead SNP** at a g
 *TCF7L2*, and the other SNPs in linkage disequilibrium with it.
 
 ```{figure} images/locuszoom.png
-:alt: Simulated LocusZoom plot of the TCF7L2 region on chromosome 10. The lead SNP rs7903146 is a purple diamond at the top. Nearby SNPs are coloured by r squared with the lead SNP, red for high LD through dark blue for low LD, and their significance falls off with distance. A blue line shows recombination rate, with peaks at the edges of the associated region. Gene tracks for VTI1A and TCF7L2 are shown below.
+:alt: Simulated LocusZoom plot of the TCF7L2 region on chromosome 10. The lead SNP rs7903146 is a purple diamond at the top. Nearby SNPs are colored by r squared with the lead SNP, red for high LD through dark blue for low LD, and their significance falls off with distance. A blue line shows recombination rate, with peaks at the edges of the associated region. Gene tracks for VTI1A and TCF7L2 are shown below.
 :width: 620px
 
 Simulated LocusZoom plot at *TCF7L2*. Gene positions are approximate (GRCh38).
 ```
 
-- **Colour** is the r² of each SNP with the lead SNP. Highly correlated SNPs (red and orange) carry almost the
+- **Color** is the r² of each SNP with the lead SNP. Highly correlated SNPs (red and orange) carry almost the
   same signal as the lead SNP, which is why GWAS identify **loci** rather than single causal variants.
 - The **blue line** is the recombination rate. Recombination hotspots mark the edges of the LD block, beyond
   which the association drops off.

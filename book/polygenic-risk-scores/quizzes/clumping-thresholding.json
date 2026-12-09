@@ -17,7 +17,7 @@
     "answers": [
       {"answer": "The most significant SNP (largest −log₁₀ P) that passes the threshold", "correct": true,
        "feedback": "Right. Clumping works down the ranked list, starting with the strongest signal."},
-      {"answer": "The SNP with the largest r² to its neighbours", "correct": false,
+      {"answer": "The SNP with the largest r² to its neighbors", "correct": false,
        "feedback": "r² decides which SNPs join a clump; the index SNP is chosen by its P-value."},
       {"answer": "The SNP at the start of the chromosome", "correct": false,
        "feedback": "Position does not decide; significance does."}

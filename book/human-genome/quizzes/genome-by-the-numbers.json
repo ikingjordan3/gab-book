@@ -1,17 +1,17 @@
 [
   {
-    "question": "Roughly how many metres of DNA are in one nucleated human cell? (One decimal place, then press Enter.)",
+    "question": "Roughly how many meters of DNA are in one nucleated human cell? (One decimal place, then press Enter.)",
     "type": "numeric",
     "precision": 2,
     "answers": [
       {"type": "value", "value": 2.0, "correct": true,
-       "feedback": "Right. 6.4 billion bp in a diploid cell at 0.34 nm per bp gives 2.2 m. The figure you often see quoted as 'about 2 metres' is the diploid one."},
+       "feedback": "Right. 6.4 billion bp in a diploid cell at 0.34 nm per bp gives 2.2 m. The figure you often see quoted as 'about 2 meters' is the diploid one."},
       {"type": "value", "value": 1.1, "correct": false,
        "feedback": "That is one copy of the genome. A nucleated cell carries two, so double it."},
       {"type": "value", "value": 0.3, "correct": false,
        "feedback": "Check your powers of ten: 0.34 nm is 0.34 x 10^-9 m, and there are 6.4 x 10^9 base pairs."},
       {"type": "default",
-       "feedback": "Multiply the number of base pairs in a diploid cell by 0.34 nm, and convert to metres."}
+       "feedback": "Multiply the number of base pairs in a diploid cell by 0.34 nm, and convert to meters."}
     ]
   },
   {

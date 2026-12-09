@@ -106,7 +106,7 @@ The clinical path for rare, monogenic disease is well established (see {doc}`../
 
 1. **Discovery.** Linkage studies in families, and later sequencing designs such as exome sequencing of
    an affected child and both parents (trios), identify genes and variants that cause disease.
-2. **Databases.** Those findings are compiled in public resources. **OMIM** catalogues human genes and
+2. **Databases.** Those findings are compiled in public resources. **OMIM** catalogs human genes and
    genetic disorders, **ClinVar** archives the classifications that laboratories submit for individual
    variants, and **ClinGen** curates which genes cause which diseases and how strong the evidence is.
 3. **Interpretation.** The American College of Medical Genetics and Genomics (**ACMG**) sets standards of

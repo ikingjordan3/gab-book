@@ -183,7 +183,7 @@
    {
     "answer": "It makes the covariates unnecessary",
     "correct": false,
-    "feedback": "Covariates are still included; the log-odds scale is about how the outcome is modelled."
+    "feedback": "Covariates are still included; the log-odds scale is about how the outcome is modeled."
    }
   ]
  },

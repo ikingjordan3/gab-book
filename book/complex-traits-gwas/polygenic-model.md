@@ -29,7 +29,7 @@ After Mendel's work was rediscovered in 1900, two camps disagreed about heredity
 | | Mendelians | Biometricians |
 |---|---|---|
 | **Leading figures** | William Bateson, Hugo de Vries, Reginald Punnett | Francis Galton, Karl Pearson, W.F.R. Weldon |
-| **Traits studied** | Discrete (e.g., pea colour, seed shape) | Continuous (e.g., height), normally distributed |
+| **Traits studied** | Discrete (e.g., pea color, seed shape) | Continuous (e.g., height), normally distributed |
 | **Key evidence** | Particulate inheritance; segregation ratios (3:1) | Correlation and regression between relatives |
 | **View of evolution** | Discontinuous jumps (mutation) | Gradual, continuous change (Darwin) |
 

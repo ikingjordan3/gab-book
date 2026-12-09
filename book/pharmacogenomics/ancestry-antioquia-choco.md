@@ -14,7 +14,7 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Pharmacogenomic diversity &nbsp;·&nbsp; **Prerequisite:** {doc}`colombia`
 
-**After this module you should be able to:** characterise two admixed Colombian populations by genetic ancestry, and explain why admixture makes them informative for pharmacogenomics.
+**After this module you should be able to:** characterize two admixed Colombian populations by genetic ancestry, and explain why admixture makes them informative for pharmacogenomics.
 ```
 
 Colombian populations are **admixed**: three-way mixtures of African, European and Native American
@@ -33,7 +33,7 @@ individual. Reproduced from [Nagar et al. (2019)](https://doi.org/10.3389/fgene.
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 ```
 
-Each vertical bar is one individual, and its colours are that person's estimated ancestry fractions. The
+Each vertical bar is one individual, and its colors are that person's estimated ancestry fractions. The
 reference populations at the left and middle are close to unmixed. The two Colombian cohorts are not:
 they sit between the references, and they sit in different places.
 

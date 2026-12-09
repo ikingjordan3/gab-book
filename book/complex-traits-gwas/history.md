@@ -57,7 +57,7 @@ following variants through families, compare variant frequencies between unrelat
 the disease (cases and controls; see {doc}`case-control-design`).
 
 The first association studies were **hypothesis-driven**. Researchers chose a handful of **candidate genes**
-that seemed biologically plausible (for example, an insulin-signalling gene for diabetes) and tested
+that seemed biologically plausible (for example, an insulin-signaling gene for diabetes) and tested
 variants in them with simple statistical methods. A typical study looked like this:
 
 | Genes tested | Variants tested | Individuals per cohort |
@@ -81,7 +81,7 @@ now well understood:
 Disillusionment with candidate gene studies, together with advances in genome technology, led to the
 **GWAS era**. Three advances made it possible:
 
-- **The Human Genome Project** (draft 2001, completed 2003) provided the genomic landscape and a catalogue of
+- **The Human Genome Project** (draft 2001, completed 2003) provided the genomic landscape and a catalog of
   genes, the reference against which all variants are described.
 - **The International HapMap Project** (2005) mapped common variants and characterized **linkage
   disequilibrium (LD) blocks**, showing that a few hundred thousand well-chosen SNPs could "tag" most common
