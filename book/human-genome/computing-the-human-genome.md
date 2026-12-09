@@ -49,8 +49,8 @@ the same variant and are thus at high risk of disease.
 
 The first three lines in the table represent analysis steps that are mechanical and for the most part
 solved. There are widely used, best practice tools that can execute each of these steps, yielding
-reliable results. The last two steps, focused on what genetic variants mean for human difference,
-are where the open problems remain. Most of the book is squarely focused on these last two areas in
+reliable results. The last two steps, focused on these genetic variants – what genetic variation
+means for how we differ – are where the open problems remain. Most of the book is squarely focused on these last two areas in
 light of the challenges that they entail and the opportunities that they provide.
 
 ## What makes results reliable
