@@ -14,8 +14,8 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Human reference genome &nbsp;·&nbsp; **Prerequisite:** {doc}`coordinate-system`
 
-**After this module you should be able to:** (1) trace changes in the human genome reference from 2001
-to the pangenome, and (2) understand how and why to navigate between different builds.
+**After this module you should be able to:** (1) trace changes in the human genome reference from 2000
+to the pangenome, and (2) understand why and how to navigate between different builds.
 ```
 
 The human genome reference sequence is an ongoing work in progress. The reference has been

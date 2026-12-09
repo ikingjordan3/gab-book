@@ -21,7 +21,7 @@ short self-check quiz.
 | Human reference genome | {doc}`Human genome by the numbers <genome-by-the-numbers>` | Describe the size and organization of the nuclear and mitochondrial genomes, and understand how and why this information has changed over time.|
 | Human reference genome | {doc}`Scale and organization <scale-and-organization>` | Relate gene structure and regulatory elements to the size of the genome, and explain why most functional sequence is non-coding.|
 | Human reference genome | {doc}`The reference as a coordinate system <coordinate-system>` | Define the reference genome and how it is used for variant calling, and describe the reference genome coordinate system.|
-| Human reference genome | {doc}`Building the reference <building-the-reference>` | Trace changes in the human genome reference from 2001 to the pangenome, and understand how and why to navigate between different builds.|
+| Human reference genome | {doc}`Building the reference <building-the-reference>` | Trace changes in the human genome reference from 2000 to the pangenome, and understand why and how to navigate between different builds.|
 | Human reference genome | {doc}`One variant, four representations <one-variant>` | Understand different genome coordinate conventions, and convert variant coordinates between reference genome builds.|
 
 ```{admonition} Friday lab
