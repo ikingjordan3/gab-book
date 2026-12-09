@@ -27,8 +27,8 @@ size of the genome, and (2) explain why most functional sequence is non-coding.
 From a binding site to a genome, on a logarithmic axis. Roughly eight and a half orders of magnitude.
 ```
 
-This axis in the figure above is logarithmic, which makes it a bit difficult to appreciate the size
-differences and ranges for the genomic features shown. A typical transcription factor binding site is
+This axis in the figure above is logarithmic, which makes it a bit difficult to appreciate the
+massive size differences for the genomic features shown. A typical transcription factor binding site is
 ~10 bp; nucleosomes are wrapped twice by ~147 bp of DNA {cite}`luger1997crystal`; a typical exon is ~150 bp, whereas introns
 average ~3–6 kb. Protein-coding genes normally range in size from ~10–50 kb, but the shortest
 protein-coding gene (*MLDHR*) is 96 bp {cite}`mudge2025gencode`, and the longest (*RBFOX1*) is
