@@ -158,9 +158,9 @@ publications. On the other hand, rsIDs do not work well for computation for seve
 
 - **Instability.** The information contained in rsIDs can change as reference assemblies and variant
   calling improves.
-- **Lack of allele specificity.** rsIDs are variant identifiers and thus point to a genomic position
-  rather than a specific allele change. This will be problematic for tri-allelic variants or for cases
-  when datasets have flipped strands.
+- **Lack of allele specificity.** rsIDs are variant identifiers and are thus linked to a variable
+  genomic position rather than a specific allele change at that position. This will be problematic
+  for tri-allelic variants or for cases when datasets have flipped strands.
 - **Missingness.** rsIDs only exist for variants that have previously been reported. Novel variants
   cannot be represented in this way.
 - **No positional sorting.** Many bioinformatics applications rely on sorting by chromosomal position,
