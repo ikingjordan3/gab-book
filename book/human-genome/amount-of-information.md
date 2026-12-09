@@ -138,8 +138,8 @@ means to be human, rather than encoding differences between individuals {cite}`c
 that any two individual humans are so similar at the DNA level. That conserved genetic program is
 essential; it specifies a wide variety of universal human traits: neurological and cognitive
 architecture, upper limb and fine motor anatomy, life history and physiology, and deep cellular
-machinery, just to name a few. Nevertheless, this book is focused primarily on that small fraction of genetic variation,
-differences between individuals and their outsized phenotypic implications.
+machinery, just to name a few. It cannot be overstated how crucial DNA is for specifying what it
+means to be human.
 
 ## Self-check
 
