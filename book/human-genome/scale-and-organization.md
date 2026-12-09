@@ -53,8 +53,8 @@ Exons are short; introns are long. The figure is drawn closer to scale than most
 
 Many textbook figures render wide exons separated by narrow introns, which gets gene proportions
 exactly backwards. Introns are typically an order of magnitude larger than exons, with the largest
-introns measuring more than 1 Mb. The *DMD* gene covers 2.2 Mb of sequence, but encodes only 14 kb of
-exon sequence.
+introns measuring more than 1 Mb. By way of example, the *DMD* gene covers 2.2 Mb of sequence, but
+encodes only 14 kb of exon sequence.
 
 There are several practical consequences of the exon–intron size difference:
 
