@@ -68,13 +68,13 @@ compressors realize ~1.9 bits per nucleotide for the human genome, and there are
 compressors that provide for even greater compression by leveraging repeats and the human genome
 reference sequence.
 
-Thus, 775 MB per haploid human genome actually represents a ceiling; the genome sequence contains at
-most that much information but in reality far less.
+Thus, 775 MB per haploid human genome actually represents an upper bound; the genome sequence
+contains at most that much information but in reality far less.
 
 ## Genome sequence files are much bigger
 
-Despite the aforementioned information ceiling of 775 MB for a haploid human genome, real-world genome
-sequence and variant files are far larger.
+Despite the aforementioned information upper bound of 775 MB for a haploid human genome, real-world
+genome sequence and variant files are far larger.
 
 ```{figure} images/info_vs_file.png
 :alt: Bar chart comparing the information content of a genome with the sizes of FASTQ, BAM and VCF files for one sample.
