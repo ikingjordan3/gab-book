@@ -77,8 +77,8 @@ Despite the aforementioned information upper bound of 775 MB for a haploid human
 genome sequence and variant files are far larger.
 
 ```{figure} images/info_vs_file.png
-:alt: Bar chart comparing the information content of a genome with the sizes of FASTQ, BAM and VCF files for one sample.
-:width: 620px
+:alt: Log-scale bar chart comparing the information content of one human genome, 775 MB packed two bits per nucleotide, with the file sizes along a sequencing pipeline: plain-text FASTA 3.1 GB, 30x FASTQ 150 GB, 30x BAM 75 GB, gVCF 12 GB and VCF 150 MB.
+:width: 720px
 
 The sequence is small. The evidence for the sequence is not.
 ```
