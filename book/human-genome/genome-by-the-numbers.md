@@ -121,7 +121,7 @@ known as *heteroplasmy*, and it has no nuclear equivalent. Finally, the mitochon
 
 Its small size is also worth noting. At 16.6 kb it is about the size of a single average human gene.
 The presence of a small circular genome in the mitochondria was a major piece of evidence that led
-Lynn Margulis to propose her endosymbiotic theory for the origin of eukaryotes
+Lynn Margulis to propose the endosymbiotic theory for the origin of eukaryotes
 {cite}`sagan1967origin`.
 
 ## Self-check

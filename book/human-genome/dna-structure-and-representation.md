@@ -25,7 +25,8 @@ reported in 1953 satisfied all three of these predictions at once.
 
 ## Watson and Crick, 1953
 
-Watson and Crick's seminal *Nature* paper reporting the structure of DNA (deoxyribonucleic acid) runs
+James Watson and Francis Crick's seminal *Nature* paper reporting the structure of DNA
+(deoxyribonucleic acid) runs
 a single page {cite}`watson1953structure`. The structure that they proposed is a double helix made up of two sugar-phosphate
 backbones running in opposite directions, with pairs of hydrogen-bonded nitrogenous bases on the
 inside {cite}`wilkins1953molecular,franklin1953configuration`. Adenine (A) pairs with thymine (T) and guanine (G) pairs with cytosine (C). 5′ ("five prime")
