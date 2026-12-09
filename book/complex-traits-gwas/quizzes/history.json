@@ -48,7 +48,7 @@
       {"answer": "It mapped common variants and LD blocks, showing that a subset of SNPs could tag most common variation", "correct": true,
        "feedback": "Right. Knowing the LD structure meant arrays with a few hundred thousand SNPs could capture most common variation genome-wide."},
       {"answer": "It produced the first draft of the human genome sequence", "correct": false,
-       "feedback": "That was the Human Genome Project (draft 2001). HapMap catalogued common variation and LD on top of it."},
+       "feedback": "That was the Human Genome Project (draft 2001). HapMap cataloged common variation and LD on top of it."},
       {"answer": "It identified the CFTR gene", "correct": false,
        "feedback": "CFTR was found by linkage in 1989, long before HapMap."},
       {"answer": "It showed that candidate gene studies replicate well", "correct": false,

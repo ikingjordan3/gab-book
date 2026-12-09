@@ -50,7 +50,7 @@ effect sizes of all other variants shrink to 0. This is "hard" thresholding: eac
 or out.
 
 ```{figure} images/shrink_hard_strict.png
-:alt: Original (grey) and adjusted (orange) effect sizes by rank at P < 5 × 10⁻⁸; only 8 of 2,000 variants keep their effect and all others are set to zero.
+:alt: Original (gray) and adjusted (orange) effect sizes by rank at P < 5 × 10⁻⁸; only 8 of 2,000 variants keep their effect and all others are set to zero.
 :width: 420px
 
 Hard thresholding at P < 5 × 10⁻⁸: 8 of 2,000 variants are kept.
@@ -102,7 +102,7 @@ Soft thresholding of the same 2,000 variants: the posterior mean effect under a 
 in LDpred, for three assumed fractions of causal variants p.
 ```
 
-The panels show the two behaviours of Bayesian shrinkage:
+The panels show the two behaviors of Bayesian shrinkage:
 
 - With **p = 1** (the infinitesimal model: every variant has some effect), every estimate is shrunk by the same
   proportion, like ridge regression.

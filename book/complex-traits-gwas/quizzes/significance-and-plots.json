@@ -56,7 +56,7 @@
     ]
   },
   {
-    "question": "In a LocusZoom plot, a SNP coloured red (r² = 0.9 with the lead SNP) has nearly the same P-value as the lead SNP. What can you conclude?",
+    "question": "In a LocusZoom plot, a SNP colored red (r² = 0.9 with the lead SNP) has nearly the same P-value as the lead SNP. What can you conclude?",
     "type": "multiple_choice",
     "answers": [
       {"answer": "It carries almost the same signal, so the data alone cannot say which of the two is causal", "correct": true,

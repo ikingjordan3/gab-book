@@ -76,7 +76,7 @@
       {"answer": "ClinVar", "correct": true,
        "feedback": "Right. ClinVar, at NCBI, collects variant classifications and the evidence submitted for them."},
       {"answer": "OMIM", "correct": false,
-       "feedback": "OMIM catalogues genes and genetic disorders, with summaries of the literature, rather than individual laboratory submissions."},
+       "feedback": "OMIM catalogs genes and genetic disorders, with summaries of the literature, rather than individual laboratory submissions."},
       {"answer": "ClinGen", "correct": false,
        "feedback": "ClinGen curates gene–disease relationships and develops classification standards; laboratory classifications are archived in ClinVar."},
       {"answer": "ACMG", "correct": false,

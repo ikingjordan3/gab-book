@@ -32,7 +32,7 @@ of the allele has the same effect, which matches the additive variance of {doc}`
 
 ## Linear regression
 
-A continuous, quantitative trait value ($Y$) is modelled **linearly** for a SNP:
+A continuous, quantitative trait value ($Y$) is modeled **linearly** for a SNP:
 
 $$
 Y \sim \beta_0 + \beta_1 x_1 + \beta_2 C_1 + \dots + \beta_n C_{n-1}
@@ -56,7 +56,7 @@ Linear regression of a simulated quantitative trait on allele dosage. The slope 
 ## Logistic regression
 
 In a logistic regression we model a **binary** response variable ($Y$), specifying $p = P(Y = 1)$, the probability
-of being a case. Probabilities are bounded between 0 and 1, so instead of modelling $p$ directly, we work with the
+of being a case. Probabilities are bounded between 0 and 1, so instead of modeling $p$ directly, we work with the
 odds,
 
 $$

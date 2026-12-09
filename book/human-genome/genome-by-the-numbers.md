@@ -148,7 +148,7 @@ the data that the consortia produce.
 | National Center for Biotechnology Information (NCBI) | 1988 | Hosts and distributes the reference assembly, and issues the `GRCh` build names and the dbSNP identifiers used to report variants |
 | International Human Genome Sequencing Consortium (IHGSC) | 1990 | The public Human Genome Project effort; produced the 2001 draft assembly and the 2004 finished euchromatic sequence |
 | UCSC Genome Browser | 2000 | Assembled the IHGSC data into the first public draft, and issues the `hg` build names; its browser displays the gene models and annotation tracks described here |
-| Encyclopedia of DNA Elements (ENCODE) | 2003 | Catalogues functional elements, including the promoters, enhancers and pervasive transcription that make transcribed sequence far exceed coding sequence |
+| Encyclopedia of DNA Elements (ENCODE) | 2003 | Catalogs functional elements, including the promoters, enhancers and pervasive transcription that make transcribed sequence far exceed coding sequence |
 | GENCODE | 2003 | Produces the reference gene annotation; the source of the protein-coding and non-coding gene counts in this module |
 | Genome Reference Consortium (GRC) | 2007 | Maintains the human reference assembly, issuing the builds and patches that define genome coordinates |
 | Telomere-to-Telomere (T2T) Consortium | 2019 | Produced `T2T-CHM13`, the first gapless assembly, adding the centromeric and repetitive sequence missing from earlier builds |

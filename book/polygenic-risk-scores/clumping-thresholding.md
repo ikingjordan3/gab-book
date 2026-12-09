@@ -57,11 +57,11 @@ Adding all of them to a PRS would count the same signal many times. Clumping kee
 per signal.
 
 ```{figure} images/ld_clump.png
-:alt: LocusZoom-style plot of the 20 simulated SNPs by position, coloured by r squared with index SNP 7, above the LD triangle for the same SNPs; recombination peaks separate the four blocks; block 2 SNPs are red (high LD with SNP 7) and block 3 SNPs are dark blue but significant, peaking at SNP 13.
+:alt: LocusZoom-style plot of the 20 simulated SNPs by position, colored by r squared with index SNP 7, above the LD triangle for the same SNPs; recombination peaks separate the four blocks; block 2 SNPs are red (high LD with SNP 7) and block 3 SNPs are dark blue but significant, peaking at SNP 13.
 :width: 100%
 
 The same region as a LocusZoom-style plot ({doc}`../complex-traits-gwas/significance-and-plots`) above its LD triangle.
-Points are coloured by their r² with the most significant SNP, SNP 7. Recombination-rate peaks (blue line, right
+Points are colored by their r² with the most significant SNP, SNP 7. Recombination-rate peaks (blue line, right
 axis) mark the edges of the LD blocks. Simulated: P-values follow from LD with two causal SNPs, 7 and 13.
 ```
 

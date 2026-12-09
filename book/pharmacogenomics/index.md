@@ -27,7 +27,7 @@ guideline, and compare pharmacogenomic allele frequencies between populations.
 | PGx 2 | {doc}`Precision medicine and precision public health <precision-public-health>` | Explain why the unit of intervention changes when genomics is applied at population scale. |
 | PGx 2 | {doc}`The genomics research gap <genomics-research-gap>` | Quantify the European bias of genomics research and its consequences for genomic medicine. |
 | PGx 2 | {doc}`Population pharmacogenomics in Colombia <colombia>` | Describe the study design and the PharmGKB levels of evidence it rests on. |
-| PGx 2 | {doc}`Genetic ancestry: Antioquia and Chocó <ancestry-antioquia-choco>` | Characterise two admixed Colombian populations by genetic ancestry. |
+| PGx 2 | {doc}`Genetic ancestry: Antioquia and Chocó <ancestry-antioquia-choco>` | Characterize two admixed Colombian populations by genetic ancestry. |
 | PGx 2 | {doc}`PharmaSNP variation <pharmasnp-variation>` | Interpret $F_{ST}$, and explain why pharmaSNPs are unusually differentiated among populations. |
 | PGx 2 | {doc}`From variants to assays <from-variants-to-assays>` | Explain how a population-guided variant list becomes an affordable clinical test. |
 

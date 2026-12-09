@@ -8,7 +8,7 @@
       {"answer": "The GWAS Catalog", "correct": false,
        "feedback": "The GWAS Catalog holds GWAS associations and summary statistics (base data), not finished scores."},
       {"answer": "dbSNP", "correct": false,
-       "feedback": "dbSNP catalogues variants and their alleles, not polygenic scores."}
+       "feedback": "dbSNP catalogs variants and their alleles, not polygenic scores."}
     ]
   },
   {

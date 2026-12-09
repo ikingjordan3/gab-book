@@ -87,7 +87,7 @@ Two ways of describing risk explain the apparent paradox:
 A PRS shifts the probability of disease; it does not determine it. Its proper use is **risk stratification**,
 a preventive measure:
 
-- **Early intervention**, such as lifestyle programmes for people at high genetic risk.
+- **Early intervention**, such as lifestyle programs for people at high genetic risk.
 - **Enhanced screening**, such as earlier or more frequent HbA1c testing.
 
 ## How well does a score separate cases from controls? AUC

@@ -34,7 +34,7 @@ and 3′ ("three prime") describe the two ends of each single DNA strand, corres
 atom on the deoxyribose sugar molecule is exposed.
 
 ```{figure} images/dna_helix.png
-:alt: Illustration of the DNA double helix: two antiparallel ribbons labelled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
+:alt: Illustration of the DNA double helix: two antiparallel ribbons labeled 5-prime to 3-prime in opposite directions, with rungs across the middle showing the base pairs A-T and G-C.
 :width: 165px
 
 The structure of DNA. Two antiparallel backbones, with bases paired A–T and G–C across the middle.

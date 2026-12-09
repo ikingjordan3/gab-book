@@ -44,7 +44,7 @@ Pharmacogenomics has a nomenclature of its own, and it is unlike anything else i
 together on one copy of the gene. By convention `*1` is the reference haplotype.
 
 ```{figure} images/star_alleles.png
-:alt: Three CYP2C19 haplotypes drawn along the gene. *1 is the reference with normal function; *2 carries c.681G>A (rs4244285), a splice defect, and has no function; *17 carries the promoter variant c.-806C>T (rs12248560) and has increased function. Each haplotype also carries other variants, shown in grey. Below, the diplotype CYP2C19*1/*2 gives an intermediate metabolizer.
+:alt: Three CYP2C19 haplotypes drawn along the gene. *1 is the reference with normal function; *2 carries c.681G>A (rs4244285), a splice defect, and has no function; *17 carries the promoter variant c.-806C>T (rs12248560) and has increased function. Each haplotype also carries other variants, shown in gray. Below, the diplotype CYP2C19*1/*2 gives an intermediate metabolizer.
 :width: 100%
 
 Star alleles are haplotypes, not single SNPs. Each allele is assigned a function; because we carry two

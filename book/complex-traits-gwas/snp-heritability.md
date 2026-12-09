@@ -222,7 +222,7 @@ In this regression each point is a **SNP**: its LD score (how much variation it 
 x-axis, and its association test statistic, χ², from the GWAS ({doc}`association-models`) goes on the y-axis.
 
 ```{figure} images/ldsc_intuition.png
-:alt: Schematic scatter plot. The x-axis is the LD score of a SNP, from 0 to 250; the y-axis is mean chi-square. Points, each an average over many SNPs, rise along a solid line from an intercept of 1; the slope is labelled N times SNP-heritability over M. A dashed red parallel line starts higher, at 1.6, showing that confounding raises the intercept.
+:alt: Schematic scatter plot. The x-axis is the LD score of a SNP, from 0 to 250; the y-axis is mean chi-square. Points, each an average over many SNPs, rise along a solid line from an intercept of 1; the slope is labeled N times SNP-heritability over M. A dashed red parallel line starts higher, at 1.6, showing that confounding raises the intercept.
 :width: 520px
 
 The regression behind LD score regression (simulated). SNPs that tag more of the genome (higher LD score) have
@@ -257,7 +257,7 @@ $$
 2. **Obtain LD scores** for the same SNPs, computed once from a reference panel whose ancestry matches the GWAS,
    such as the European samples of the 1000 Genomes Project for a European-ancestry GWAS.
 3. **Regress** each SNP's $\chi^2$ on its LD score. (The real method weights SNPs to account for the fact that
-   neighbouring SNPs are correlated and that $\chi^2$ is noisier at high LD scores.)
+   neighboring SNPs are correlated and that $\chi^2$ is noisier at high LD scores.)
 4. **Read off** $h^2_\text{SNP}$ from the slope and confounding from the intercept. Standard errors are estimated
    by a block jackknife: dropping blocks of the genome one at a time and refitting.
 5. **Extend** the same idea, if needed: regressing the product of two traits' $z$-statistics on LD score
@@ -299,7 +299,7 @@ edges = np.quantile(ld, np.linspace(0, 1, 21))
 which = np.digitize(ld, edges[1:-1])      # 20 bins of LD score
 
 fig, ax = plt.subplots(figsize=(6.5, 3.6))
-for Na, colour in [(0.0, "#3B5B92"), (0.15, "#B03A2E")]:
+for Na, color in [(0.0, "#3B5B92"), (0.15, "#B03A2E")]:
     label = "with confounding" if Na else "no confounding"
     chi2 = (1 + N * h2 * ld / M + Na) * rng.chisquare(1, M)
     slope, intercept = np.polyfit(ld, chi2, 1)
@@ -308,9 +308,9 @@ for Na, colour in [(0.0, "#3B5B92"), (0.15, "#B03A2E")]:
           f"intercept = {intercept:.2f}, lambda = {lam:.2f}")
     x = [ld[which == b].mean() for b in range(20)]
     y = [chi2[which == b].mean() for b in range(20)]
-    ax.scatter(x, y, color=colour, s=25, zorder=2)
+    ax.scatter(x, y, color=color, s=25, zorder=2)
     xs = np.array([0, max(x)])
-    ax.plot(xs, intercept + slope * xs, color=colour, lw=2.5, label=label)
+    ax.plot(xs, intercept + slope * xs, color=color, lw=2.5, label=label)
 ax.axhline(1, color="#BDBDBD", lw=1, ls="--")
 ax.set_xlabel("LD score"); ax.set_ylabel(r"Mean $\chi^2$")
 ax.spines[["top", "right"]].set_visible(False); ax.legend(frameon=False)
