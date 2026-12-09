@@ -1,0 +1,106 @@
+[
+  {
+    "question": "A study will estimate genetic ancestry for 10,000 people. Which assay fits best?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "A genotyping array",
+        "correct": true,
+        "feedback": "Right. Ancestry needs common variants across the genome in many people, measured cheaply, which is exactly what an array provides."
+      },
+      {
+        "answer": "Whole-genome sequencing",
+        "correct": false,
+        "feedback": "It would work, but at several times the cost per person, for information the question does not need."
+      },
+      {
+        "answer": "A gene panel",
+        "correct": false,
+        "feedback": "A panel reads a few disease genes deeply. Ancestry needs many sites spread across the whole genome."
+      },
+      {
+        "answer": "Exome sequencing",
+        "correct": false,
+        "feedback": "Exomes cover only coding sequence and cost more than arrays. Ancestry inference does not need coding variants specifically."
+      }
+    ]
+  },
+  {
+    "question": "A patient's hereditary cancer panel was negative five years ago. Why might it be worth testing again?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Genes discovered since then may not have been on the panel",
+        "correct": true,
+        "feedback": "Right. A panel can only find causes in the genes it targets, and gene lists grow as new disease genes are found."
+      },
+      {
+        "answer": "Panel results expire after five years",
+        "correct": false,
+        "feedback": "Results do not expire. What changes is the knowledge of which genes to look at."
+      },
+      {
+        "answer": "The patient's germline DNA has changed",
+        "correct": false,
+        "feedback": "Germline DNA does not change over a lifetime in any way that would alter this result."
+      },
+      {
+        "answer": "Panels are less accurate than arrays",
+        "correct": false,
+        "feedback": "Panels sequence their targets deeply and accurately. The limit is which genes are targeted."
+      }
+    ]
+  },
+  {
+    "question": "Why can an array not find a new variant that causes a rare disease?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "It measures only the positions chosen when the array was designed",
+        "correct": true,
+        "feedback": "Right. An array reports genotypes at a fixed list of known sites. A new variant is, by definition, not on the list."
+      },
+      {
+        "answer": "Its accuracy is too low",
+        "correct": false,
+        "feedback": "Array genotypes at the listed sites are accurate. The problem is coverage of the genome, not accuracy."
+      },
+      {
+        "answer": "It reads only coding sequence",
+        "correct": false,
+        "feedback": "Arrays sample sites across the whole genome, mostly outside genes."
+      },
+      {
+        "answer": "Rare variants cannot be sequenced",
+        "correct": false,
+        "feedback": "Rare variants are sequenced routinely by exomes and genomes. Arrays do not sequence at all."
+      }
+    ]
+  },
+  {
+    "question": "Which variants does whole-genome sequencing detect that exome sequencing usually misses or calls poorly?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Noncoding variants, structural variants and copy-number changes",
+        "correct": true,
+        "feedback": "Right. A genome reads nearly everything with even coverage and no capture step, so it sees variation outside exons and large rearrangements."
+      },
+      {
+        "answer": "Common coding SNVs",
+        "correct": false,
+        "feedback": "Exomes detect common coding SNVs well; that is what they were designed for."
+      },
+      {
+        "answer": "Variants in highly expressed genes",
+        "correct": false,
+        "feedback": "Expression has nothing to do with whether a DNA assay detects a variant."
+      },
+      {
+        "answer": "Variants on the X chromosome",
+        "correct": false,
+        "feedback": "Both assays read the X chromosome."
+      }
+    ]
+  }
+]

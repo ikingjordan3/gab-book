@@ -1,0 +1,106 @@
+[
+  {
+    "question": "A filter removes a read from R1 but keeps its mate in R2. What happens at mapping?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Every later record is paired with the wrong mate, without any error message",
+        "correct": true,
+        "feedback": "Right. Paired files correspond record by record. Pair-aware tools drop both mates, or move the survivor to an unpaired file."
+      },
+      {
+        "answer": "The mapper detects the mismatch and stops",
+        "correct": false,
+        "feedback": "Most mappers assume the files are in step and do not check."
+      },
+      {
+        "answer": "Only that one read is affected",
+        "correct": false,
+        "feedback": "Removing one record shifts every later record in R1 against R2."
+      },
+      {
+        "answer": "The mapper treats the mate as unpaired",
+        "correct": false,
+        "feedback": "It cannot know the mate lost its partner; it pairs it with the next R1 record."
+      }
+    ]
+  },
+  {
+    "question": "Why not trim every read to its highest-quality 50 nucleotides?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Shorter reads map less uniquely, and good sequence is discarded",
+        "correct": true,
+        "feedback": "Right. Read length is what places reads in repeats, and mappers and variant callers already account for mild quality loss."
+      },
+      {
+        "answer": "fastp cannot trim that much",
+        "correct": false,
+        "feedback": "Trimming tools can trim to any length."
+      },
+      {
+        "answer": "Trimmed reads cannot be quality-checked",
+        "correct": false,
+        "feedback": "FastQC checks trimmed reads like any others."
+      },
+      {
+        "answer": "High-quality nucleotides are never at the start of a read",
+        "correct": false,
+        "feedback": "Quality is usually highest early in the read; the point is how much good sequence is thrown away."
+      }
+    ]
+  },
+  {
+    "question": "After trimming, the second GC peak from a contaminant is still there. Why?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Contaminating reads are good reads of the wrong genome, so trimming leaves them intact",
+        "correct": true,
+        "feedback": "Right. Trimming repairs individual reads. Contamination has to be removed by screening or by failure to map."
+      },
+      {
+        "answer": "The trimming parameters were too gentle",
+        "correct": false,
+        "feedback": "No trimming setting removes reads whose sequence is of good quality."
+      },
+      {
+        "answer": "FastQC needs to be rerun",
+        "correct": false,
+        "feedback": "Rerunning FastQC will show the same peak."
+      },
+      {
+        "answer": "The contaminant reads contain adapters",
+        "correct": false,
+        "feedback": "Adapters are cut by trimming; the contaminating sequence itself remains."
+      }
+    ]
+  },
+  {
+    "question": "After trimming, FastQC's duplication check passes. Have the duplicates been removed?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "No. Copies trimmed to different lengths and carrying sequencing errors no longer look identical",
+        "correct": true,
+        "feedback": "Right. Sequence-based tools stop recognizing the copies. Duplicates are marked after mapping, where copies share a start position."
+      },
+      {
+        "answer": "Yes, fastp removes duplicates by default",
+        "correct": false,
+        "feedback": "Deduplication is not on by default, and fastp also estimated a duplication rate below 1% for reads that were heavily duplicated."
+      },
+      {
+        "answer": "Yes, trimming merges identical reads",
+        "correct": false,
+        "feedback": "Trimming shortens reads; it never merges them."
+      },
+      {
+        "answer": "It depends on the adapter content",
+        "correct": false,
+        "feedback": "Adapter content has nothing to do with whether duplicates remain."
+      }
+    ]
+  }
+]

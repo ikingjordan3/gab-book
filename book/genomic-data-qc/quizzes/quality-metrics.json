@@ -1,0 +1,106 @@
+[
+  {
+    "question": "Adapter content rises toward the 3′ end of the reads. What does that say about the library?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Many inserts are shorter than the read length",
+        "correct": true,
+        "feedback": "Right. Once a read passes the end of a short insert, it reads into the adapter, so adapter content rises with position."
+      },
+      {
+        "answer": "The sample is contaminated",
+        "correct": false,
+        "feedback": "Contamination shows up in GC content and overrepresented sequences, not in a rising adapter curve."
+      },
+      {
+        "answer": "The library has many PCR duplicates",
+        "correct": false,
+        "feedback": "Duplication is a separate metric and does not create adapter sequence."
+      },
+      {
+        "answer": "The sequencer's chemistry failed",
+        "correct": false,
+        "feedback": "Chemistry problems lower quality along the read; they do not add adapter sequence."
+      }
+    ]
+  },
+  {
+    "question": "The GC content plot shows a second peak near 66% GC. What is the most likely cause?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Contamination by DNA from another organism",
+        "correct": true,
+        "feedback": "Right. Reads from one human genome give one GC distribution. A second peak usually means reads from a different source, often bacteria."
+      },
+      {
+        "answer": "Poor quality at the ends of reads",
+        "correct": false,
+        "feedback": "Quality does not change a read's GC content."
+      },
+      {
+        "answer": "Adapter read-through",
+        "correct": false,
+        "feedback": "Adapters appear in adapter content and overrepresented sequences; here they gave a spike at low GC."
+      },
+      {
+        "answer": "PCR duplicates",
+        "correct": false,
+        "feedback": "Duplicates repeat existing reads without creating a new GC peak."
+      }
+    ]
+  },
+  {
+    "question": "Why are PCR duplicates a problem for variant calling?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "They are copies of one fragment, so a PCR error can look like support from many independent reads",
+        "correct": true,
+        "feedback": "Right. Duplicates inflate apparent coverage and can turn a single PCR error into an apparently well-supported variant."
+      },
+      {
+        "answer": "They lower the quality scores of other reads",
+        "correct": false,
+        "feedback": "Duplicates do not affect other reads' quality scores."
+      },
+      {
+        "answer": "They cannot be mapped",
+        "correct": false,
+        "feedback": "Duplicates map like any other read; that is how they are found."
+      },
+      {
+        "answer": "They contain adapter sequence",
+        "correct": false,
+        "feedback": "Duplicates are copies of fragments of genomic DNA, not adapters."
+      }
+    ]
+  },
+  {
+    "question": "Why is median quality usually lower in read 2 than in read 1?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Read 2 is sequenced after read 1, when the chemistry has run for longer",
+        "correct": true,
+        "feedback": "Right. By the time read 2 is sequenced, the clusters have been through many more cycles, so their signal is less clean."
+      },
+      {
+        "answer": "Read 2 comes from the other strand, which is lower quality",
+        "correct": false,
+        "feedback": "Neither strand of the DNA is lower in quality; the difference comes from the order of sequencing."
+      },
+      {
+        "answer": "Read 2 is shorter",
+        "correct": false,
+        "feedback": "Both reads have the same length in a standard run."
+      },
+      {
+        "answer": "Read 2 has more adapter",
+        "correct": false,
+        "feedback": "Adapter content is similar in both reads, because both reads see the same insert."
+      }
+    ]
+  }
+]

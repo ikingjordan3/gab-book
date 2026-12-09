@@ -13,12 +13,12 @@ short self-check quiz.
 |---|---|---|
 | Genomic data | {doc}`Sequencing technologies <sequencing-technologies>` | Compare the four main sequencing technologies by read length, accuracy, throughput and cost, and choose the technology that fits a given question.|
 | Book only | {doc}`Sequencing chemistry <sequencing-chemistry>` | Describe in outline how each of the four technologies reads DNA, and explain how its chemistry sets its read length and error profile.|
-| Genomic data | Assays in practice *(in preparation)* | |
-| Genomic data | Reads and coverage *(in preparation)* | |
-| Data access & quality control | Data access *(in preparation)* | |
-| Data access & quality control | FASTQ and Phred *(in preparation)* | |
-| Data access & quality control | Quality metrics *(in preparation)* | |
-| Data access & quality control | Trimming and filtering *(in preparation)* | |
+| Genomic data | {doc}`Assays in practice <assays-in-practice>` | Distinguish genotyping arrays, gene panels, exomes and genomes by what each measures, and match an assay to the question it is used to answer.|
+| Genomic data | {doc}`Reads and coverage <reads-and-coverage>` | Explain what a sequencing read is and how paired ends help to place it, and calculate sequencing coverage and explain why it is never even.|
+| Data access & quality control | {doc}`Data access <data-access>` | Locate genomic data by resource and accession and state the access tier that applies, and verify that a downloaded file arrived intact.|
+| Data access & quality control | {doc}`FASTQ and Phred scores <fastq-and-phred>` | Read a FASTQ record, and convert between quality characters, Phred scores and error probabilities.|
+| Data access & quality control | {doc}`Quality metrics <quality-metrics>` | Interpret the main read-quality metrics, and connect each one to the failure that produces it.|
+| Data access & quality control | {doc}`Trimming and filtering <trimming-and-filtering>` | Choose between trimming, filtering and leaving reads alone, and explain why paired reads must be filtered together and what trimming cannot fix.|
 
 ```{admonition} Friday lab
 :class: note

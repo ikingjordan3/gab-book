@@ -1,0 +1,106 @@
+[
+  {
+    "question": "How many 150 bp reads give 10× coverage of a 3.1 Gb genome?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "About 207 million",
+        "correct": true,
+        "feedback": "Right. N = C × G / L = 10 × 3.1 × 10⁹ / 150 ≈ 2.07 × 10⁸ reads."
+      },
+      {
+        "answer": "About 20.7 million",
+        "correct": false,
+        "feedback": "That gives 1×. Multiply by the coverage, 10."
+      },
+      {
+        "answer": "About 2.07 billion",
+        "correct": false,
+        "feedback": "That would be 100×. Check the powers of ten."
+      },
+      {
+        "answer": "About 465 million",
+        "correct": false,
+        "feedback": "That uses the genome length times read length. Coverage is N × L / G, so N = C × G / L."
+      }
+    ]
+  },
+  {
+    "question": "At 5× coverage, what fraction of positions is expected to get no reads at all?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "About 0.7%",
+        "correct": true,
+        "feedback": "Right. Under the Poisson model the probability of zero reads is e⁻ᶜ = e⁻⁵ ≈ 0.0067."
+      },
+      {
+        "answer": "About 5%",
+        "correct": false,
+        "feedback": "Coverage and the uncovered fraction are not linked linearly. Use e⁻ᶜ."
+      },
+      {
+        "answer": "None, because the mean is 5",
+        "correct": false,
+        "feedback": "A mean of 5 still leaves some positions with no reads; random sampling is uneven."
+      },
+      {
+        "answer": "About 20%",
+        "correct": false,
+        "feedback": "That is 1/5. The Poisson zero term is e⁻⁵, much smaller."
+      }
+    ]
+  },
+  {
+    "question": "Why does real 28× coverage of chromosome 20 still leave about 2.7% of positions without reads?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Reference gaps and repeats where reads cannot be placed",
+        "correct": true,
+        "feedback": "Right. The Poisson model predicts essentially no uncovered positions at 28×. The missing positions are regions that cannot be read or mapped, not random gaps."
+      },
+      {
+        "answer": "Too few reads were sequenced",
+        "correct": false,
+        "feedback": "At 28× the random chance of missing a position is about e⁻²⁸, effectively zero."
+      },
+      {
+        "answer": "Paired-end reads overlap",
+        "correct": false,
+        "feedback": "Overlapping mates do not create uncovered regions."
+      },
+      {
+        "answer": "The quality scores were too low",
+        "correct": false,
+        "feedback": "Low quality lowers confidence in calls; it does not remove reads from positions."
+      }
+    ]
+  },
+  {
+    "question": "What does pairing the two ends of a fragment add?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "One mate can anchor the other, and unusual pair distances reveal structural variants",
+        "correct": true,
+        "feedback": "Right. A mate in unique sequence places a mate in a repeat, and pairs mapping too far apart or in the wrong orientation are evidence of rearrangements."
+      },
+      {
+        "answer": "Twice the accuracy for each nucleotide",
+        "correct": false,
+        "feedback": "Each read is called independently; pairing does not change per-nucleotide accuracy."
+      },
+      {
+        "answer": "Exact knowledge of the fragment length",
+        "correct": false,
+        "feedback": "Only the distribution of insert sizes is known, not the length of each fragment."
+      },
+      {
+        "answer": "Reads twice as long",
+        "correct": false,
+        "feedback": "The reads are not joined into one read; they are two reads a known approximate distance apart."
+      }
+    ]
+  }
+]
