@@ -109,10 +109,19 @@ progressively smaller.
 
 The VCF file is worth noting here. Given a reference genome sequence, with a single reference allele
 specified at each position in the genome, describing a single sample only requires storing the
-difference from the reference, i.e., the alternate alleles. This reduces to a ~4–5 million variants
-and a file size of a couple hundred megabytes. That level of compression helps make population-scale
-genomic studies tractable. The python code below yields the typical number of variants in a human
-genome sequence along with the percent of the genome this figure represents.
+difference from the reference, i.e., the alternate alleles. This reduces to ~4–5 million variants
+and a file size of a couple hundred megabytes. That level of compression is what makes it practical
+to store and share individual genomes. This works well for clinical genetic studies that are focused
+on a single proband. However, individual VCF files omit an important piece of information. Since
+VCFs only show positions that contain alternate alleles, it is not possible to know if missing
+positions are homozygous reference (i.e., two copies of the reference allele) or if they were not
+assayed. This becomes a problem when genome sequences from multiple individuals are analyzed. This
+is why gVCF files are used for population-scale studies; this format contains genotypes for every
+position that is assayed, irrespective of whether or not the positions contain an alternate allele.
+The best practice for population-scale studies is to generate per-sample gVCFs and then joint
+genotype them, rather than trying to merge single-sample VCFs. The python code below yields the
+typical number of variants in a human genome sequence along with the percent of the genome this
+figure represents.
 
 ```{code-cell} ipython3
 variants = 4.5e6          # typical number of variants per human genome vs the reference
