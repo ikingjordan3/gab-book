@@ -87,7 +87,7 @@ The same three genes in BED and in GFF3. The starts differ by one; the ends do n
 ```
 
 BED and GFF3 are both tab-delimited text formats used to store genome annotations – they provide the
-coordinates and describe genomic features, like exons, introns, and regulatory regions, along the
+coordinates for and describe genomic features, like exons, introns, and regulatory regions, along the
 genome reference sequence. BED files have no header {cite}`niu2022assessing`, whereas GFF3 requires
 the version to be specified on its first line {cite}`eilbeck2005sequence,saha2022recommendations`.
 BED files require the first 3 fields, specifying the feature genomic location, with up to nine more
