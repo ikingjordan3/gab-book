@@ -79,11 +79,11 @@ print(f"an exome experiment therefore reads roughly {coding/1e6:.0f}–{2*coding
 
 ## Transcribed does not mean coding
 
-Genes' core promoter sequences are immediately upstream of their transcription start sites.
+Genes' core promoter sequences are located immediately upstream of their transcription start sites.
 Enhancers, on the other hand, can be tens or hundreds of kilobases away from the genes that they
 regulate. In addition to being upstream of the genes they regulate, as shown in the figure below,
 enhancers can be found in introns of the genes they regulate or introns of different genes, or on the
-other side of one or more neighboring genes. This is because DNA loops to bring enhancers and their
+other side of one or more neighboring genes. This is because DNA loops bring enhancers and their
 target promoters into contact, underscoring the importance of the three-dimensional structure of the
 genome {cite}`liebermanaiden2009comprehensive,rao2014threedimensional`. In fact, the linear distance between enhancers and their target promoters says little about
 which genes are regulated by which enhancers.
@@ -98,11 +98,12 @@ An enhancer reaches its promoter by looping, and may skip the gene in between.
 The ENCODE consortium mapped regulatory elements and chromatin modifications across 147 cell types
 and concluded that 80% of the genome showed evidence of biochemical activity, consistent with a
 functional role for the majority of the human genome {cite}`encode2012integrated`. If this were true,
-it would be a major paradigm shift. This claim led to a major pushback from evolutionary biologists
+it would have been a major paradigm shift. However, this claim led to a major pushback from
+evolutionary biologists
 who emphasized the far smaller portion of the genome (2–15%) that was under purifying selection,
 which would be expected for functionally relevant sequences
 {cite}`graur2013immortality,doolittle2013junk`. The 80% figure is best considered as a measure of
-activity rather than biological function per se.
+activity, much of which may be spurious, rather than biological function *per se*.
 
 Bearing these facts about regulatory sequences in mind, it should be stressed that a genetic
 variant's nearest gene is not always the one that it affects. This point will become particularly
