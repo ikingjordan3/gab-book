@@ -167,8 +167,8 @@ publications. On the other hand, rsIDs do not work well for computation for seve
   and rsIDs contain no positional information.
 
 For bioinformatics analysis, it is best to use variant identifiers that specify both the chromosomal
-position and the alleles at that position – `chr:pos:ref:alt` or `chr-pos-ref-alt`. For example, the
-conventions `10:112998590:C:T` or `10-112998590-C-T` are both widely used. This allows for
+position and the alleles at that position – using the format `chr:pos:ref:alt` or `chr-pos-ref-alt`.
+For example, the conventions `10:112998590:C:T` or `10-112998590-C-T` are both widely used. This allows for
 unambiguous representation of multi-allelic variants as well as insertions and deletions (indels).
 
 ## Self-check
