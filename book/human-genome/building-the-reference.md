@@ -138,7 +138,7 @@ What T2T added: the regions earlier assemblies could not represent at all.
 ```
 
 `T2T-CHM13` added 1,956 new genes to the reference genome, including 99 predicted protein-coding
-genes. However, nearly all of the new protein-coding genes were **paralogs** (duplicates) of highly
+genes. Nearly all of the new protein-coding genes were **paralogs** (duplicates) of highly
 duplicated gene families rather than entirely new genes. The vast majority of added sequence was
 from repetitive regions that were previously impossible to sequence and assemble: 76% from
 centromeric satellites, 19% from segmental duplications, and 4% from ribosomal DNA (rDNA) arrays on
