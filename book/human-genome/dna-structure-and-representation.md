@@ -127,7 +127,7 @@ Considering all three of these DNA properties together — discrete symbols, exa
 strand sufficient — genome sequences can be represented as strings from a four-letter alphabet. In
 practice, the string alphabet used to represent DNA sequences is actually more complicated owing
 to additional letters that represent incompletely specified nucleotide positions: e.g., R for puRine
-(A or G), Y for pYrimidine (C or T), and N for aNY base, among others. Storing DNA sequences as
+(A or G), Y for pYrimidine (C or T), and N for aNy base, among others. Storing DNA sequences as
 strings in this way entails no loss of information; in computer science parlance, it is 'lossless'.
 This basic fact facilitates all of the bioinformatics analyses that follow in this book: sequence
 alignment, variant calling, and the myriad variant interpretation tools that we will deploy all rely
@@ -137,7 +137,7 @@ As a slightly less prosaic aside, the process I just described happens to be rev
 Goldman and colleagues encoded Shakespeare's sonnets and the Watson and Crick paper itself into
 synthesized DNA and read them back out {cite}`goldman2013towards`. The tape of life runs in both directions.
 
-```{admonition} What the file does not contain
+```{admonition} What DNA does not contain
 :class: warning
 It is important to recall that DNA does not cover the whole of heredity. Epigenetic changes like
 methylation and chromatin modifications, along with the three-dimensional organization of the genome
