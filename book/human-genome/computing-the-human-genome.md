@@ -26,8 +26,8 @@ sequence information into actionable knowledge.
 
 ## From information to knowledge
 
-Applied bioinformatics is a sequence of analysis steps, each one leading closer to a meaningful
-interpretation of human genetic variation:
+Applied bioinformatic analysis of the human genome involves a sequence of steps, each one leading
+closer to a meaningful interpretation of human genetic variation:
 
 | Stage | What you have | What it takes to get there |
 |---|---|---|
