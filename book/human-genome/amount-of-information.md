@@ -31,7 +31,7 @@ Since the four bases of DNA are each equally likely a priori, the information co
 base is a choice among four alternatives:
 
 $$
-\log_2 4 = 2 \text{ bits per base}
+\log_2 4 = 2 \text{ bits per nucleotide}
 $$
 
 The haploid human genome sequence contains about 3.1 billion nucleotides. This python code
