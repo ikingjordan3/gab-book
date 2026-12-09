@@ -21,9 +21,8 @@ analysis.
 
 The previous four modules in this chapter established that the human genome is information, that the
 information is stored as a digital code, and that it is small enough to fit on a compact disc or USB
-drive. None of that tells you anything about how the DNA code specifies an individual person. This
-book is an introduction to how bioinformatics can help us to convert raw sequence information into
-actionable knowledge.
+drive. This book provides an introduction to how bioinformatics can help us to convert that raw
+sequence information into actionable knowledge.
 
 ## From information to knowledge
 
