@@ -18,7 +18,7 @@ kernelspec:
 size of the genome, and (2) explain why most functional sequence is non-coding.
 ```
 
-## Everything on one axis
+## Scale of genome features
 
 ```{figure} images/size_scale.png
 :alt: Logarithmic axis in base pairs showing a transcription factor binding site, nucleosome, exon, enhancer, intron, gene, mitochondrial genome, chromosome and the haploid genome.
