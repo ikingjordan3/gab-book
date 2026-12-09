@@ -125,7 +125,7 @@ to the plus strand.
 
 Considering all three of these DNA properties together — discrete symbols, exact base pairing, and one
 strand sufficient — genome sequences can be represented as strings from a four-letter alphabet. In
-practice, the string alphabet used to represent DNA sequences can be slightly more complicated owing
+practice, the string alphabet used to represent DNA sequences is actually more complicated owing
 to additional letters that represent incompletely specified nucleotide positions: e.g., R for puRine
 (A or G), Y for pYrimidine (C or T), and N for aNY base, among others. Storing DNA sequences as
 strings in this way entails no loss of information; in computer science parlance, it is 'lossless'.
