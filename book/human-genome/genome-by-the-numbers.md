@@ -124,6 +124,21 @@ The presence of a small circular genome in the mitochondria was a major piece of
 Lynn Margulis to propose the endosymbiotic theory for the origin of eukaryotes
 {cite}`sagan1967origin`.
 
+## Genomic consortia
+
+For years, biological research was conducted by small research groups working on narrowly defined
+problems. Watson and Crick elucidated the structure of DNA working as a two-person team, albeit with
+a major assist from Franklin, Gosling, and Wilkins; Sanger sequencing was developed by Frederick
+Sanger and a select group of colleagues, and Kary Mullis conceived of PCR working with a small
+oligonucleotide synthesis team. All of that changed with the Human Genome Project, which ushered in
+the age of global research consortia. The Human Genome Project was so ambitious in its scope that it
+required the collaboration of thousands of researchers from around the world. The project
+industrialized data production, which in turn led to an increasing demand for computational
+knowledge and skills needed to analyze the massive data sets that were being produced daily. This
+led to the formation of genomic consortia dedicated to the sequencing and analysis of the human
+genome along with the genomes of key model organisms. These genomic consortia have been, and remain,
+a critical part of the biological research ecosystem.
+
 ## Self-check
 
 Pick an answer to see whether it is right and why. You can change your answer as often as you like.
