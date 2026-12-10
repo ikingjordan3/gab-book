@@ -14,11 +14,11 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Genomic data &nbsp;·&nbsp; **Prerequisite:** {doc}`../human-genome/coordinate-system`
 
-**After this module you should be able to:** (1) compare and contrast the four main sequencing
-technologies and (2) choose the technology that best fits a given study design.
+**After this module you should be able to:** (1) compare and contrast the four main genome
+sequencing technologies and (2) choose the sequencing technology that best fits a given study design.
 ```
 
-Chapter 1 described the human genome as a digital store of information that can be computed,
+Chapter 1 contextualized the human genome as a digital store of information that can be computed,
 described the history of how the reference was developed and refined over the last quarter century,
 and detailed how it serves as a baseline against which sequence reads are compared to call genetic
 variants.
@@ -26,8 +26,8 @@ variants.
 This chapter focuses on how genome sequence data are generated, where and how these data can be
 accessed, and the process of quality control that is required before the data can be used for
 downstream analyses. The sequencing technologies described here all produce sequence reads –
-nucleotide text strings inferred from genomic DNA fragments – but they differ in terms of accuracy,
-read length, and throughput. Different sequencing technologies have complementary utility, and the
+nucleotide text strings inferred from genomic DNA fragments – but they differ in terms of their accuracy,
+read length, throughput, and cost. Different sequencing technologies have complementary utility, and the
 choice of which technology to use depends on the kind of question that is being asked.
 
 ## Evolution of genome sequencing
