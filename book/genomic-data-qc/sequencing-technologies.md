@@ -38,8 +38,8 @@ described below currently in use.
 **Sanger sequencing** (1977) characterizes the sequence of one DNA fragment at a time, generating
 reads of ~800–1,000 nucleotides per reaction {cite}`sanger1977dna-ch2`. The first draft of the human
 genome sequence was produced using Sanger sequencing, employing 20 sequencing centers across 6
-countries over a decade to produce 23 billion base pairs (Gb) of DNA sequence
-{cite}`ihgsc2001initial-ch2`. Sanger sequencing remains the gold standard for per-base accuracy and
+countries over a decade to produce 23 billion base pairs (Gb) of DNA sequence at a cost of
+~$300 million {cite}`ihgsc2001initial-ch2`. Sanger sequencing remains the gold standard for per-base accuracy and
 is often used to confirm variants discovered with higher-throughput but less accurate methods.
 
 The next-generation sequencing era began almost thirty years after Sanger sequencing was invented,
@@ -51,8 +51,8 @@ hundreds of millions to billions of short reads (50–300 bp) in a single run. T
 sequencing platform, 454 pyrosequencing, was released in 2005 {cite}`margulies2005genome`, followed
 by Illumina's sequencing-by-synthesis method in 2006 {cite}`bentley2008accurate`. Illumina has been
 the most widely used sequencing technology of the NGS era {cite}`goodwin2016coming`. Short-read
-sequencing lowered the cost of sequencing a single human genome from millions of dollars to hundreds
-of dollars.
+sequencing lowered the cost of sequencing a single human genome from hundreds of millions of dollars to
+hundreds of dollars.
 
 **Long-read sequencing** methods characterize single DNA molecules and generate sequence reads that
 are tens of kilobases in length. PacBio's single-molecule real-time sequencing (SMRT) method was
