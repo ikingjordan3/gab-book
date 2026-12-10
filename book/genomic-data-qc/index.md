@@ -12,7 +12,7 @@ short self-check quiz.
 
 | Lecture | Module | After this module you should be able to… |
 |---|---|---|
-| Genomic data | {doc}`Sequencing technologies <sequencing-technologies>` | Compare and contrast the four main sequencing technologies and choose the technology that best fits a given study design.|
+| Genomic data | {doc}`Sequencing technologies <sequencing-technologies>` | (1) compare and contrast the four main genome sequencing technologies and (2) choose the sequencing technology that best fits a given study design.|
 | Book only | Sequencing chemistry *(coming soon)* | Describe in outline how each of the four technologies reads DNA, and explain how its chemistry sets its read length and error profile.|
 | Genomic data | Assays in practice *(coming soon)* | Distinguish genotyping arrays, gene panels, exomes and genomes by what each measures, and match an assay to the question it is used to answer.|
 | Genomic data | Reads and coverage *(coming soon)* | Explain what a sequencing read is and how paired ends help to place it, and calculate sequencing coverage and explain why it is never even.|
