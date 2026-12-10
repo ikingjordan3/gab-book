@@ -168,7 +168,7 @@ study. The choice of technology depends on the study design or question that is 
 - **Illumina: sequencing many people.** Its extremely high throughput makes Illumina ideal for
   large-scale genomic studies, such as population biobanks that sequence the genomes of hundreds of
   thousands of participants. The All of Us Research Program used Illumina to sequence 245,388
-  participant genomes {cite}`allofus2024genomic`, and UK Biobank used it to sequence 490,640
+  participant genomes {cite}`allofus2024genomic`, and the UK Biobank used it to sequence 490,640
   participant genomes {cite}`ukb2025wgs`.
 - **PacBio HiFi and Oxford Nanopore: assembly and structural variants.** Long-read sequencing has
   resolved key problems that were intractable with short-read sequencing. Long reads are ideal for
