@@ -83,7 +83,7 @@ sequencing described later in this chapter.
 
 ## PacBio HiFi: circular consensus
 
-```{figure} images/chem_hifi_steps.png
+```{figure} images/chem_hifi_consensus.png
 :alt: Four steps of PacBio HiFi sequencing. 1, hairpin adapters close both ends of a 15 to 20 kb insert into a loop, a SMRTbell. 2, one polymerase sits at the bottom of a well tens of nanometers wide, and each added base flashes its color. 3, five passes around the loop, each with errors in different random places. 4, the majority base at every position gives the HiFi read, tens of kilobases long and 99.9% accurate.
 :width: 100%
 
