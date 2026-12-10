@@ -125,7 +125,7 @@ logarithmic; the boxes span the 2026 specifications in the table above.
 ```
 
 A single Illumina flow cell can be used to sequence dozens of human genomes to 30× coverage in a
-single run, whereas PacBio HiFi and Oxford Nanopore flow cells hold about one genome. The throughput
+single run, whereas individual PacBio HiFi and Oxford Nanopore flow cells typically yield about one genome. The throughput
 of Sanger sequencing is seven orders of magnitude below the other methods; Sanger sequencing is fine
 for single gene sequencing, but it is prohibitively slow and time consuming for exome or genome
 sequencing.
@@ -136,7 +136,7 @@ At least half the human genome is made up of repetitive DNA sequences (see
 {doc}`../human-genome/genome-by-the-numbers`), which are notoriously difficult to characterize.
 Interspersed repeats, mainly transposable elements, make up ~45% of the genome. LINEs (long
 interspersed nuclear elements) alone make up 21% of the genome and a single class of SINEs, Alu
-elements that have >1 million copies, make up 11% {cite}`ihgsc2001initial-ch2`.
+elements with >1 million copies, make up 11% {cite}`ihgsc2001initial-ch2`.
 
 ```{figure} images/short_vs_long.png
 :alt: Schematic genome with two copies of a repeat separated by unique sequence. A short read lying inside the repeat matches both copies, so its position is unknown. A long read spanning the repeat into unique flanking sequence has one position.
