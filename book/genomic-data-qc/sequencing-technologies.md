@@ -49,7 +49,7 @@ and it can be divided into second-generation (short-read) sequencing and third-g
 **Short-read sequencing** is massively parallel and extremely high-throughput; it characterizes
 hundreds of millions to billions of short reads (50–300 bp) in a single run. The first short-read
 sequencing platform, 454 pyrosequencing, was released in 2005 {cite}`margulies2005genome`, followed
-by Illumina's sequencing-by-synthesis method in 2008 {cite}`bentley2008accurate`. Illumina has been
+by Illumina's sequencing-by-synthesis method in 2006 {cite}`bentley2008accurate`. Illumina has been
 the most widely used sequencing technology of the NGS era {cite}`goodwin2016coming`. Short-read
 sequencing lowered the cost of sequencing a single human genome from millions of dollars to hundreds
 of dollars.
@@ -94,7 +94,7 @@ different sequencing methods.
 | Read length | ~800 bp | 2 × 150 bp | 15–20 kb | 10–100+ kb |
 | Accuracy (per read) | 99.99% | 99.9% | 99.9% | ~99% |
 | Main error type | few | substitutions | few, random | insertions and deletions |
-| Output per run | <0.0001 Gb | 8–10 Tb | 60–120 Gb | 100–200 Gb |
+| Throughput per run | <0.0001 Gb | 8–10 Tb | 60–120 Gb | 100–200 Gb |
 | Cost per genome | — | ~$200 | ~$345 (20×) | ~$1,000 |
 | Best suited to | confirming variants | population scale | assembly, structural variants | ultra-long reads, speed |
 
@@ -136,7 +136,7 @@ At least half the human genome is made up of repetitive DNA sequences (see
 {doc}`../human-genome/genome-by-the-numbers`), which are notoriously difficult to characterize.
 Interspersed repeats, mainly transposable elements, make up ~45% of the genome. LINEs (long
 interspersed nuclear elements) alone make up 21% of the genome and a single class of SINEs, Alu
-elements that have >1 million copies, make up 11% {cite}`logsdon2020longread`.
+elements that have >1 million copies, make up 11% {cite}`ihgsc2001initial-ch2`.
 
 ```{figure} images/short_vs_long.png
 :alt: Schematic genome with two copies of a repeat separated by unique sequence. A short read lying inside the repeat matches both copies, so its position is unknown. A long read spanning the repeat into unique flanking sequence has one position.
@@ -174,8 +174,8 @@ study. The choice of technology depends on the study design or question that is 
   resolved key problems that were intractable with short-read sequencing. Long reads are ideal for
   assembling repetitive regions, characterizing structural variants, and haplotype phasing –
   determining which genetic variants lie on the same chromosome copy {cite}`logsdon2020longread`.
-- **Oxford Nanopore: speed and portability.** Genetic variants in Oxford Nanopore reads are called
-  as the DNA molecule passes through the pore, allowing bioinformatics analysis to occur
+- **Oxford Nanopore: speed and portability.** Bases in Oxford Nanopore reads are called as the DNA
+  passes through the pore, allowing bioinformatics analysis to occur
   simultaneously with sequencing. Ultrarapid Oxford Nanopore sequencing can provide genetic
   diagnoses to critically ill patients in hours rather than days {cite}`gorzynski2022ultrarapid`.
 
