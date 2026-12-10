@@ -14,103 +14,122 @@ kernelspec:
 ```{admonition} Module at a glance
 **Lecture:** Book only &nbsp;·&nbsp; **Prerequisite:** {doc}`sequencing-technologies`
 
-**After this module you should be able to:** (1) describe in outline how each of the four
-technologies reads DNA, and (2) explain how its chemistry sets its read length and error profile.
+**After this module you should be able to:** (1) describe the chemistry used by each of the four
+sequencing methods, and (2) explain how the underlying chemistry of each method relates to its read
+length and error profile.
 ```
 
-The {doc}`sequencing technologies <sequencing-technologies>` module compared platforms by what they
-produce. This module describes, briefly, how each one reads DNA. The detail of each chemistry
-matters less for analysis than one consequence of it: each method's chemistry explains its read
-length and the kind of errors it makes.
+The {doc}`sequencing technologies <sequencing-technologies>` module compared the four different
+sequencing methods with respect to the characteristics of the sequence data that they produce – read
+length, accuracy, and throughput. This module provides a high-level overview of the chemistry that
+underlies each of the four sequencing technologies, with an emphasis on how the method's chemistry
+relates to its limitations and the kinds of errors that it produces.
 
 ## Sanger: chain termination
 
-```{figure} images/chem_sanger.png
-:alt: Left, a template strand with a primer and eight copied fragments of increasing length, each ending in one colored terminator nucleotide. Right, the fragments sorted by length in a capillary and the resulting four-color trace, whose peaks read GATTCGAC.
+```{figure} images/chem_sanger_steps.png
+:alt: Four steps of Sanger sequencing. 1, a primer on a template strand with a polymerase, and a pool of many normal nucleotides and a few dye-labeled terminators that lack the 3′-OH. 2, copied fragments of increasing length, each ending in one colored terminator. 3, the fragments moving down a capillary to a detector, shortest first. 4, a four-color trace whose peaks read GATTCG; longer copies no longer separate beyond about 800 to 1,000 nucleotides.
 :width: 100%
 
-Copies stop at random positions, each at a dye-labeled terminator. Sorting the copies by length
-reads the sequence one nucleotide at a time.
+DNA fragments stop at random positions, with the incorporation of a dye-labeled terminator. Sorting
+the fragments by length, and reading the terminator colors, yields the sequence one nucleotide at a
+time.
 ```
 
-A DNA polymerase copies the template from a primer. The reaction contains a small amount of
-**dideoxynucleotides**, which lack the 3′ hydroxyl group needed to add the next nucleotide, so each
-copy stops wherever one is incorporated {cite}`sanger1977dna-ch2`. The result is a set of fragments of
-every length, each ending in a known nucleotide. In modern instruments each of the four terminators
-carries a different fluorescent dye, and the fragments are separated by length in a thin capillary
-{cite}`smith1986fluorescence`. Reading the colors in order of arrival gives the sequence.
+Sanger chain termination sequencing uses DNA polymerase to make copies of a single-stranded DNA
+template to be sequenced. The sequencing reaction contains a mix of regular deoxynucleotides and
+dye-labeled **dideoxynucleotides**, which lack the 3′ hydroxyl group needed to incorporate the next
+nucleotide in a DNA fragment. The DNA fragments terminate whenever a **dideoxynucleotide** is
+incorporated, and the termination process is random {cite}`sanger1977dna-ch2`. This results in a
+collection of DNA fragments of every possible length, each of which ends with a nucleotide-specific
+fluorescent dye: shown here as A-green, C-blue, G-black, T-red. The labeled DNA fragments are
+separated by length in a capillary gel and pass through a laser detector; reading the colors in
+order of their arrival gives the sequence of the DNA fragment.
 
-Separation by length stops resolving single-nucleotide differences at about 800–1,000 nucleotides,
-which sets the read length. Each read comes from many identical template molecules, which makes it
-very accurate.
+Separation of DNA fragments by length stops resolving single-nucleotide differences at about
+800–1,000 nucleotides, which sets the limit on Sanger sequencing read length. Each read is sequenced
+from many identical template molecules, which makes the method highly accurate.
 
 ## Illumina: sequencing by synthesis
 
-```{figure} images/chem_illumina.png
-:alt: Left, a cluster of about a thousand identical DNA copies attached to the flow cell surface. Right, four dark images, one per cycle, in which each cluster shows one of four colors; below, the colors of three clusters read as GATC, TTAG and CAGT.
+```{figure} images/chem_illumina_sbs.png
+:alt: Four steps of one Illumina sequencing cycle on a single strand. 1, a polymerase adds a C carrying a dye and a 3′ block, so no second base can be added. 2, a laser excites the dye and the camera records blue for C. 3, one chemical step cuts off the dye and the block, leaving a free 3′-OH. 4, the next cycle adds an A with its own dye and block; 100 to 300 cycles make a read.
 :width: 100%
 
 Each fragment is copied into a cluster. Every cycle adds one dye-labeled nucleotide to every
 cluster, and one image records them all.
 ```
 
-DNA fragments are attached to a glass flow cell and amplified in place into **clusters**, each
-holding about a thousand copies of one fragment. Sequencing then proceeds in cycles. In each cycle,
-the polymerase adds one fluorescently labeled nucleotide carrying a **reversible terminator** to
-every copy, so each strand grows by exactly one nucleotide. A camera images the whole flow cell,
-then the dye and the terminator are removed for the next cycle {cite}`bentley2008accurate`. Each
-cluster's sequence of colors is its read, and hundreds of millions of clusters are read at once.
+With Illumina sequencing by synthesis, DNA fragments are attached to a glass flow cell and amplified
+to form **clusters**, each of which holds ~1,000 copies of the same fragment. Depending on which
+sequencing machine is used, the flow cell will contain 1 million to >26 billion clusters, each of
+which is sequenced in cycles, facilitating massively parallel sequencing and yielding extremely high
+throughput. In each cycle, and for each cluster, a DNA polymerase incorporates a single fluorescently
+labeled nucleotide carrying a **reversible terminator** to every DNA fragment in the cluster. The
+reversible terminator pauses DNA synthesis, excess unincorporated nucleotides are washed away, a
+laser excites the fluorescent dye on the incorporated nucleotide, and a camera records which base
+was incorporated at which cluster. The fluorescent dye and terminator are then removed from the
+incorporated nucleotide allowing the next cycle to proceed {cite}`bentley2008accurate`.
 
-Within a cluster, a few copies fail to extend in each cycle, or extend twice, and gradually fall
-out of step with the rest. The signal blurs, quality falls along the read, and reads stop at 100–300
-nucleotides. Most errors are substitutions. Both ends of each fragment can be read, which gives
-the paired-end reads described later in this chapter.
+Within each cluster, a few DNA fragments will either fail to incorporate a nucleotide or incorporate
+more than one nucleotide, leading them to get out of sync with the other fragments. This results in
+a blurring of the signal, since different fluorescent labels will be imaged at the same time within
+the same cluster. This blurring sets the read length limit of ~100–300 nucleotides for Illumina
+sequencing. Most errors in Illumina sequencing are substitutions, rather than indels, and they are
+largely random. Error rates increase toward the 3′ end of reads.
+
+Both ends of DNA fragments can be read with Illumina sequencing, which allows for the paired-end
+sequencing described later in this chapter.
 
 ## PacBio HiFi: circular consensus
 
-```{figure} images/chem_hifi.png
-:alt: Left, a DNA insert closed into a loop by hairpin adapters at both ends, with a polymerase reading around it inside a well. Right, six noisy passes over the insert with random errors in different places, and below them a single accurate consensus read labeled HiFi 99.9%.
+```{figure} images/chem_hifi_steps.png
+:alt: Four steps of PacBio HiFi sequencing. 1, hairpin adapters close both ends of a 15 to 20 kb insert into a loop, a SMRTbell. 2, one polymerase sits at the bottom of a well tens of nanometers wide, and each added base flashes its color. 3, five passes around the loop, each with errors in different random places. 4, the majority base at every position gives the HiFi read, tens of kilobases long and more than 99% accurate.
 :width: 100%
 
 A single polymerase reads the same looped molecule many times. Its random errors fall in different
-places on each pass, so the consensus is accurate.
+places on each pass, so the consensus sequence is highly accurate.
 ```
 
-Hairpin adapters close both ends of a 15–20 kb DNA insert into a loop called a SMRTbell. One
-polymerase molecule sits at the bottom of a well tens of nanometers wide and copies the loop. As
-each fluorescently labeled nucleotide is incorporated, its color is recorded in real time
-{cite}`eid2009realtime`. A single pass has many random errors. Because the template is a loop, the
-polymerase reads the same insert, on both strands, again and again. The consensus of these passes
-is a **HiFi read**: tens of kilobases long and more than 99% accurate
-{cite}`wenger2019accurate`. The timing of each incorporation also reveals chemical modifications
-of the DNA, such as methylation, without extra preparation {cite}`pacbio2026sprqnx`.
+The PacBio HiFi method sequences single DNA molecules ~15–20 kb in length, using hairpin adapters
+that close both ends of the DNA to form a loop called a SMRTbell. The loop passes through a tiny
+well, tens of nanometers wide, which contains an immobilized polymerase that incorporates
+fluorescently labeled nucleotides, recording the colors of each base in real time
+{cite}`eid2009realtime`. Double stranded DNA is denatured for synthesis as it goes through the well,
+and each pass around the loop sequences both forward and reverse complement DNA strands. A single
+pass through the loop has many random errors, but the loop passes through the well ~10 times, and a
+highly accurate consensus sequence – the HiFi read (99.9% accurate) – is generated by taking the
+majority base at each position {cite}`wenger2019accurate`. The read length limit is set by the insert
+size and the life of the polymerase.
 
-Read length is set by the insert and the life of the polymerase. HiFi errors are random, so they
-average out.
+PacBio sequencing can also be used to characterize chemical modifications of DNA, such as
+methylation, with no extra preparation {cite}`pacbio2026sprqnx`.
 
 ## Oxford Nanopore: current through a pore
 
-```{figure} images/chem_nanopore.png
-:alt: Left, a single DNA strand fed by a motor protein through a protein pore in a membrane, with ions flowing through the pore. Right, an electrical current trace that steps between levels as nucleotides pass, with the run TTTT highlighted as one long flat stretch.
+```{figure} images/chem_nanopore_steps.png
+:alt: Four steps of Oxford Nanopore sequencing. 1, a motor protein feeds a DNA strand through a protein pore in a membrane while ions flow through the pore. 2, about five bases sit in the narrowest part of the pore and together set how much current flows. 3, the current steps up and down as the strand moves, and a neural network turns the steps into bases. 4, a run of TTTT gives one long flat step, so its length is hard to count, which causes small insertions and deletions.
 :width: 100%
 
-The nucleotides in the pore set the current flowing through it. In a run of identical nucleotides,
-the signal barely changes.
+The nucleotides in the pore disrupt the current in a base-specific way. In a run of identical
+nucleotides, the signal barely changes.
 ```
 
-A voltage drives ions through a protein **nanopore** set in a membrane. A motor protein feeds one
-DNA strand through the pore, a nucleotide at a time, and the nucleotides inside the pore partly block
-it. The current through the pore depends on which short stretch of nucleotides is inside it
-{cite}`deamer2016three`. A neural network translates the changing current into nucleotides. The
-method reads native DNA, with no copying, so the strand's length sets the read length; reads of
-hundreds of kilobases are routine with careful DNA preparation {cite}`jain2018nanopore`.
+The Oxford Nanopore method sequences long single-stranded DNA molecules. A motor protein feeds each
+DNA molecule through a protein nanopore embedded in a membrane. A voltage drives ions through the
+pore, and the DNA disrupts the current in a sequence-specific way based on the shape and size of the
+nucleotides passing through {cite}`deamer2016three`. A neural network is used to translate the
+sequential changes in current into a nucleotide sequence.
 
-Nanopore errors come from the signal itself. In a run of one repeated nucleotide, such as TTTT, the
-current hardly changes as the run passes through the pore, so its length is hard to count. Most
-nanopore errors are therefore small insertions and deletions {cite}`wang2021nanopore`.
+As with PacBio, the read length is set by the length of the DNA strand. However, Oxford Nanopore
+sequences native DNA, with no copying or modifications, so careful library preparation can yield
+ultra-long reads that are hundreds of kilobases long {cite}`jain2018nanopore`.
 
-All four methods read the same DNA. Only Sanger and Illumina read it from many copies at once, and
-only nanopore reads the original molecule without copying it.
+Oxford Nanopore errors result from the pattern of changes in the current signal, or lack thereof.
+Homopolymer DNA – runs of identical single nucleotides – are particularly problematic because the
+current barely changes from nucleotide to nucleotide. Accordingly, lengths of the homopolymers are
+very difficult to determine at single nucleotide resolution. Most Oxford Nanopore errors are
+therefore small insertions and deletions {cite}`wang2021nanopore`.
 
 ## Self-check
 
