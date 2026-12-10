@@ -28,7 +28,7 @@
     ]
   },
   {
-    "question": "A single pass of a PacBio polymerase is error-prone, yet HiFi reads are more than 99% accurate. Why?",
+    "question": "A single pass of a PacBio polymerase is error-prone, yet HiFi reads are 99.9% accurate. Why?",
     "type": "multiple_choice",
     "answers": [
       {"answer": "The looped template is read many times, and random errors fall in different places on each pass", "correct": true,
