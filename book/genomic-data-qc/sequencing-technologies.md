@@ -176,11 +176,11 @@ study. The choice of technology depends on the study design or question that is 
   determining which genetic variants lie on the same chromosome copy {cite}`logsdon2020longread`.
 - **Oxford Nanopore: speed and portability.** Bases in Oxford Nanopore reads are called as the DNA
   passes through the pore, allowing bioinformatics analysis to occur
-  simultaneously with sequencing. Ultrarapid Oxford Nanopore sequencing can provide genetic
+  simultaneously with sequencing. Ultrarapid Oxford Nanopore sequencing, and paired analysis, can provide genetic
   diagnoses to critically ill patients in hours rather than days {cite}`gorzynski2022ultrarapid`.
 
 The throughput and cost of short-read sequencing make it ideal for population-scale studies, whereas
-long reads can span genomic regions that are inaccessible to short-read sequencing.
+long reads can resolve genomic regions that are inaccessible to short-read sequencing.
 
 ## Self-check
 
