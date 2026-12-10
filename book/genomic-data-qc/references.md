@@ -14,5 +14,5 @@ kernelspec:
 Works cited in this chapter, numbered in the order they appear in the text.
 
 ```{bibliography}
-:filter: '"genomic-data-qc" in keywords'
+:filter: '"genomic-data-qc" in keywords and cited'
 ```

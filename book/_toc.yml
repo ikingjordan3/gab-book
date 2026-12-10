@@ -23,13 +23,13 @@ parts:
       - file: genomic-data-qc/index
         sections:
           - file: genomic-data-qc/sequencing-technologies
-          - file: genomic-data-qc/sequencing-chemistry
-          - file: genomic-data-qc/assays-in-practice
-          - file: genomic-data-qc/reads-and-coverage
-          - file: genomic-data-qc/data-access
-          - file: genomic-data-qc/fastq-and-phred
-          - file: genomic-data-qc/quality-metrics
-          - file: genomic-data-qc/trimming-and-filtering
+#          - file: genomic-data-qc/sequencing-chemistry
+#          - file: genomic-data-qc/assays-in-practice
+#          - file: genomic-data-qc/reads-and-coverage
+#          - file: genomic-data-qc/data-access
+#          - file: genomic-data-qc/fastq-and-phred
+#          - file: genomic-data-qc/quality-metrics
+#          - file: genomic-data-qc/trimming-and-filtering
           - file: genomic-data-qc/references
 
 # Beta release. Only chapters that have been reviewed appear on the published site; the rest are
