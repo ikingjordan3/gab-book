@@ -39,7 +39,7 @@ described below currently in use.
 reads of ~800–1,000 nucleotides per reaction {cite}`sanger1977dna-ch2`. The first draft of the human
 genome sequence was produced using Sanger sequencing, employing 20 sequencing centers across 6
 countries over a decade to produce 23 billion base pairs (Gb) of DNA sequence at a cost of
-~$300 million {cite}`ihgsc2001initial-ch2`. Sanger sequencing remains the gold standard for per-base accuracy and
+~$300 million {cite}`ihgsc2001initial-ch2,nhgri2021cost`. Sanger sequencing remains the gold standard for per-base accuracy and
 is often used to confirm variants discovered with higher-throughput but less accurate methods.
 
 The next-generation sequencing era began almost thirty years after Sanger sequencing was invented,
@@ -107,7 +107,7 @@ change every year, particularly for cost, which continues to drop year over year
 A read that is 99.9% accurate has one error per 1,000 nucleotides, giving 100 million errors in the
 100 Gb of sequence for a 30× genome coverage. Random errors are typically harmless, since every
 position is sequenced ~30 times. Systematic errors that occur in the same position are far more
-problematic. Oxford Nanopore sequencing struggles with runs of a single nucleotide, leading to
+problematic. For instance, Oxford Nanopore sequencing struggles with runs of a single nucleotide, leading to
 systematic errors with small insertions and deletions (indels) {cite}`wang2021nanopore`.
 ```
 
