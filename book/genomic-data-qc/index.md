@@ -1,10 +1,11 @@
 # Genomic data & quality control
 
-The two sections in this chapter describe where genome sequence data come from and how they are
-checked before they are trusted. The first section, *Genomic data*, compares the technologies used
-to sequence genomes, the assays built on them, and the reads they produce. The second section,
-*Data access & quality control*, describes where sequence data are stored and who may use them, how
-read quality is encoded, and how quality problems are found and fixed.
+The two sections in this chapter describe genome sequencing technologies, data access, and quality
+control. The first section, *Genomic data*, compares the most widely used genome sequencing methods,
+with an emphasis on their complementary utility and the ideal use-cases for each technology. The
+second section, *Data access & quality control*, explains where and how genome sequence data can be
+accessed and details the process of sequence quality control, pointing out how issues with quality
+can be discovered and corrected.
 
 As with every chapter, students should work through the modules in order, each of which ends with a
 short self-check quiz.
