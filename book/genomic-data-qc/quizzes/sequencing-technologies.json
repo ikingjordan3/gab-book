@@ -1,0 +1,58 @@
+[
+  {
+    "question": "You need to resolve structural variants inside segmental duplications that are more than 99% identical. Which technology fits best?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "PacBio HiFi or Oxford Nanopore long reads", "correct": true,
+       "feedback": "Right. A read must span the duplicated copy into unique sequence on either side to be placed, and only reads tens of kilobases long can do that."},
+      {"answer": "Illumina short reads at higher coverage", "correct": false,
+       "feedback": "More short reads do not help. A 150 bp read inside a duplicated copy matches every copy equally well, however many times it is sequenced."},
+      {"answer": "Sanger sequencing", "correct": false,
+       "feedback": "Sanger reads are accurate but only ~800 bp long, still far shorter than most segmental duplications, and far too slow for a genome."},
+      {"answer": "A genotyping array", "correct": false,
+       "feedback": "An array measures chosen positions with short probes. It cannot place sequence in duplicated regions, and it does not sequence at all."}
+    ]
+  },
+  {
+    "question": "A 30× human genome needs about 100 Gb of sequence. One run produces 8 Tb. About how many 30× genomes is that?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "About 80", "correct": true,
+       "feedback": "Right. 8 Tb is 8,000 Gb, and 8,000 ÷ 100 = 80. That is the scale of a high-throughput Illumina flow cell."},
+      {"answer": "About 8", "correct": false,
+       "feedback": "Check the units: 1 Tb is 1,000 Gb, so 8 Tb is 8,000 Gb."},
+      {"answer": "About 800", "correct": false,
+       "feedback": "That would need 80 Tb. Divide 8,000 Gb by 100 Gb per genome."},
+      {"answer": "About 1", "correct": false,
+       "feedback": "That is the scale of one long-read flow cell, which produces 60–200 Gb."}
+    ]
+  },
+  {
+    "question": "Nanopore reads are ~99% accurate. Which kind of error should you expect most?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "Small insertions and deletions, especially in runs of one repeated nucleotide", "correct": true,
+       "feedback": "Right. The current barely changes as a run like TTTT passes through the pore, so its length is easy to miscount."},
+      {"answer": "Substitutions spread evenly along the read", "correct": false,
+       "feedback": "That is the typical Illumina error. Nanopore errors come from reading the signal, and they cluster in runs of one nucleotide."},
+      {"answer": "Errors concentrated at the end of the read", "correct": false,
+       "feedback": "That pattern belongs to Illumina, where copies in a cluster fall out of step over many cycles."},
+      {"answer": "No systematic errors; they are purely random", "correct": false,
+       "feedback": "That describes HiFi, whose consensus averages out random errors. Nanopore errors are systematic in runs of one nucleotide."}
+    ]
+  },
+  {
+    "question": "Why did the complete telomere-to-telomere human genome need long reads?",
+    "type": "multiple_choice",
+    "answers": [
+      {"answer": "The regions missing from earlier assemblies are long repeats that short reads cannot place", "correct": true,
+       "feedback": "Right. Centromeres, segmental duplications and the short arms of the acrocentric chromosomes are made of repeats longer than any short read."},
+      {"answer": "Long reads are more accurate than short reads", "correct": false,
+       "feedback": "HiFi reads are about as accurate as Illumina reads, not more. Length, not accuracy, was the problem."},
+      {"answer": "Long reads are cheaper per genome", "correct": false,
+       "feedback": "Long-read genomes still cost more than short-read genomes. Cost was not the reason."},
+      {"answer": "Short reads cannot read the nucleotides in repeats at all", "correct": false,
+       "feedback": "Short reads can sequence repeats perfectly well. They just cannot tell which copy of the repeat a read came from."}
+    ]
+  }
+]

@@ -1,0 +1,106 @@
+[
+  {
+    "question": "What is the probability that a base call with quality Q30 is wrong?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "0.001, one in a thousand",
+        "correct": true,
+        "feedback": "Right. P = 10^(−Q/10) = 10^(−3)."
+      },
+      {
+        "answer": "0.03",
+        "correct": false,
+        "feedback": "Q is logarithmic, not a percentage. P = 10^(−30/10)."
+      },
+      {
+        "answer": "0.01",
+        "correct": false,
+        "feedback": "That is Q20."
+      },
+      {
+        "answer": "0.0001",
+        "correct": false,
+        "feedback": "That is Q40."
+      }
+    ]
+  },
+  {
+    "question": "A quality character is 5 (ASCII 53). What is its Phred score in Phred+33?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Q20",
+        "correct": true,
+        "feedback": "Right. 53 − 33 = 20."
+      },
+      {
+        "answer": "Q53",
+        "correct": false,
+        "feedback": "Subtract the offset, 33, from the ASCII code."
+      },
+      {
+        "answer": "Q5",
+        "correct": false,
+        "feedback": "The character 5 is not the number 5; its ASCII code is 53."
+      },
+      {
+        "answer": "Q86",
+        "correct": false,
+        "feedback": "The offset is subtracted, not added."
+      }
+    ]
+  },
+  {
+    "question": "Why is quality stored as one character per nucleotide rather than as numbers?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "So that the quality line is exactly as long as the sequence line, one character for each nucleotide",
+        "correct": true,
+        "feedback": "Right. Fixed width makes each nucleotide's quality easy to find and keeps files compact."
+      },
+      {
+        "answer": "Because computers cannot store numbers in text files",
+        "correct": false,
+        "feedback": "They can; numbers of one or two digits would simply break the one-to-one alignment with the sequence."
+      },
+      {
+        "answer": "To hide the scores from people",
+        "correct": false,
+        "feedback": "The encoding is a convenience, not a secret, and is fully documented."
+      },
+      {
+        "answer": "Because quality scores are not numbers",
+        "correct": false,
+        "feedback": "They are numbers, Q, stored through a character code."
+      }
+    ]
+  },
+  {
+    "question": "Why should a FASTQ parser count four lines per record rather than search for lines starting with @?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "@ can also appear at the start of a quality string",
+        "correct": true,
+        "feedback": "Right. In Phred+33, @ encodes Q31, so a quality line can begin with it."
+      },
+      {
+        "answer": "Read names never start with @",
+        "correct": false,
+        "feedback": "Every FASTQ header starts with @; the problem is that quality lines can too."
+      },
+      {
+        "answer": "Some records have five lines",
+        "correct": false,
+        "feedback": "Standard FASTQ records always have four lines."
+      },
+      {
+        "answer": "Searching is slower than counting",
+        "correct": false,
+        "feedback": "Speed is not the issue. Searching gives the wrong records."
+      }
+    ]
+  }
+]

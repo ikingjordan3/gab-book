@@ -1,0 +1,106 @@
+[
+  {
+    "question": "Which accession identifies the FASTQ files of one sequencing run?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "SRR…",
+        "correct": true,
+        "feedback": "Right. A Run accession (SRR, or ERR at ENA) points to the files of one run. Studies, samples and libraries have their own accessions above it."
+      },
+      {
+        "answer": "PRJNA…",
+        "correct": false,
+        "feedback": "That is a BioProject: the whole study."
+      },
+      {
+        "answer": "SAMN…",
+        "correct": false,
+        "feedback": "That is a BioSample: one person or specimen."
+      },
+      {
+        "answer": "SRX…",
+        "correct": false,
+        "feedback": "That is an Experiment: one library on one platform, which may have several runs."
+      }
+    ]
+  },
+  {
+    "question": "Why can anyone download HG002's genome without applying for access?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Its donor joined the Personal Genome Project, consenting to public release",
+        "correct": true,
+        "feedback": "Right. Access follows consent. Open data are open because the participants agreed to make them public."
+      },
+      {
+        "answer": "Its data have been anonymized",
+        "correct": false,
+        "feedback": "Genomes cannot be anonymized by removing names; that is why controlled access exists."
+      },
+      {
+        "answer": "It is not a real person's genome",
+        "correct": false,
+        "feedback": "HG002 is a real person, from a real family trio."
+      },
+      {
+        "answer": "Benchmark genomes are exempt from consent rules",
+        "correct": false,
+        "feedback": "No genome is exempt. Consent is what makes the data open."
+      }
+    ]
+  },
+  {
+    "question": "md5sum -c reports FAILED for one of two downloaded files. What should you do?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "Download that file again and check it before any analysis",
+        "correct": true,
+        "feedback": "Right. A failed checksum means the bytes differ from the published file, most often a truncated transfer."
+      },
+      {
+        "answer": "Analyze it anyway if it decompresses",
+        "correct": false,
+        "feedback": "A truncated file can decompress partway and silently yield fewer reads."
+      },
+      {
+        "answer": "Recompute the checksum until it passes",
+        "correct": false,
+        "feedback": "The checksum is deterministic; the same file always gives the same result."
+      },
+      {
+        "answer": "Analyze only the file that passed",
+        "correct": false,
+        "feedback": "Paired files must be used together, and the failed file still needs to be replaced."
+      }
+    ]
+  },
+  {
+    "question": "You unzip a FASTQ file and zip it again. The reads are identical. Will the md5 checksum match the published value?",
+    "type": "multiple_choice",
+    "answers": [
+      {
+        "answer": "No, because the checksum describes the exact bytes, and recompression changes them",
+        "correct": true,
+        "feedback": "Right. Compression settings and metadata change the bytes even when the contents are the same, which is why files are verified exactly as downloaded."
+      },
+      {
+        "answer": "Yes, because the reads are identical",
+        "correct": false,
+        "feedback": "The checksum is computed from the file's bytes, not from the reads they encode."
+      },
+      {
+        "answer": "Yes, if the same compression program is used",
+        "correct": false,
+        "feedback": "Even the same program can write different bytes with different settings or timestamps."
+      },
+      {
+        "answer": "Only if the file is under 1 GB",
+        "correct": false,
+        "feedback": "File size has nothing to do with it."
+      }
+    ]
+  }
+]
