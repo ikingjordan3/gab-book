@@ -23,7 +23,7 @@ parts:
       - file: genomic-data-qc/index
         sections:
           - file: genomic-data-qc/sequencing-technologies
-#          - file: genomic-data-qc/sequencing-chemistry
+          - file: genomic-data-qc/sequencing-chemistry
 #          - file: genomic-data-qc/assays-in-practice
 #          - file: genomic-data-qc/reads-and-coverage
 #          - file: genomic-data-qc/data-access
